@@ -1,0 +1,2756 @@
+{
+    "C1": {
+        "name": "Grove",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_GROVE",
+        "special_fusion": {
+            "input1": ["Forest", "common"],
+            "input2": ["uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "C2": {
+        "name": "Mist",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_MIST",
+        "special_fusion": {
+            "input1": ["Water", "common"],
+            "input2": ["uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "C3": {
+        "name": "Flash",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_FLASH",
+        "special_fusion": {
+            "input1": ["Combat", "common"],
+            "input2": ["uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "C4": {
+        "name": "Phanpyre",
+        "family": [
+            "Phantom"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PHANPYRE",
+        "special_fusion": {},
+        "id_fusion": ["C1"]
+    },
+    "C5": {
+        "name": "Cod",
+        "family": [
+            "Tropical Fish"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_COD",
+        "special_fusion": {},
+        "id_fusion": ["C2"]
+    },
+    "C7": {
+        "name": "Phanflare",
+        "family": [
+            "Phantom"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PHANFLARE",
+        "special_fusion": {},
+        "id_fusion": ["C4"]
+    },
+    "C9": {
+        "name": "Lapis Zombie",
+        "family": [
+            "Lapis"
+        ],
+        "category": "Combat",
+        "type": "Enchanting",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LAPIS_ZOMBIE",
+        "special_fusion": {},
+        "id_fusion": ["C3"]
+    },
+    "C10": {
+        "name": "Hideonleaf",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Mining",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONLEAF",
+        "special_fusion": {},
+        "id_fusion": ["C7"]
+    },
+    "C11": {
+        "name": "Verdant",
+        "family": [
+            "Tropical Fish"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_VERDANT",
+        "special_fusion": {},
+        "id_fusion": ["C5"]
+    },
+    "C12": {
+        "name": "Chill",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CHILL",
+        "special_fusion": {},
+        "id_fusion": ["C9"]
+    },
+    "C14": {
+        "name": "Bogged",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEA_ARCHER",
+        "special_fusion": {},
+        "id_fusion": ["C11"]
+    },
+    "C15": {
+        "name": "Voracious Spider",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_VORACIOUS_SPIDER",
+        "special_fusion": {},
+        "id_fusion": ["C12"]
+    },
+    "C16": {
+        "name": "Hideongift",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONGIFT",
+        "special_fusion": {
+            "input1": ["Shulker"],
+            "input2": ["common<"]
+        },
+        "id_fusion": []
+    },
+    "C17": {
+        "name": "Birries",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Foraging",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BIRRIES",
+        "special_fusion": {},
+        "id_fusion": ["C14"]
+    },
+    "C18": {
+        "name": "Tank Zombie",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TANK_ZOMBIE",
+        "special_fusion": {},
+        "id_fusion": ["C15"]
+    },
+    "C19": {
+        "name": "Crow",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CROW",
+        "special_fusion": {},
+        "id_fusion": []
+    },
+    "C20": {
+        "name": "Tadgang",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TADGANG",
+        "special_fusion": {},
+        "id_fusion": ["C17"]
+    },
+    "C21": {
+        "name": "Zealot",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ZEALOT",
+        "special_fusion": {},
+        "id_fusion": ["C18"]
+    },
+    "C23": {
+        "name": "Coralot",
+        "family": [
+            "Axolotl"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CORALOT",
+        "special_fusion": {},
+        "id_fusion": ["C20"]
+    },
+    "C24": {
+        "name": "Harpy",
+        "family": [
+            "Bird"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HARPY",
+        "special_fusion": {
+            "input1": ["Bird"],
+            "input2": ["Combat"]
+        },
+        "id_fusion": []
+    },
+    "C25": {
+        "name": "Mudworm",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MUDWORM",
+        "special_fusion": {},
+        "id_fusion": ["C10", "C16", "C19"]
+    },
+    "C26": {
+        "name": "Lotusfish",
+        "family": [
+            "Tropical Fish"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LOTUS_FISH",
+        "special_fusion": {},
+        "id_fusion": ["C23"]
+    },
+    "C27": {
+        "name": "Golden Ghoul",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GOLDEN_GHOUL",
+        "special_fusion": {},
+        "id_fusion": ["C21", "C24"]
+    },
+    "C29": {
+        "name": "Azure",
+        "family": [
+            "Tropical Fish"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_AZURE",
+        "special_fusion": {},
+        "id_fusion": ["C23"]
+    },
+    "C30": {
+        "name": "Bezal",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BEZAL",
+        "special_fusion": {},
+        "id_fusion": ["C27"]
+    },
+    "C32": {
+        "name": "Inkling",
+        "family": [
+            "Squid"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_NIGHT_SQUID",
+        "special_fusion": {},
+        "id_fusion": ["C29"]
+    },
+    "C33": {
+        "name": "Yog",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_YOG",
+        "special_fusion": {},
+        "id_fusion": ["C30"]
+    },
+    "C34": {
+        "name": "Boreal Owl",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BOREAL_OWL",
+        "special_fusion": {
+            "input1": ["Bird"],
+            "input2": ["common<"]
+        },
+        "id_fusion": []
+    },
+    "C35": {
+        "name": "Newt",
+        "family": [
+            "Reptile",
+            "Lizard"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_NEWT",
+        "special_fusion": {
+            "input1": ["Axolotl"],
+            "input2": ["Water"]
+        },
+        "id_fusion": []
+    },
+    "C36": {
+        "name": "Miner Zombie",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MINER_ZOMBIE",
+        "special_fusion": {},
+        "id_fusion": ["C33"]
+    },
+    "C39": {
+        "name": "Cretan Bull",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CRETAN_BULL",
+        "special_fusion": {},
+        "id_fusion": ["C36"]
+    },
+    "U1": {
+        "name": "Bramble",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BRAMBLE",
+        "special_fusion": {
+            "input1": ["Forest", "uncommon"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": []
+    },
+    "U2": {
+        "name": "Tide",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TIDE",
+        "special_fusion": {
+            "input1": ["Water", "uncommon"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": []
+    },
+    "U3": {
+        "name": "Quake",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_QUAKE",
+        "special_fusion": {
+            "input1": ["Combat", "uncommon"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": []
+    },
+    "U4": {
+        "name": "Sparrow",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SPARROW",
+        "special_fusion": {},
+        "id_fusion": []
+    },
+    "U5": {
+        "name": "Goldfin",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GOLDFIN",
+        "special_fusion": {
+            "input1": ["C27"],
+            "input2": ["Water"]
+        },
+        "id_fusion": []
+    },
+    "U6": {
+        "name": "Troglobyte",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TROGLOBYTE",
+        "special_fusion": {
+            "input1": ["Cave Dweller"],
+            "input2": ["Combat"]
+        },
+        "id_fusion": []
+    },
+    "U7": {
+        "name": "Hideoncave",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Mining",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONCAVE",
+        "special_fusion": {
+            "input1": ["Shulker"],
+            "input2": ["Cave Dweller"]
+        },
+        "id_fusion": []
+    },
+    "U8": {
+        "name": "Salamander",
+        "family": [
+            "Reptile",
+            "Lizard"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_SALAMANDER",
+        "special_fusion": {
+            "input1": ["C35"],
+            "input2": ["Water"]
+        },
+        "id_fusion": []
+    },
+    "U9": {
+        "name": "Cuboa",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CUBOA",
+        "special_fusion": {
+            "input1": ["Shulker"],
+            "input2": ["Reptile"]
+        },
+        "id_fusion": []
+    },
+    "U10": {
+        "name": "Pest",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PEST",
+        "special_fusion": {},
+        "id_fusion": ["U1", "U4", "U7"]
+    },
+    "U11": {
+        "name": "Mossybit",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_MOSSYBIT",
+        "special_fusion": {
+            "input1": ["C20"],
+            "input2": ["Forest"]
+        },
+        "id_fusion": ["U2", "U5", "U8"]
+    },
+    "U12": {
+        "name": "Rain Slime",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_RAIN_SLIME",
+        "special_fusion": {},
+        "id_fusion": ["U3", "U6", "U9"]
+    },
+    "U15": {
+        "name": "Seer",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEER",
+        "special_fusion": {},
+        "id_fusion": ["U12"]
+    },
+    "U16": {
+        "name": "Heron",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HERON",
+        "special_fusion": {},
+        "id_fusion": []
+    },
+    "U18": {
+        "name": "Obsidian Defender",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_OBSIDIAN_DEFENDER",
+        "special_fusion": {},
+        "id_fusion": ["U15"]
+    },
+    "U20": {
+        "name": "Salmon",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SALMON",
+        "special_fusion": {},
+        "id_fusion": ["U11"]
+    },
+    "U21": {
+        "name": "Viper",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_VIPER",
+        "special_fusion": {
+            "input1": ["U9"],
+            "input2": ["Combat"]
+        },
+        "id_fusion": []
+    },
+    "U22": {
+        "name": "Praying Mantis",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PRAYING_MANTIS",
+        "special_fusion": {
+            "input1": ["U10"],
+            "input2": ["Combat"]
+        },
+        "id_fusion": []
+    },
+    "U23": {
+        "name": "Lotum",
+        "family": [
+            "Amphibian",
+            "Frog"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_LOTUM",
+        "special_fusion": {},
+        "id_fusion": ["U20"]
+    },
+    "U24": {
+        "name": "Zombie Soldier",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ZOMBIE_SOLDIER",
+        "special_fusion": {},
+        "id_fusion": ["U18", "U21"]
+    },
+    "U25": {
+        "name": "Bambuleaf",
+        "family": [
+            "Panda"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BAMBULEAF",
+        "special_fusion": {},
+        "id_fusion": ["U10", "U16", "U22"]
+    },
+    "U27": {
+        "name": "Sycophant",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SYCOPHANT",
+        "special_fusion": {},
+        "id_fusion": ["U24"]
+    },
+    "U28": {
+        "name": "Seagull",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEAGULL",
+        "special_fusion": {},
+        "id_fusion": []
+    },
+    "U29": {
+        "name": "Ent",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ENT",
+        "special_fusion": {},
+        "id_fusion": ["U20"]
+    },
+    "U30": {
+        "name": "Soul of the Alpha",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SOUL_OF_THE_ALPHA",
+        "special_fusion": {},
+        "id_fusion": ["U27"]
+    },
+    "U31": {
+        "name": "Mochibear",
+        "family": [
+            "Panda"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MOCHIBEAR",
+        "special_fusion": {},
+        "id_fusion": ["U25", "U28"]
+    },
+    "U32": {
+        "name": "Magma Slug",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MAGMA_SLUG",
+        "special_fusion": {},
+        "id_fusion": ["U29"]
+    },
+    "U33": {
+        "name": "Flaming Spider",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FLAMING_SPIDER",
+        "special_fusion": {},
+        "id_fusion": ["U30"]
+    },
+    "U34": {
+        "name": "Kiwi",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_KIWI",
+        "special_fusion": {
+            "input1": ["Bird"],
+            "input2": ["uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "U36": {
+        "name": "Bruiser",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BRUISER",
+        "special_fusion": {},
+        "id_fusion": ["U33"]
+    },
+    "U38": {
+        "name": "Stridersurfer",
+        "family": [
+            "Drowned"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_STRIDER_SURFER",
+        "special_fusion": {},
+        "id_fusion": ["U32"]
+    },
+    "U39": {
+        "name": "Rana",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Combat",
+        "type": "Taming",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_RANA",
+        "special_fusion": {
+            "input1": ["Frog"],
+            "input2": ["Combat"]
+        },
+        "id_fusion": []
+    },
+    "U40": {
+        "name": "Termite",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TERMITE",
+        "special_fusion": {
+            "input1": ["Bug"],
+            "input2": ["Mining"]
+        },
+        "id_fusion": []
+    },
+    "U41": {
+        "name": "Flipflopper",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FLIP_FLOPPER",
+        "special_fusion": {},
+        "id_fusion": ["U38"]
+    },
+    "U59": {
+        "name": "Tewtil",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TEWTIL",
+        "special_fusion": {},
+        "id_fusion": ["U41"]
+    },
+    "R1": {
+        "name": "Sylvan",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_SYLVAN",
+        "special_fusion": {
+            "input1": ["Forest", "rare"],
+            "input2": ["epic<"]
+        },
+        "id_fusion": []
+    },
+    "R2": {
+        "name": "Cascade",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CASCADE",
+        "special_fusion": {
+            "input1": ["Water", "rare"],
+            "input2": ["epic<"]
+        },
+        "id_fusion": []
+    },
+    "R3": {
+        "name": "Bolt",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BOLT",
+        "special_fusion": {
+            "input1": ["Combat", "rare"],
+            "input2": ["epic<"]
+        },
+        "id_fusion": []
+    },
+    "R4": {
+        "name": "Bambloom",
+        "family": [
+            "Panda"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BAMBLOOM",
+        "special_fusion": {
+            "input1": ["Panda"],
+            "input2": ["uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "R5": {
+        "name": "Toad",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TOAD",
+        "special_fusion": {
+            "input1": ["Frog"],
+            "input2": ["Forest", "uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "R6": {
+        "name": "Glacite Walker",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GLACITE_WALKER",
+        "special_fusion": {},
+        "id_fusion": ["R3"]
+    },
+    "R7": {
+        "name": "Beaconmite",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BEACONMITE",
+        "special_fusion": {},
+        "id_fusion": ["R1", "R4"]
+    },
+    "R8": {
+        "name": "Lizard King",
+        "family": [
+            "Reptile",
+            "Lizard"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_LIZARD_KING",
+        "special_fusion": {
+            "input1": ["Lizard"],
+            "input2": ["Water", "uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "R9": {
+        "name": "Python",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_PYTHON",
+        "special_fusion": {
+            "input1": ["U21"],
+            "input2": ["Combat", "uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "R10": {
+        "name": "Invisibug",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_INVISIBUG",
+        "special_fusion": {},
+        "id_fusion": ["R7"]
+    },
+    "R11": {
+        "name": "Piranha",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PIRANHA",
+        "special_fusion": {},
+        "id_fusion": ["R2", "R5", "R8"]
+    },
+    "R13": {
+        "name": "Hideongeon",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONGEON",
+        "special_fusion": {
+            "input1": ["Shulker"],
+            "input2": ["R60"]
+        },
+        "id_fusion": []
+    },
+    "R15": {
+        "name": "Lapis Skeleton",
+        "family": [
+            "Lapis"
+        ],
+        "category": "Combat",
+        "type": "Enchanting",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LAPIS_SKELETON",
+        "special_fusion": {
+            "input1": ["C9"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": []
+    },
+    "R16": {
+        "name": "Cropeetle",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CROPEETLE",
+        "special_fusion": {
+            "input1": ["U40"],
+            "input2": ["U22"]
+        },
+        "id_fusion": []
+    },
+    "R18": {
+        "name": "Drowned",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DROWNED",
+        "special_fusion": {},
+        "id_fusion": ["R6", "R9", "R15"]
+    },
+    "R21": {
+        "name": "Star Sentry",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_STAR_SENTRY",
+        "special_fusion": {},
+        "id_fusion": ["R18"]
+    },
+    "R22": {
+        "name": "Hideondra",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONDRA",
+        "special_fusion": {
+            "input1": ["Shulker"],
+            "input2": ["Demon"]
+        },
+        "id_fusion": []
+    },
+    "R23": {
+        "name": "Abyssal Lanternfish",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ABYSSAL_LANTERN",
+        "special_fusion": {},
+        "id_fusion": ["R11"]
+    },
+    "R24": {
+        "name": "Arachne",
+        "family": [
+            "Spider"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ARACHNE",
+        "special_fusion": {},
+        "id_fusion": ["R21"]
+    },
+    "R25": {
+        "name": "Bitbug",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BITBUG",
+        "special_fusion": {},
+        "id_fusion": []
+    },
+    "R27": {
+        "name": "Revenant",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_REVENANT",
+        "special_fusion": {},
+        "id_fusion": ["R24"]
+    },
+    "R29": {
+        "name": "Silentdepth",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SILENTDEPTH",
+        "special_fusion": {},
+        "id_fusion": ["R23"]
+    },
+    "R30": {
+        "name": "Skeletor",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SKELETOR",
+        "special_fusion": {
+            "input1": ["R15"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": ["R27"]
+    },
+    "R31": {
+        "name": "Thyst",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_THYST",
+        "special_fusion": {},
+        "id_fusion": ["R30"]
+    },
+    "R32": {
+        "name": "Seashine",
+        "family": [
+            "Squid"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEA_SHINE",
+        "special_fusion": {},
+        "id_fusion": ["R29"]
+    },
+    "R33": {
+        "name": "Quartzfang",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_QUARTZFANG",
+        "special_fusion": {
+            "input1": ["U6"],
+            "input2": ["Cave Dweller", "R23"]
+        },
+        "id_fusion": []
+    },
+    "R34": {
+        "name": "Hideonring",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONRING",
+        "special_fusion": {
+            "input1": ["Shulker", "rare<"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": []
+    },
+    "R35": {
+        "name": "Snowfin",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water", 
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SNOWFIN",
+        "special_fusion": {},
+        "id_fusion": ["R29"]
+    },
+    "R36": {
+        "name": "Kada Knight",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_KADA_KNIGHT",
+        "special_fusion": {},
+        "id_fusion": ["R31", "R33"]
+    },
+    "R38": {
+        "name": "Carrot King",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CARROT_KING",
+        "special_fusion": {},
+        "id_fusion": ["R35"]
+    },
+    "R39": {
+        "name": "Wither Specter",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_WITHER_SPECTER",
+        "special_fusion": {},
+        "id_fusion": ["R36"]
+    },
+    "R42": {
+        "name": "Matcho",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MATCHO",
+        "special_fusion": {},
+        "id_fusion": ["R39"]
+    },
+    "R43": {
+        "name": "Ladybug",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LADYBUG",
+        "special_fusion": {
+            "input1": ["U40"],
+            "input2": ["R10"]
+        },
+        "id_fusion": []
+    },
+    "R44": {
+        "name": "Lumisquid",
+        "family": [
+            "Squid"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LUMISQUID",
+        "special_fusion": {},
+        "id_fusion": ["R38"]
+    },
+    "R45": {
+        "name": "Crocodile",
+        "family": [
+            "Reptile",
+            "Croco"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CROCODILE",
+        "special_fusion": {},
+        "id_fusion": ["R42"]
+    },
+    "R46": {
+        "name": "Bullfrog",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Foraging",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BULLFROG",
+        "special_fusion": {
+            "input1": ["Frog"],
+            "input2": ["Forest", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "R49": {
+        "name": "Dreadwing",
+        "family": [
+            "Phantom"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DREADWING",
+        "special_fusion": {
+            "input1": ["C4", "C7"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": ["R10", "R13",	"R16", "R22", "R25", "R34", "R43"]
+    },
+    "R50": {
+        "name": "Joydive",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_JOYDIVE",
+        "special_fusion": {},
+        "id_fusion": ["R44", "R46"]
+    },
+    "R51": {
+        "name": "Stalagmight",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_STALAGMIGHT",
+        "special_fusion": {
+            "input1": ["R33"],
+            "input2": ["Cave Dweller", "R29"]
+        },
+        "id_fusion": []
+    },
+    "R52": {
+        "name": "Fungloom",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Forest",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FUNGLOOM",
+        "special_fusion": {
+            "input1": ["Cave Dweller"],
+            "input2": ["Forest", "epic<"]
+        },
+        "id_fusion": ["R49"]
+    },
+    "R53": {
+        "name": "Eel",
+        "family": [
+            "Eel",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_EEL",
+        "special_fusion": {},
+        "id_fusion": ["R50"]
+    },
+    "R54": {
+        "name": "King Cobra",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_KING_COBRA",
+        "special_fusion": {
+            "input1": ["R9"],
+            "input2": ["Combat", "uncommon<"]
+        },
+        "id_fusion": []
+    },
+    "R56": {
+        "name": "Lava Flame",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LAVA_FLAME",
+        "special_fusion": {},
+        "id_fusion": ["R53"]
+    },
+    "R57": {
+        "name": "Draconic",
+        "family": [
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DRACONIC",
+        "special_fusion": {},
+        "id_fusion": ["R45", "R51", "R54"]
+    },
+    "R58": {
+        "name": "Falcon",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FALCON",
+        "special_fusion": {
+            "input1": ["Bird"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": []
+    },
+    "R59": {
+        "name": "Inferno Koi",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_INFERNO_KOI",
+        "special_fusion": {},
+        "id_fusion": ["R56"]
+    },
+    "R60": {
+        "name": "Wither",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_WITHER",
+        "special_fusion": {},
+        "id_fusion": ["R57"]
+    },
+    "R61": {
+        "name": "Gecko",
+        "family": [
+            "Reptile",
+            "Scaled"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_GECKO",
+        "special_fusion": {},
+        "id_fusion": []
+    },
+    "R63": {
+        "name": "Minotaur",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MINOTAUR",
+        "special_fusion": {},
+        "id_fusion": ["R60"]
+    },
+    "R64": {
+        "name": "Hummingbird",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HUMMINGBIRD",
+        "special_fusion": {},
+        "id_fusion": []
+    },
+    "E1": {
+        "name": "Terra",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TERRA",
+        "special_fusion": {
+            "input1": ["Forest", "epic"],
+            "input2": ["legendary<"]
+        },
+        "id_fusion": []
+    },
+    "E2": {
+        "name": "Cryo",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CRYO",
+        "special_fusion": {
+            "input1": ["Water", "epic"],
+            "input2": ["legendary<"]
+        },
+        "id_fusion": []
+    },
+    "E3": {
+        "name": "Aero",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_AERO",
+        "special_fusion": {
+            "input1": ["Combat", "epic"],
+            "input2": ["legendary<"]
+        },
+        "id_fusion": []
+    },
+    "E4": {
+        "name": "Pandarai",
+        "family": [
+            "Panda"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PANDARAI",
+        "special_fusion": {
+            "input1": ["Panda"],
+            "input2": ["rare<"]
+        },
+        "id_fusion": []
+    },
+    "E5": {
+        "name": "Leviathan",
+        "family": [
+            "Reptile",
+            "Lizard"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_LEVIATHAN",
+        "special_fusion": {
+            "input1": ["Lizard"],
+            "input2": ["Water", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E6": {
+        "name": "Alligator",
+        "family": [
+            "Reptile",
+            "Croco"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_ALLIGATOR",
+        "special_fusion": {
+            "input1": ["R45"],
+            "input2": ["Combat", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E7": {
+        "name": "Fenlord",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_FENLORD",
+        "special_fusion": {
+            "input1": ["R46"],
+            "input2": ["Forest", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E9": {
+        "name": "Basilisk",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BASILISK",
+        "special_fusion": {
+            "input1": ["R54"],
+            "input2": ["Combat", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E10": {
+        "name": "Iguana",
+        "family": [
+            "Reptile",
+            "Scaled"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_IGUANA",
+        "special_fusion": {
+            "input1": ["R61"],
+            "input2": ["Forest", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E11": {
+        "name": "Moray Eel",
+        "family": [
+            "Eel",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_MORAY_EEL",
+        "special_fusion": {
+            "input1": ["R53"],
+            "input2": ["Water", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E13": {
+        "name": "Lunar Moth",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LUNAR_MOTH",
+        "special_fusion": {
+            "input1": ["R43"],
+            "input2": ["Bug", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E14": {
+        "name": "Fire Eel",
+        "family": [
+            "Eel",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_FIRE_EEL",
+        "special_fusion": {
+            "input1": ["R53", "E11"],
+            "input2": ["E11", "E31"]
+        },
+        "id_fusion": []
+    },
+    "E15": {
+        "name": "Bal",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BAL",
+        "special_fusion": {},
+        "id_fusion": ["E3", "E6", "E9"]
+    },
+    "E16": {
+        "name": "Hideonsack",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONSACK",
+        "special_fusion": {
+            "input1": ["Shulker", "rare<"],
+            "input2": ["epic<"]
+        },
+        "id_fusion": []
+    },
+    "E17": {
+        "name": "Water Hydra",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_WATER_HYDRA",
+        "special_fusion": {},
+        "id_fusion": ["E2", "E5", "E7", "E11", "E14"]
+    },
+    "E18": {
+        "name": "Flare",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FLARE",
+        "special_fusion": {},
+        "id_fusion": ["E15"]
+    },
+    "E20": {
+        "name": "Loch Emperor",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEA_EMPEROR",
+        "special_fusion": {},
+        "id_fusion": ["E17"]
+    },
+    "E21": {
+        "name": "Prince",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PRINCE",
+        "special_fusion": {},
+        "id_fusion": ["E18"]
+    },
+    "E22": {
+        "name": "Komodo Dragon",
+        "family": [
+            "Reptile",
+            "Scaled"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_KOMODO_DRAGON",
+        "special_fusion": {
+            "input1": ["E10"],
+            "input2": ["Forest", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E24": {
+        "name": "Mimic",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MIMIC",
+        "special_fusion": {},
+        "id_fusion": ["E21"]
+    },
+    "E26": {
+        "name": "Shellwise",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_SHELLWISE",
+        "special_fusion": {},
+        "id_fusion": ["E20"]
+    },
+    "E27": {
+        "name": "Barbarian Duke X",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BARBARIAN_DUKE_X",
+        "special_fusion": {},
+        "id_fusion": ["E24"]
+    },
+    "E28": {
+        "name": "Toucan",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TOUCAN",
+        "special_fusion": {
+            "input1": ["Bird"],
+            "input2": ["epic<"]
+        },
+        "id_fusion": []
+    },
+    "E29": {
+        "name": "Inferno Demonlord",
+        "family": [
+            "Demon"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BURNINGSOUL",
+        "special_fusion": {},
+        "id_fusion": ["E27"]
+    },
+    "E30": {
+        "name": "Caiman",
+        "family": [
+            "Reptile",
+            "Croco"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CAIMAN",
+        "special_fusion": {
+            "input1": ["E6"],
+            "input2": ["Combat", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E31": {
+        "name": "Firefly",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FIREFLY",
+        "special_fusion": {
+            "input1": ["U22"],
+            "input2": ["C30", "U33", "R56", "E18", "E14", "E15", "L28"]
+        },
+        "id_fusion": []
+    },
+    "E32": {
+        "name": "Sea Serpent",
+        "family": [
+            "Eel", 
+            "Serpent",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_SEA_SERPENT",
+        "special_fusion": {
+            "input1": ["E11"],
+            "input2": ["Water", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E33": {
+        "name": "Ghost",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GHOST",
+        "special_fusion": {},
+        "id_fusion": ["E29", "E30"]
+    },
+    "E34": {
+        "name": "XYZ",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_XYZ",
+        "special_fusion": {},
+        "id_fusion": ["E1", "E4", "E10", "E13", "E16", "E22", "E28", "E31"]
+    },
+    "E35": {
+        "name": "Leatherback",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_LEATHERBACK",
+        "special_fusion": {
+            "input1": ["E26"],
+            "input2": ["Water", "rare<"]
+        },
+        "id_fusion": []
+    },
+    "E36": {
+        "name": "Cavernshade",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CAVERNSHADE",
+        "special_fusion": {
+            "input1": ["Cave Dweller", "rare<"],
+            "input2": ["Cave Dweller", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "E37": {
+        "name": "Dragonfly",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DRAGONFLY",
+        "special_fusion": {
+            "input1": ["E31"],
+            "input2": ["Dragon"]
+        },
+        "id_fusion": []
+    },
+    "E39": {
+        "name": "Sphinx",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SPHINX",
+        "special_fusion": {},
+        "id_fusion": ["E33"]
+    },
+    "E42": {
+        "name": "King Minos",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_KING_MINOS",
+        "special_fusion": {},
+        "id_fusion": ["E39"]
+    },
+    "E45": {
+        "name": "Littlefoot",
+        "family": [
+            "Arctic"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LITTLEFOOT",
+        "special_fusion": {},
+        "id_fusion": ["E42"]
+    },
+    "L1": {
+        "name": "Tenebris",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TENEBRIS",
+        "special_fusion": {
+            "input1": ["Forest", "legendary"],
+            "input2": ["Elemental", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "L2": {
+        "name": "Blizzard",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BLIZZARD",
+        "special_fusion": {
+            "input1": ["Water", "legendary"],
+            "input2": ["Elemental", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "L3": {
+        "name": "Tempest",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TEMPEST",
+        "special_fusion": {
+            "input1": ["Combat", "legendary"],
+            "input2": ["Elemental", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "L4": {
+        "name": "Chameleon",
+        "family": [
+            "Reptile"
+        ], 
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 1,
+        "internal_id": "SHARD_CHAMELEON",
+        "special_fusion": {},
+        "id_fusion": []
+    },
+    "L5": {
+        "name": "Nessie",
+        "family": [
+            "Reptile"
+        ], 
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_NESSIE",
+        "special_fusion": {},
+        "id_fusion": ["L2"]
+    },
+    "L6": {
+        "name": "Tiamat",
+        "family": [
+            "Reptile",
+            "Croco"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TIAMAT",
+        "special_fusion": {
+            "input1": ["E30"],
+            "input2": ["Combat", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "L7": {
+        "name": "Wyvern",
+        "family": [
+            "Reptile",
+            "Scaled"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_WYVERN",
+        "special_fusion": {
+            "input1": ["E22"],
+            "input2": ["Forest", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "L8": {
+        "name": "Tortoise",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TORTOISE",
+        "special_fusion": {
+            "input1": ["E35"],
+            "input2": ["Water", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "L9": {
+        "name": "Endstone Protector",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ENDSTONE_PROTECTOR",
+        "special_fusion": {},
+        "id_fusion": ["L3", "L6"]
+    },
+    "L11": {
+        "name": "Naga",
+        "family": [
+            "Eel",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_NAGA",
+        "special_fusion": {
+            "input1": ["E32"],
+            "input2": ["Water", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "L12": {
+        "name": "Lapis Creeper",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LAPIS_CREEPER",
+        "special_fusion": {
+            "input1": ["R15"],
+            "input2": ["E33", "legendary<"]
+        },
+        "id_fusion": []
+    },
+    "L13": {
+        "name": "Wartybug",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_WARTYBUG",
+        "special_fusion": {
+            "input1": ["E37"],
+            "input2": ["E13"]
+        },
+        "id_fusion": []
+    },
+    "L14": {
+        "name": "Spike",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SPIKE",
+        "special_fusion": {},
+        "id_fusion": ["L5", "L8", "L11"]
+    },
+    "L15": {
+        "name": "Kraken",
+        "family": [
+            "Demon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_KRAKEN",
+        "special_fusion": {},
+        "id_fusion": ["L9", "L12"]
+    },
+    "L17": {
+        "name": "Taurus",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TAURUS",
+        "special_fusion": {},
+        "id_fusion": ["L14"]
+    },
+    "L18": {
+        "name": "Daemon",
+        "family": [
+            "Demon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DAEMON",
+        "special_fusion": {
+            "input1": ["L15"],
+            "input2": ["L15"]
+        },
+        "id_fusion": []
+    },
+    "L20": {
+        "name": "Moltenfish",
+        "family": [
+            "Demon"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MOLTENFISH",
+        "special_fusion": {
+            "input1": ["L15"],
+            "input2": ["Water"]
+        },
+        "id_fusion": []
+    },
+    "L23": {
+        "name": "Shinyfish",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SHINYFISH",
+        "special_fusion": {},
+        "id_fusion": ["L17", "L20"]
+    },
+    "L24": {
+        "name": "Ananke",
+        "family": [
+            "Demon",
+            "Bird"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ANANKE",
+        "special_fusion": {
+            "input1": ["L15"],
+            "input2": ["Bird"]
+        },
+        "id_fusion": []
+    },
+    "L25": {
+        "name": "Hideonbox",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONBOX",
+        "special_fusion": {
+            "input1": ["Shulker", "epic<"],
+            "input2": ["legendary<"]
+        },
+        "id_fusion": []
+    },
+    "L26": {
+        "name": "Lord Jawbus",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LORD_JAWBUS",
+        "special_fusion": {},
+        "id_fusion": ["L23"]
+    },
+    "L27": {
+        "name": "Hellwisp",
+        "family": [
+            "Demon"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HELLWISP",
+        "special_fusion": {},
+        "id_fusion": ["L15", "L18", "L24"]
+    },
+    "L28": {
+        "name": "Cinderbat",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CINDER_BAT",
+        "special_fusion": {},
+        "id_fusion": ["L1", "L7", "L13", "L25"]
+    },
+    "L29": {
+        "name": "Megalith",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_MEGALITH",
+        "special_fusion": {
+            "input1": ["L8"],
+            "input2": ["Water", "epic<"]
+        },
+        "id_fusion": []
+    },
+    "L30": {
+        "name": "Power Dragon",
+        "family": [
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_POWER_DRAGON",
+        "special_fusion": {},
+        "id_fusion": ["L27"]
+    },
+    "L31": {
+        "name": "Condor",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CONDOR",
+        "special_fusion": {
+            "input1": ["Bird"],
+            "input2": ["legendary<"]
+        },
+        "id_fusion": []
+    },
+    "L32": {
+        "name": "Sun Fish",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SUN_FISH",
+        "special_fusion": {
+            "input1": ["L23"],
+            "input2": ["C30", "U33", "R56", "E18", "E14", "E15", "L28"]
+        },
+        "id_fusion": []
+    },
+    "L33": {
+        "name": "Apex Dragon",
+        "family": [
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_APEX_DRAGON",
+        "special_fusion": {
+            "input1": ["L30"],
+            "input2": ["Any"]
+        },
+        "id_fusion": []
+    },
+    "L34": {
+        "name": "Dodo",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DODO",
+        "special_fusion": {
+            "input1": ["L31"],
+            "input2": ["legendary<"]
+        },
+        "id_fusion": []
+    },
+    "L36": {
+        "name": "Jormung",
+        "family": [
+            "Demon",
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_JORMUNG",
+        "special_fusion": {
+            "input1": ["L30"],
+            "input2": ["L15"]
+        },
+        "id_fusion": []
+    },
+    "L39": {
+        "name": "Etherdrake",
+        "family": [
+            "Demon",
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ETHERDRAKE",
+        "special_fusion": {
+            "input1": ["L33"],
+            "input2": ["L15"]
+        },
+        "id_fusion": []
+    },
+    "L41": {
+        "name": "Galaxy Fish",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GALAXY_FISH",
+        "special_fusion": {
+            "input1": ["L32"],
+            "input2": ["L32"]
+        },
+        "id_fusion": []
+    },
+    "L42": {
+        "name": "Molthorn",
+        "family": [
+            "Demon",
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MOLTHORN",
+        "special_fusion": {
+            "input1": ["L39"],
+            "input2": ["L36"]
+        },
+        "id_fusion": []
+    },
+    "L44": {
+        "name": "Starborn",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_STARBORN",
+        "special_fusion": {
+            "input1": ["Elemental", "legendary"],
+            "input2": ["L41"]
+        },
+        "id_fusion": []
+    },
+    "L46": {
+        "name": "Cocoaleech",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_COCOALEECH",
+        "special_fusion": {},
+        "id_fusion": ["L28", "L31", "L34"]
+    },
+    "L47": {
+        "name": "Titanoboa",
+        "family": [
+            "Reptile"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TITANOBOA",
+        "special_fusion": {},
+        "id_fusion": ["L26", "L29", "L32", "L41", "L44"]
+    },
+    "L48": {
+        "name": "Thorn",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_THORN",
+        "special_fusion": {},
+        "id_fusion": ["L30", "L33", "L36", "L39", "L42"]
+    },
+    "L51": {
+        "name": "Scarf",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SCARF",
+        "special_fusion": {},
+        "id_fusion": ["L48"]
+    }
+}

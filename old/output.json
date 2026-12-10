@@ -1,0 +1,3751 @@
+{
+    "C1": {
+        "name": "Grove",
+        "attribute": "Nature Elemental",
+        "family": [ "Elemental" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Forest", "Common" ],
+                    "input2": [ "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "C2": {
+        "name": "Mist",
+        "attribute": "Fog Elemental",
+        "family": [ "Elemental" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Water", "Common" ],
+                    "input2": [ "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "C3": {
+        "name": "Flash",
+        "attribute": "Light Elemental",
+        "family": [ "Elemental" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Combat", "Common" ],
+                    "input2": [ "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "C4": {
+        "name": "Phanpyre",
+        "attribute": "Nocturnal Animal",
+        "family": [ "Phantom" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C5": {
+        "name": "Cod",
+        "attribute": "Cheapstake",
+        "family": [ "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C6": {
+        "name": "Howling Spirit",
+        "attribute": "Animal Resistance",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C7": {
+        "name": "Phanflare",
+        "attribute": "Moonglade Mastery",
+        "family": [ "Phantom" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C8": {
+        "name": "Dumpster Diver",
+        "attribute": "Aquatic Resistance",
+        "family": [ "Trash Lover" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C9": {
+        "name": "Lapis Zombie",
+        "attribute": "Experience",
+        "family": [ "Lapis" ],
+        "category": "Combat",
+        "skill": "Enchanting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C10": {
+        "name": "Hideonleaf",
+        "attribute": "Mossy Box",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C11": {
+        "name": "Verdant",
+        "attribute": "Forest Fishing",
+        "family": [ "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C12": {
+        "name": "Chill",
+        "attribute": "Skeletal Ruler",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C13": {
+        "name": "Fly",
+        "attribute": "Fortunate Farmer",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C14": {
+        "name": "Bogged",
+        "attribute": "Creature Fisher",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C15": {
+        "name": "Voracious Spider",
+        "attribute": "Arthropod Resistance",
+        "family": [ "Spider" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C16": {
+        "name": "Hideongift",
+        "attribute": "Happy Box",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Shulker" ],
+                    "input2": [ "Common+" ]
+                }
+            ]
+        }
+    },
+    "C17": {
+        "name": "Birries",
+        "attribute": "Yummy",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C18": {
+        "name": "Tank Zombie",
+        "attribute": "Undead Resistance",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C19": {
+        "name": "Crow",
+        "attribute": "Fig Sharpening",
+        "family": [ "Bird", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C20": {
+        "name": "Tadgang",
+        "attribute": "Unity is Strength",
+        "family": [ "Amphibian", "Frog" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C21": {
+        "name": "Zealot",
+        "attribute": "Ender Resistance",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C22": {
+        "name": "Rabbit Mafioso",
+        "attribute": "Hitman Cooldown",
+        "family": [ "Crime" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C23": {
+        "name": "Coralot",
+        "attribute": "Bucket Lover",
+        "family": [ "Amphibian", "Axolotl" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C24": {
+        "name": "Harpy",
+        "attribute": "Tree Lurker",
+        "family": [ "Bird" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Bird" ],
+                    "input2": [ "Combat" ]
+                }
+            ]
+        }
+    },
+    "C25": {
+        "name": "Mudworm",
+        "attribute": "Visitor Bait",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C26": {
+        "name": "Lotusfish",
+        "attribute": "Lotus Trophy",
+        "family": [ "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C27": {
+        "name": "Golden Ghoul",
+        "attribute": "Midas Touch",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C28": {
+        "name": "Locust",
+        "attribute": "Crop Speed",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C29": {
+        "name": "Azure",
+        "attribute": "Forest Strength",
+        "family": [ "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C30": {
+        "name": "Bezal",
+        "attribute": "Blazing Resistance",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C31": {
+        "name": "Stag Beetle",
+        "attribute": "Woodland Resistance",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C32": {
+        "name": "Inkling",
+        "attribute": "Fisherman",
+        "family": [ "Squid" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C33": {
+        "name": "Yog",
+        "attribute": "Yog Membrane",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C34": {
+        "name": "Boreal Owl",
+        "attribute": "Owl Friend",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Taming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Bird" ],
+                    "input2": [ "Common+" ]
+                }
+            ]
+        }
+    },
+    "C35": {
+        "name": "Newt",
+        "attribute": "Decent Karma",
+        "family": [ "Lizard", "Reptile" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Axolotl" ],
+                    "input2": [ "Water" ]
+                }
+            ]
+        }
+    },
+    "C36": {
+        "name": "Miner Zombie",
+        "attribute": "Rotten Pickaxe",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C37": {
+        "name": "Flitter",
+        "attribute": "Fortunate Miner",
+        "family": [ "Cave Dweller" ],
+        "category": "Forest",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C38": {
+        "name": "Tepid",
+        "attribute": "Lake Fishing",
+        "family": [ "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C39": {
+        "name": "Cretan Bull",
+        "attribute": "Mythological Resistance",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C40": {
+        "name": "Ant",
+        "attribute": "Queen Tracker",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C41": {
+        "name": "Cavernfish",
+        "attribute": "Cave Fishing",
+        "family": [ "Cave Dweller", "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C42": {
+        "name": "Strongarm",
+        "attribute": "Frozen Resistance",
+        "family": [ "Arctic" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C43": {
+        "name": "Hideonsun",
+        "attribute": "Gold Box",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C44": {
+        "name": "Haggard",
+        "attribute": "Skeletal Resistance",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C45": {
+        "name": "Honeyhog",
+        "attribute": "Honey Speed",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C46": {
+        "name": "Shyworm",
+        "attribute": "Subterranean Resistance",
+        "family": [ "Cave Dweller" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C47": {
+        "name": "Brineling",
+        "attribute": "Arcane Resistance",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C48": {
+        "name": "Chocobun",
+        "attribute": "Rabbit Youth",
+        "family": [ "Crime" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C61" ],
+                    "input2": [ "Crime" ]
+                }
+            ]
+        }
+    },
+    "C49": {
+        "name": "Foxtrot",
+        "attribute": "Foraging Speed",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C52": {
+        "name": "Firefox",
+        "attribute": "Torrhus Mastery",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C55": {
+        "name": "Groundhog",
+        "attribute": "Diurnal Animal",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C56": {
+        "name": "Timil",
+        "attribute": "Torrhus Diver",
+        "family": [ "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C58": {
+        "name": "Blue Jay",
+        "attribute": "Airborne Resistance",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C61": {
+        "name": "Bunbun",
+        "attribute": "Chocolate Speed",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C64": {
+        "name": "Honeybuzz",
+        "attribute": "Honey Haul",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "C67": {
+        "name": "Pollendart",
+        "attribute": "Honey Luck",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U1": {
+        "name": "Bramble",
+        "attribute": "Wood Elemental",
+        "family": [ "Elemental" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Forest", "Uncommon" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "U2": {
+        "name": "Tide",
+        "attribute": "Water Elemental",
+        "family": [ "Elemental" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Water", "Uncommon" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "U3": {
+        "name": "Quake",
+        "attribute": "Stone Elemental",
+        "family": [ "Elemental" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Combat", "Uncommon" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "U4": {
+        "name": "Sparrow",
+        "attribute": "Fig Collector",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U5": {
+        "name": "Goldfin",
+        "attribute": "Gold Bait",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C27" ],
+                    "input2": [ "Water" ]
+                }
+            ]
+        }
+    },
+    "U6": {
+        "name": "Troglobyte",
+        "attribute": "Mountain Climber",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Cave Dweller" ],
+                    "input2": [ "Combat" ]
+                }
+            ]
+        }
+    },
+    "U7": {
+        "name": "Hideoncave",
+        "attribute": "Bigger Box",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Mining",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Shulker" ],
+                    "input2": [ "Cave Dweller" ]
+                }
+            ]
+        }
+    },
+    "U8": {
+        "name": "Salamander",
+        "attribute": "Good Karma",
+        "family": [ "Lizard", "Reptile" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C35" ],
+                    "input2": [ "Water" ]
+                }
+            ]
+        }
+    },
+    "U9": {
+        "name": "Cuboa",
+        "attribute": "Echo of Boxes",
+        "family": [ "Reptile", "Serpent" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Shulker" ],
+                    "input2": [ "Reptile" ]
+                }
+            ]
+        }
+    },
+    "U10": {
+        "name": "Field Mouse",
+        "attribute": "Pest Luck",
+        "family": [ "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U11": {
+        "name": "Mossybit",
+        "attribute": "Forest Trap",
+        "family": [ "Amphibian", "Frog" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C20" ],
+                    "input2": [ "Forest" ]
+                }
+            ]
+        }
+    },
+    "U12": {
+        "name": "Rain Slime",
+        "attribute": "Mana Steal",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U14": {
+        "name": "Wetwing",
+        "attribute": "Humanoid Ruler",
+        "family": [ "Drowned" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U15": {
+        "name": "Seer",
+        "attribute": "Dragon Shortbow Improvement",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U16": {
+        "name": "Heron",
+        "attribute": "Mangrove Sharpening",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U17": {
+        "name": "Sea Witch",
+        "attribute": "Witch's Fortune",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Alchemy",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U18": {
+        "name": "Obsidian Defender",
+        "attribute": "Speed",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U19": {
+        "name": "Cricket",
+        "attribute": "Pest Fortune",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U20": {
+        "name": "Salmon",
+        "attribute": "Lost and Found",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U21": {
+        "name": "Viper",
+        "attribute": "Hunter's Fang",
+        "family": [ "Reptile", "Serpent" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "U9" ],
+                    "input2": [ "Combat" ]
+                }
+            ]
+        }
+    },
+    "U22": {
+        "name": "Praying Mantis",
+        "attribute": "Pest Ruler",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U23": {
+        "name": "Lotum",
+        "attribute": "Lily Tracker",
+        "family": [ "Amphibian", "Frog" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U24": {
+        "name": "Zombie Soldier",
+        "attribute": "Undead Ruler",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U25": {
+        "name": "Bambuleaf",
+        "attribute": "Strong Arms",
+        "family": [ "Panda" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U26": {
+        "name": "Treasure Hoarder",
+        "attribute": "Dwarven Training",
+        "family": [ "Cave Dweller" ],
+        "category": "Water",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U27": {
+        "name": "Sycophant",
+        "attribute": "Life Recovery",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U28": {
+        "name": "Seagull",
+        "attribute": "Mangrove Collector",
+        "family": [ "Bird", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U29": {
+        "name": "Ent",
+        "attribute": "Woodland Ruler",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U30": {
+        "name": "Soul of the Alpha",
+        "attribute": "Combo",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U31": {
+        "name": "Mochibear",
+        "attribute": "Strong Legs",
+        "family": [ "Panda" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U32": {
+        "name": "Magma Slug",
+        "attribute": "Infection",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U33": {
+        "name": "Flaming Spider",
+        "attribute": "Arthropod Ruler",
+        "family": [ "Spider" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U34": {
+        "name": "Kiwi",
+        "attribute": "Kat's Favorite",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Taming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Bird" ],
+                    "input2": [ "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "U36": {
+        "name": "Zealot Bruiser",
+        "attribute": "Ender Ruler",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U38": {
+        "name": "Stridersurfer",
+        "attribute": "Magmatic Ruler",
+        "family": [ "Drowned" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U39": {
+        "name": "Rana",
+        "attribute": "Battle Frog",
+        "family": [ "Amphibian", "Frog" ],
+        "category": "Combat",
+        "skill": "Taming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Frog" ],
+                    "input2": [ "Combat" ]
+                }
+            ]
+        }
+    },
+    "U40": {
+        "name": "Earthworm",
+        "attribute": "Infiltration",
+        "family": [ "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Bug" ],
+                    "input2": [ "Mining" ]
+                }
+            ]
+        }
+    },
+    "U41": {
+        "name": "Flipflopper",
+        "attribute": "Golden Frog",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U42": {
+        "name": "Polaris",
+        "attribute": "Frozen Ruler",
+        "family": [ "Arctic" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U43": {
+        "name": "Treefrog",
+        "attribute": "Foraging Frog",
+        "family": [ "Amphibian", "Frog" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U44": {
+        "name": "Bayou Sludge",
+        "attribute": "Compost Speed",
+        "family": [ "Trash Lover" ],
+        "category": "Water",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U45": {
+        "name": "Areita",
+        "attribute": "Battle Arachnid",
+        "family": [ "Spider" ],
+        "category": "Combat",
+        "skill": "Taming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U46": {
+        "name": "Bluebird",
+        "attribute": "Airborne Ruler",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U47": {
+        "name": "Osedax",
+        "attribute": "Flexible Fisher",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U48": {
+        "name": "Duplico",
+        "attribute": "Arcane Ruler",
+        "family": [ "Poltergeist" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U49": {
+        "name": "Litterbug",
+        "attribute": "Buckle Fisher",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U50": {
+        "name": "Water Snake",
+        "attribute": "Titanoboa Tracker",
+        "family": [ "Reptile", "Scaled", "Serpent" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U51": {
+        "name": "Gazer",
+        "attribute": "Zealot Tracker",
+        "family": [ "Demon" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U52": {
+        "name": "Honeybug",
+        "attribute": "Visitor Honey",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U53": {
+        "name": "Shuddersquid",
+        "attribute": "Yeti Tracker",
+        "family": [ "Squid" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U55": {
+        "name": "Solsnatcher",
+        "attribute": "Soul Snatcher",
+        "family": [ "Phantom" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U56": {
+        "name": "Sepialot",
+        "attribute": "Bucket Greed",
+        "family": [ "Axolotl" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U57": {
+        "name": "Honey Badger",
+        "attribute": "Honey Serendipity",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U58": {
+        "name": "Driftling",
+        "attribute": "Subterranean Ruler",
+        "family": [ "Cave Dweller" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U59": {
+        "name": "Tewtil",
+        "attribute": "Lily Puncher",
+        "family": [ "Reptile", "Turtle" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U60": {
+        "name": "Minos Hunter",
+        "attribute": "Mythological Ruler",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U61": {
+        "name": "Woodchucker",
+        "attribute": "Builder Discount",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U62": {
+        "name": "Solar",
+        "attribute": "Starlyn Training",
+        "family": [ "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U63": {
+        "name": "Parched",
+        "attribute": "Visitor Compost",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U64": {
+        "name": "Bloodbat",
+        "attribute": "Bartender Discount",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U65": {
+        "name": "Dustybit",
+        "attribute": "Combat Trap",
+        "family": [ "Frog" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C20" ],
+                    "input2": [ "Combat" ]
+                }
+            ]
+        }
+    },
+    "U67": {
+        "name": "Woodlouse",
+        "attribute": "Visitor Cheese",
+        "family": [ "Bug", "Crustacean", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U68": {
+        "name": "Ember",
+        "attribute": "Galatea Training",
+        "family": [ "Tropical Fish" ],
+        "category": "Water",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U69": {
+        "name": "Cheeky Tiki",
+        "attribute": "Bayou Treasure",
+        "family": [ "Creation" ],
+        "category": "Combat",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U70": {
+        "name": "Red Panda",
+        "attribute": "Visitor Plant",
+        "family": [ "Panda" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U71": {
+        "name": "Sprawl",
+        "attribute": "Animal Ruler",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U72": {
+        "name": "Sneaky Tiki",
+        "attribute": "Tiki Tracker",
+        "family": [ "Creation" ],
+        "category": "Combat",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U73": {
+        "name": "Packrat",
+        "attribute": "Fiesta Fortune",
+        "family": [ "Cave Dweller" ],
+        "category": "Forest",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U75": {
+        "name": "Shrieky Tiki",
+        "attribute": "Construct Ruler",
+        "family": [ "Creation" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U76": {
+        "name": "Woodpecker",
+        "attribute": "Helix Timber",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U78": {
+        "name": "Honeymite",
+        "attribute": "Mite Spawner",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U79": {
+        "name": "Queen Ant",
+        "attribute": "Elusive Ruler",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C40" ],
+                    "input2": [ "E49" ]
+                }
+            ]
+        }
+    },
+    "U82": {
+        "name": "Hawk",
+        "attribute": "Helix Collector",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U85": {
+        "name": "June Bug",
+        "attribute": "Ticket Discount",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U88": {
+        "name": "Dung Beetle",
+        "attribute": "Visitor Dung",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U91": {
+        "name": "Rat",
+        "attribute": "Sprayonator Serendipity",
+        "family": [ "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U94": {
+        "name": "Keeled Slug",
+        "attribute": "Bonus Pest Chance",
+        "family": [ "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U97": {
+        "name": "Mite",
+        "attribute": "Filter Upgrade",
+        "family": [ "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U100": {
+        "name": "Moth",
+        "attribute": "Pest Cooldown",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U103": {
+        "name": "Mosquito",
+        "attribute": "Enchanted Farmer",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "U106": {
+        "name": "Rabbit Cat",
+        "attribute": "Legendary Rabbit Luck",
+        "family": [ "Crime" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R1": {
+        "name": "Sylvan",
+        "attribute": "Forest Elemental",
+        "family": [ "Elemental" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Forest", "Rare" ],
+                    "input2": [ "Epic+" ]
+                }
+            ]
+        }
+    },
+    "R2": {
+        "name": "Cascade",
+        "attribute": "Torrent Elemental",
+        "family": [ "Elemental" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Water", "Rare" ],
+                    "input2": [ "Epic+" ]
+                }
+            ]
+        }
+    },
+    "R3": {
+        "name": "Bolt",
+        "attribute": "Lightning Elemental",
+        "family": [ "Elemental" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Combat", "Rare" ],
+                    "input2": [ "Epic+" ]
+                }
+            ]
+        }
+    },
+    "R4": {
+        "name": "Bambloom",
+        "attribute": "Animal Expertise",
+        "family": [ "Panda" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Panda" ],
+                    "input2": [ "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "R5": {
+        "name": "Toad",
+        "attribute": "Frog Legs",
+        "family": [ "Amphibian", "Frog" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Frog" ],
+                    "input2": [ "Forest", "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "R6": {
+        "name": "Glacite Walker",
+        "attribute": "Essence of Ice",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R7": {
+        "name": "Beaconmite",
+        "attribute": "Beacon Zealot",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R8": {
+        "name": "Lizard King",
+        "attribute": "Great Karma",
+        "family": [ "Lizard", "Reptile" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Lizard" ],
+                    "input2": [ "Water", "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "R9": {
+        "name": "Python",
+        "attribute": "Hunter's Pressure",
+        "family": [ "Reptile", "Serpent" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "U21" ],
+                    "input2": [ "Combat", "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "R10": {
+        "name": "Invisibug",
+        "attribute": "Fancy Visit",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R11": {
+        "name": "Piranha",
+        "attribute": "Moonglade Serendipity",
+        "family": [ "Treasure Fish" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R13": {
+        "name": "Hideongeon",
+        "attribute": "Catacombs Box",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Shulker" ],
+                    "input2": [ "R60" ]
+                }
+            ]
+        }
+    },
+    "R15": {
+        "name": "Lapis Skeleton",
+        "attribute": "Bone Font",
+        "family": [ "Lapis" ],
+        "category": "Combat",
+        "skill": "Enchanting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C9" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "R16": {
+        "name": "Beetle",
+        "attribute": "Crop Bug",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R18": {
+        "name": "Drowned",
+        "attribute": "Undead Fortune",
+        "family": [ "Drowned" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R19": {
+        "name": "Vulture",
+        "attribute": "Helix Sharpening",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R21": {
+        "name": "Star Sentry",
+        "attribute": "Atomized Mithril",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R22": {
+        "name": "Hideondra",
+        "attribute": "Kuudra's Box",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Shulker" ],
+                    "input2": [ "Demon" ]
+                }
+            ]
+        }
+    },
+    "R23": {
+        "name": "Abyssal Lanternfish",
+        "attribute": "Dwarven Serendipity",
+        "family": [ "Treasure Fish" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R24": {
+        "name": "Arachne",
+        "attribute": "Essence of Arthropods",
+        "family": [ "Spider" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R25": {
+        "name": "Bitbug",
+        "attribute": "Cookie Eater",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R26": {
+        "name": "Lava Leech",
+        "attribute": "Essence of Crimson",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R27": {
+        "name": "Revenant",
+        "attribute": "Essence of Unliving",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R28": {
+        "name": "Folf",
+        "attribute": "Catacombs Cap",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "U30" ],
+                    "input2": [ "Epic+" ]
+                }
+            ]
+        }
+    },
+    "R29": {
+        "name": "Silentdepth",
+        "attribute": "Crystal Serendipity",
+        "family": [ "Treasure Fish" ],
+        "category": "Water",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R30": {
+        "name": "Skeletor",
+        "attribute": "Deadeye",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R15" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "R31": {
+        "name": "Thyst",
+        "attribute": "Atomized Crystals",
+        "family": [ "Cave Dweller" ],
+        "category": "Forest",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R32": {
+        "name": "Seashine",
+        "attribute": "Diamond Frog",
+        "family": [ "Squid" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R33": {
+        "name": "Quartzfang",
+        "attribute": "Quartz Speed",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "U6" ],
+                    "input2": [ "Cave Dweller", "R23" ]
+                }
+            ]
+        }
+    },
+    "R34": {
+        "name": "Hideonring",
+        "attribute": "Accessory Size",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Shulker", "Rare+" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "R35": {
+        "name": "Snowfin",
+        "attribute": "Winter's Serendipity",
+        "family": [ "Treasure Fish" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R36": {
+        "name": "Kada Knight",
+        "attribute": "Lifeline",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R37": {
+        "name": "Hummingbird",
+        "attribute": "Chop",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R38": {
+        "name": "Carrot King",
+        "attribute": "Rabbit Crew",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R39": {
+        "name": "Wither Spectre",
+        "attribute": "Breeze",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R40": {
+        "name": "Badger",
+        "attribute": "Battle Tracker",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R42": {
+        "name": "Matcho",
+        "attribute": "Ignition",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R43": {
+        "name": "Ladybug",
+        "attribute": "Pretty Clothes",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "U40" ],
+                    "input2": [ "R10" ]
+                }
+            ]
+        }
+    },
+    "R44": {
+        "name": "Lumisquid",
+        "attribute": "Extreme Pressure",
+        "family": [ "Squid" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R45": {
+        "name": "Crocodile",
+        "attribute": "Pure Reptile",
+        "family": [ "Croco", "Reptile" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R46": {
+        "name": "Wild Hog",
+        "attribute": "Animal Fortune",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C55" ],
+                    "input2": [ "C45" ]
+                }
+            ]
+        }
+    },
+    "R47": {
+        "name": "Bullfrog",
+        "attribute": "Berry Enjoyer",
+        "family": [ "Amphibian", "Frog" ],
+        "category": "Water",
+        "skill": "Foraging",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Frog" ],
+                    "input2": [ "Forest", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "R49": {
+        "name": "Dreadwing",
+        "attribute": "Essence of the Forest",
+        "family": [ "Phantom" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "C4", "C7" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "R50": {
+        "name": "Joydive",
+        "attribute": "Deep Diving",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R51": {
+        "name": "Stalagmight",
+        "attribute": "Atomized Glacite",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R33" ],
+                    "input2": [ "Cave Dweller", "R29" ]
+                }
+            ]
+        }
+    },
+    "R52": {
+        "name": "Fungloom",
+        "attribute": "Fungy Luck",
+        "family": [ "Cave Dweller" ],
+        "category": "Forest",
+        "skill": "Mining",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Cave Dweller" ],
+                    "input2": [ "Forest", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "R53": {
+        "name": "Eel",
+        "attribute": "Eelastic",
+        "family": [ "Amphibian", "Eel" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R54": {
+        "name": "King Cobra",
+        "attribute": "Hunter's Grasp",
+        "family": [ "Reptile", "Serpent" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R9" ],
+                    "input2": [ "Combat", "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "R55": {
+        "name": "Hewver",
+        "attribute": "Critter Fortune",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R56": {
+        "name": "Lava Flame",
+        "attribute": "Blazing Fortune",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R57": {
+        "name": "Draconic",
+        "attribute": "Essence of Dragons",
+        "family": [ "Dragon" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R58": {
+        "name": "Falcon",
+        "attribute": "Battle Experience",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Taming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Bird" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "R59": {
+        "name": "Inferno Koi",
+        "attribute": "Crimson Serendipity",
+        "family": [ "Treasure Fish" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R60": {
+        "name": "Wither",
+        "attribute": "Essence of Wither",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R61": {
+        "name": "Gecko",
+        "attribute": "Echo of Sharpening",
+        "family": [ "Reptile", "Scaled" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R62": {
+        "name": "Wiki Tiki",
+        "attribute": "Construct Fortune",
+        "family": [ "Creation", "Elusive" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Creation", "Epic+" ],
+                    "input2": [ "U75", "U72", "U69" ]
+                }
+            ]
+        }
+    },
+    "R63": {
+        "name": "Minotaur",
+        "attribute": "Mythological Fortune",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R64": {
+        "name": "Hivethief",
+        "attribute": "Cubic Fortune",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R65": {
+        "name": "Maggot",
+        "attribute": "Boot Fisher",
+        "family": [ "Bug", "Trash Lover" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Trash Lover" ],
+                    "input2": [ "Bug", "Uncommon+" ]
+                }
+            ]
+        }
+    },
+    "R66": {
+        "name": "Snoozle",
+        "attribute": "Sleepy Spread",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R67": {
+        "name": "Parakeet",
+        "attribute": "Flying Fortune",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R68": {
+        "name": "Thunder",
+        "attribute": "Thunder Speed",
+        "family": [ "Elusive" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R69": {
+        "name": "Rockmite",
+        "attribute": "Cavernous Tracker",
+        "family": [ "Bug", "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R70": {
+        "name": "Anteater",
+        "attribute": "Floor Fortune",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "U79" ],
+                    "input2": [ "R54" ]
+                }
+            ]
+        }
+    },
+    "R72": {
+        "name": "Scrappy",
+        "attribute": "Scrap Chance",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R73": {
+        "name": "Hideyho",
+        "attribute": "Elusive Fortune",
+        "family": [ "Poltergeist" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R74": {
+        "name": "Mantis Shrimp",
+        "attribute": "Great Treasure",
+        "family": [ "Crustacean" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R75": {
+        "name": "Chuckwalla",
+        "attribute": "Subterranean Fortune",
+        "family": [ "Lizard", "Reptile" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R76": {
+        "name": "Hideonfloor",
+        "attribute": "Woodland Fortune",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R77": {
+        "name": "Gimmiegold",
+        "attribute": "Greedy Goblin",
+        "family": [ "Treasure Fish" ],
+        "category": "Water",
+        "skill": "Taming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R78": {
+        "name": "Billygoat",
+        "attribute": "Frozen Fortune",
+        "family": [ "Arctic" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R79": {
+        "name": "Hideonwall",
+        "attribute": "Arcane Fortune",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R80": {
+        "name": "Nozzlenose",
+        "attribute": "Underwater Tracker",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R81": {
+        "name": "Stoneworm",
+        "attribute": "Refined Luck",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R82": {
+        "name": "Fluffling",
+        "attribute": "Foraging Tracker",
+        "family": [ "Panda" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R83": {
+        "name": "Stingray",
+        "attribute": "Torrhus Serendipity",
+        "family": [ "Treasure Fish" ],
+        "category": "Water",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R84": {
+        "name": "Zombuddy",
+        "attribute": "Mutation Serendipity",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R85": {
+        "name": "Puck",
+        "attribute": "Forest Serendipity",
+        "family": [ "Poltergeist" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R86": {
+        "name": "Troodon",
+        "attribute": "Essence of Fossils",
+        "family": [ "Dinosaur" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R87": {
+        "name": "Black Widow",
+        "attribute": "Arthropod Fortune",
+        "family": [ "Elusive", "Spider" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R88": {
+        "name": "Pangolin",
+        "attribute": "Atomized Whispers",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R89": {
+        "name": "Giant Water Bug",
+        "attribute": "Aquatic Fortune",
+        "family": [ "Bug" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R91": {
+        "name": "Murkbat",
+        "attribute": "Rekindle",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R92": {
+        "name": "Goldolot",
+        "attribute": "Echo of Buckets",
+        "family": [ "Axolotl" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R94": {
+        "name": "Rabbit Neighbor",
+        "attribute": "Mythic Rabbit Luck",
+        "family": [ "Crime" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R95": {
+        "name": "Torrid",
+        "attribute": "First Sweep",
+        "family": [ "Poltergeist" ],
+        "category": "Water",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "R97": {
+        "name": "Drybark",
+        "attribute": "Axe Cooldown",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E1": {
+        "name": "Terra",
+        "attribute": "Earth Elemental",
+        "family": [ "Elemental" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Forest", "Epic" ],
+                    "input2": [ "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "E2": {
+        "name": "Cryo",
+        "attribute": "Frost Elemental",
+        "family": [ "Elemental" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Water", "Epic" ],
+                    "input2": [ "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "E3": {
+        "name": "Aero",
+        "attribute": "Wind Elemental",
+        "family": [ "Elemental" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Combat", "Epic" ],
+                    "input2": [ "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "E4": {
+        "name": "Pandarai",
+        "attribute": "Foraging Wisdom",
+        "family": [ "Panda" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Panda" ],
+                    "input2": [ "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E5": {
+        "name": "Leviathan",
+        "attribute": "Excellent Karma",
+        "family": [ "Lizard", "Reptile" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Lizard" ],
+                    "input2": [ "Water", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E6": {
+        "name": "Alligator",
+        "attribute": "Echo of Resistance",
+        "family": [ "Croco", "Reptile" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R45" ],
+                    "input2": [ "Combat", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E7": {
+        "name": "Fenlord",
+        "attribute": "Berry Mogul",
+        "family": [ "Amphibian", "Frog" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R47" ],
+                    "input2": [ "Forest", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E8": {
+        "name": "Abyssal Miner",
+        "attribute": "Pickaxe Cooldown",
+        "family": [ "Cave Dweller" ],
+        "category": "Water",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E9": {
+        "name": "Basilisk",
+        "attribute": "Hunter's Suppress",
+        "family": [ "Reptile", "Serpent" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R54" ],
+                    "input2": [ "Combat", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E10": {
+        "name": "Iguana",
+        "attribute": "Echo of Atomized",
+        "family": [ "Reptile", "Scaled" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R61" ],
+                    "input2": [ "Forest", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E11": {
+        "name": "Moray Eel",
+        "attribute": "Lucky Rod",
+        "family": [ "Amphibian", "Eel" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R53" ],
+                    "input2": [ "Water", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E12": {
+        "name": "Special Zealot",
+        "attribute": "Special Upgrades",
+        "family": [ "Elusive" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E13": {
+        "name": "Lunar Moth",
+        "attribute": "Lunar Power",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R43" ],
+                    "input2": [ "Bug", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E14": {
+        "name": "Fire Eel",
+        "attribute": "Trophy Hunter",
+        "family": [ "Amphibian", "Eel" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R53" ],
+                    "input2": [ "E11" ]
+                },
+                {
+                    "input1": [ "E11" ],
+                    "input2": [ "C52", "E31" ]
+                }
+            ]
+        }
+    },
+    "E15": {
+        "name": "Bal",
+        "attribute": "Deep Technique",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E16": {
+        "name": "Hideonsack",
+        "attribute": "Sack Size",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Shulker", "Rare+" ],
+                    "input2": [ "Epic+" ]
+                }
+            ]
+        }
+    },
+    "E17": {
+        "name": "Water Hydra",
+        "attribute": "Fishing Speed",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E18": {
+        "name": "Flare",
+        "attribute": "Infernal Ruler",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E19": {
+        "name": "Murderwing",
+        "attribute": "Sky High",
+        "family": [ "Phantom" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Phantom" ],
+                    "input2": [ "Epic+" ]
+                }
+            ]
+        }
+    },
+    "E20": {
+        "name": "Loch Emperor",
+        "attribute": "Sea Wisdom",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E21": {
+        "name": "Prince",
+        "attribute": "Reborn",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E22": {
+        "name": "Komodo Dragon",
+        "attribute": "Echo of Essence",
+        "family": [ "Reptile", "Scaled" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E10" ],
+                    "input2": [ "Forest", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E23": {
+        "name": "Blue Crab",
+        "attribute": "Outstanding Fisher",
+        "family": [ "Crustacean" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Crustacean", "Rare+" ],
+                    "input2": [ "Treasure Fish", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E24": {
+        "name": "Mimic",
+        "attribute": "Faker",
+        "family": [ "Elusive", "Poltergeist" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E25": {
+        "name": "Wolverine",
+        "attribute": "Slayer Progress",
+        "family": [ "Elusive" ],
+        "category": "Forest",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E26": {
+        "name": "Shellwise",
+        "attribute": "Shell",
+        "family": [ "Reptile", "Turtle" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E27": {
+        "name": "Barbarian Duke X",
+        "attribute": "Warrior",
+        "family": [ "Elusive" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E28": {
+        "name": "Toucan",
+        "attribute": "Why Not More",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Taming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Bird" ],
+                    "input2": [ "Epic+" ]
+                }
+            ]
+        }
+    },
+    "E30": {
+        "name": "Caiman",
+        "attribute": "Echo of Ruler",
+        "family": [ "Croco", "Reptile" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E6" ],
+                    "input2": [ "Combat", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E31": {
+        "name": "Firefly",
+        "attribute": "Solar Power",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "U22" ],
+                    "input2": [ "C30", "L28", "E18", "R56", "E14", "E15", "U33" ]
+                }
+            ]
+        }
+    },
+    "E32": {
+        "name": "Sea Serpent",
+        "attribute": "Echo of Hunter",
+        "family": [ "Amphibian", "Eel", "Serpent" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E11" ],
+                    "input2": [ "Water", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E33": {
+        "name": "Ghost",
+        "attribute": "Veil",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E34": {
+        "name": "XYZ",
+        "attribute": "Mana Regeneration",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E35": {
+        "name": "Leatherback",
+        "attribute": "Hunt Wisdom",
+        "family": [ "Reptile", "Turtle" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E26" ],
+                    "input2": [ "Water", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "E36": {
+        "name": "Cavernshade",
+        "attribute": "Cavern Wisdom",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Cave Dweller", "Rare+" ],
+                    "input2": [ "Cave Dweller", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "E37": {
+        "name": "Dragonfly",
+        "attribute": "Garden Wisdom",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E31" ],
+                    "input2": [ "Dragon" ]
+                }
+            ]
+        }
+    },
+    "E39": {
+        "name": "Sphinx",
+        "attribute": "Mythological Tracker",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E42": {
+        "name": "King Minos",
+        "attribute": "King of Greed",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E43": {
+        "name": "Dive Ghast",
+        "attribute": "Ghastly Distraction",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E44": {
+        "name": "Silkbreeze",
+        "attribute": "Forager's Fortune",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E45": {
+        "name": "Gemzie",
+        "attribute": "Devouring Spread",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E46": {
+        "name": "Rabbit Godmother",
+        "attribute": "Divine Rabbit Luck",
+        "family": [ "Crime" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E47": {
+        "name": "Giant Isopod",
+        "attribute": "Fisher's Fortune",
+        "family": [ "Crustacean", "Elusive" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E48": {
+        "name": "Inferno Demonlord",
+        "attribute": "Attack Speed",
+        "family": [ "Demon" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E49": {
+        "name": "Queen Bee",
+        "attribute": "Honey Refill",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E51": {
+        "name": "Bonzo",
+        "attribute": "Catacombs Explorer",
+        "family": [ "Demon" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E52": {
+        "name": "Beeheemoth",
+        "attribute": "Lathering Greed",
+        "family": [ "Bug", "Elusive" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E49" ],
+                    "input2": [ "E13" ]
+                }
+            ]
+        }
+    },
+    "E54": {
+        "name": "Scarf",
+        "attribute": "Catacombs Graduate",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E57": {
+        "name": "Thorn",
+        "attribute": "Dominance",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E58": {
+        "name": "Mountain Goat",
+        "attribute": "Social Wisdom",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E60": {
+        "name": "Scatha",
+        "attribute": "Glossy Fortune",
+        "family": [ "Cave Dweller" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "E63": {
+        "name": "Nilbog",
+        "attribute": "Royal Riches",
+        "family": [ "Cave Dweller", "Poltergeist" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R77" ],
+                    "input2": [ "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "E66": {
+        "name": "Littlefoot",
+        "attribute": "Freezing Spread",
+        "family": [ "Arctic" ],
+        "category": "Combat",
+        "skill": "Mining",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L1": {
+        "name": "Tenebris",
+        "attribute": "Shadow Elemental",
+        "family": [ "Elemental" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Forest", "Legendary" ],
+                    "input2": [ "Elemental", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "L2": {
+        "name": "Blizzard",
+        "attribute": "Snow Elemental",
+        "family": [ "Elemental" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Water", "Legendary" ],
+                    "input2": [ "Elemental", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "L3": {
+        "name": "Tempest",
+        "attribute": "Storm Elemental",
+        "family": [ "Elemental" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Combat", "Legendary" ],
+                    "input2": [ "Elemental", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "L4": {
+        "name": "Chameleon",
+        "attribute": "Reptiloid",
+        "family": [ "Reptile" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L5": {
+        "name": "Nessie",
+        "attribute": "Loch Hook",
+        "family": [ "Reptile" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L6": {
+        "name": "Tiamat",
+        "attribute": "Echo of Echoes",
+        "family": [ "Croco", "Reptile" ],
+        "category": "Combat",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E30" ],
+                    "input2": [ "Combat", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "L7": {
+        "name": "Wyvern",
+        "attribute": "Echo of Wisdom",
+        "family": [ "Reptile", "Scaled" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E22" ],
+                    "input2": [ "Forest", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "L8": {
+        "name": "Tortoise",
+        "attribute": "Cloak Improvement",
+        "family": [ "Reptile", "Turtle" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E35" ],
+                    "input2": [ "Water", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "L9": {
+        "name": "End Stone Protector",
+        "attribute": "Unlimited Fortitude",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L10": {
+        "name": "Rabbit Godfather",
+        "attribute": "Egg Finder",
+        "family": [ "Crime" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E46" ],
+                    "input2": [ "Combat", "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "L11": {
+        "name": "Naga",
+        "attribute": "Charmed",
+        "family": [ "Amphibian", "Eel" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E32" ],
+                    "input2": [ "Water", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "L12": {
+        "name": "Lapis Creeper",
+        "attribute": "Book Wisdom",
+        "family": [ "Lapis" ],
+        "category": "Combat",
+        "skill": "Enchanting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "R15" ],
+                    "input2": [ "E33", "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "L13": {
+        "name": "Wartybug",
+        "attribute": "Wart Eater",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E37" ],
+                    "input2": [ "E13" ]
+                }
+            ]
+        }
+    },
+    "L14": {
+        "name": "Spike",
+        "attribute": "Payback",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L15": {
+        "name": "Kraken",
+        "attribute": "Vitality",
+        "family": [ "Demon" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L17": {
+        "name": "Taurus",
+        "attribute": "Unlimited Torment",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L18": {
+        "name": "Daemon",
+        "attribute": "Pity",
+        "family": [ "Demon" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L15" ],
+                    "input2": [ "L15" ]
+                }
+            ]
+        }
+    },
+    "L20": {
+        "name": "Moltenfish",
+        "attribute": "Star Bait",
+        "family": [ "Demon" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L15" ],
+                    "input2": [ "Water" ]
+                }
+            ]
+        }
+    },
+    "L21": {
+        "name": "Doomspiral",
+        "attribute": "Echo of Tracking",
+        "family": [ "Demon", "Elemental" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L22": {
+        "name": "Macaw",
+        "attribute": "Splendor",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L23": {
+        "name": "Shinyfish",
+        "attribute": "Help From Above",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L24": {
+        "name": "Ananke",
+        "attribute": "Wings of Destiny",
+        "family": [ "Bird", "Demon" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L15" ],
+                    "input2": [ "Bird" ]
+                }
+            ]
+        }
+    },
+    "L25": {
+        "name": "Hideonbox",
+        "attribute": "Tuning Box",
+        "family": [ "Shulker" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Shulker", "Epic+" ],
+                    "input2": [ "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "L26": {
+        "name": "Lord Jawbus",
+        "attribute": "Crimson Hook",
+        "family": [ "Creation", "Elusive" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L27": {
+        "name": "Hellwisp",
+        "attribute": "Matriarch Cubs",
+        "family": [ "Demon" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L28": {
+        "name": "Cinderbat",
+        "attribute": "Magic Find",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L29": {
+        "name": "Megalith",
+        "attribute": "Hunter's Karma",
+        "family": [ "Reptile", "Turtle" ],
+        "category": "Water",
+        "skill": "Hunting",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L8" ],
+                    "input2": [ "Water", "Epic+" ]
+                }
+            ]
+        }
+    },
+    "L30": {
+        "name": "Power Dragon",
+        "attribute": "Elite",
+        "family": [ "Dragon" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L31": {
+        "name": "Condor",
+        "attribute": "Pet Wisdom",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Taming",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Bird" ],
+                    "input2": [ "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "L32": {
+        "name": "Sun Fish",
+        "attribute": "Starborn",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L23" ],
+                    "input2": [ "C30", "L28", "E18", "R56", "E14", "E15", "U33" ]
+                }
+            ]
+        }
+    },
+    "L33": {
+        "name": "Apex Dragon",
+        "attribute": "Veteran",
+        "family": [ "Dragon" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L30" ],
+                    "input2": [ "any" ]
+                }
+            ]
+        }
+    },
+    "L34": {
+        "name": "Dodo",
+        "attribute": "Tracking",
+        "family": [ "Bird" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L31" ],
+                    "input2": [ "Legendary+" ]
+                }
+            ]
+        }
+    },
+    "L35": {
+        "name": "Queen Snake",
+        "attribute": "Queenly Echo",
+        "family": [ "Reptile", "Scaled", "Serpent" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E49" ],
+                    "input2": [ "U79" ]
+                }
+            ]
+        }
+    },
+    "L36": {
+        "name": "Jormung",
+        "attribute": "Unlimited Power",
+        "family": [ "Demon", "Dragon" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L30" ],
+                    "input2": [ "L15" ]
+                }
+            ]
+        }
+    },
+    "L38": {
+        "name": "Ghost Crab",
+        "attribute": "Treasure Fisher",
+        "family": [ "Crustacean" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "E23" ],
+                    "input2": [ "Poltergeist", "Rare+" ]
+                }
+            ]
+        }
+    },
+    "L39": {
+        "name": "Etherdrake",
+        "attribute": "Unlimited Energy",
+        "family": [ "Demon", "Dragon" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L33" ],
+                    "input2": [ "L15" ]
+                }
+            ]
+        }
+    },
+    "L40": {
+        "name": "Grizzly Bear",
+        "attribute": "Tough Claws",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Foraging",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L41": {
+        "name": "Galaxy Fish",
+        "attribute": "Ultimate DNA",
+        "family": [ "" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L32" ],
+                    "input2": [ "L32" ]
+                }
+            ]
+        }
+    },
+    "L42": {
+        "name": "Molthorn",
+        "attribute": "Almighty Echo",
+        "family": [ "Demon", "Dragon" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "L39" ],
+                    "input2": [ "L36" ]
+                }
+            ]
+        }
+    },
+    "L44": {
+        "name": "Starborn",
+        "attribute": "Echo of Elemental",
+        "family": [ "Elemental" ],
+        "category": "Water",
+        "skill": "Global",
+        "fusion": {
+            "special": [
+                {
+                    "input1": [ "Elemental", "Legendary" ],
+                    "input2": [ "L41" ]
+                }
+            ]
+        }
+    },
+    "L45": {
+        "name": "Primordial",
+        "attribute": "Cocoon Chance",
+        "family": [ "Spider" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L46": {
+        "name": "Cocoaleech",
+        "attribute": "Groovy Radar",
+        "family": [ "Bug" ],
+        "category": "Forest",
+        "skill": "Hunting",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L47": {
+        "name": "Titanoboa",
+        "attribute": "Bayou Hook",
+        "family": [ "Elusive", "Reptile", "Serpent", "Scaled" ],
+        "category": "Water",
+        "skill": "Fishing",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L49": {
+        "name": "Rainbug",
+        "attribute": "Miracle Chance",
+        "family": [ "Bug", "Miracle" ],
+        "category": "Forest",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L52": {
+        "name": "Flora",
+        "attribute": "Unique Bonus",
+        "family": [ "" ],
+        "category": "Forest",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L54": {
+        "name": "Paragon",
+        "attribute": "Slayer Discount",
+        "family": [ "" ],
+        "category": "Combat",
+        "skill": "Combat",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L57": {
+        "name": "Timestalk Clone",
+        "attribute": "Greenhouse Speed",
+        "family": [ "Poltergeist" ],
+        "category": "Combat",
+        "skill": "Farming",
+        "fusion": {
+            "special": []
+        }
+    },
+    "L60": {
+        "name": "Wumpa",
+        "attribute": "Cold Resistance",
+        "family": [ "Arctic" ],
+        "category": "Combat",
+        "skill": "Global",
+        "fusion": {
+            "special": []
+        }
+    }
+}

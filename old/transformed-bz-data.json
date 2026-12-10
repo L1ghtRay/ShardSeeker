@@ -1,0 +1,1136 @@
+{
+    "SHARD_SALMON": {
+        "buy_offer": 6335.0,
+        "sell_offer": 6399.0,
+        "insta_buy_volume": 619598,
+        "insta_sell_volume": 959709
+    },
+    "SHARD_MEGALITH": {
+        "buy_offer": 247498.1,
+        "sell_offer": 249998.1,
+        "insta_buy_volume": 39685,
+        "insta_sell_volume": 6509
+    },
+    "SHARD_CARROT_KING": {
+        "buy_offer": 118797.7,
+        "sell_offer": 119997.7,
+        "insta_buy_volume": 14614,
+        "insta_sell_volume": 6640
+    },
+    "SHARD_BAL": {
+        "buy_offer": 398990.6,
+        "sell_offer": 403020.8,
+        "insta_buy_volume": 12425,
+        "insta_sell_volume": 6187
+    },
+    "SHARD_DODO": {
+        "buy_offer": 1653300.0,
+        "sell_offer": 1670000.0,
+        "insta_buy_volume": 6197,
+        "insta_sell_volume": 165
+    },
+    "SHARD_BITBUG": {
+        "buy_offer": 2207574.6,
+        "sell_offer": 2229873.3,
+        "insta_buy_volume": 7775,
+        "insta_sell_volume": 1254
+    },
+    "SHARD_PEST": {
+        "buy_offer": 57945.8,
+        "sell_offer": 63724.6,
+        "insta_buy_volume": 350778,
+        "insta_sell_volume": 408181
+    },
+    "SHARD_NESSIE": {
+        "buy_offer": 311718.2,
+        "sell_offer": 314866.9,
+        "insta_buy_volume": 15941,
+        "insta_sell_volume": 6382
+    },
+    "SHARD_LAVA_FLAME": {
+        "buy_offer": 38531.6,
+        "sell_offer": 38920.8,
+        "insta_buy_volume": 79325,
+        "insta_sell_volume": 36558
+    },
+    "SHARD_OBSIDIAN_DEFENDER": {
+        "buy_offer": 14815.3,
+        "sell_offer": 14964.9,
+        "insta_buy_volume": 97254,
+        "insta_sell_volume": 39607
+    },
+    "SHARD_TIAMAT": {
+        "buy_offer": 358404.2,
+        "sell_offer": 362024.4,
+        "insta_buy_volume": 33830,
+        "insta_sell_volume": 3985
+    },
+    "SHARD_SPHINX": {
+        "buy_offer": 71535.3,
+        "sell_offer": 72257.9,
+        "insta_buy_volume": 44477,
+        "insta_sell_volume": 35032
+    },
+    "SHARD_WITHER_SPECTER": {
+        "buy_offer": 26726.2,
+        "sell_offer": 26996.2,
+        "insta_buy_volume": 75832,
+        "insta_sell_volume": 36305
+    },
+    "SHARD_PRINCE": {
+        "buy_offer": 330156.7,
+        "sell_offer": 333491.6,
+        "insta_buy_volume": 14601,
+        "insta_sell_volume": 4257
+    },
+    "SHARD_TROGLOBYTE": {
+        "buy_offer": 60845.7,
+        "sell_offer": 61460.3,
+        "insta_buy_volume": 143530,
+        "insta_sell_volume": 19867
+    },
+    "SHARD_KING_MINOS": {
+        "buy_offer": 532598.0,
+        "sell_offer": 537977.8,
+        "insta_buy_volume": 10786,
+        "insta_sell_volume": 5058
+    },
+    "SHARD_BOREAL_OWL": {
+        "buy_offer": 652627.0,
+        "sell_offer": 659219.2,
+        "insta_buy_volume": 11705,
+        "insta_sell_volume": 3351
+    },
+    "SHARD_GOLDEN_GHOUL": {
+        "buy_offer": 15492.4,
+        "sell_offer": 15648.9,
+        "insta_buy_volume": 138610,
+        "insta_sell_volume": 82693
+    },
+    "SHARD_TEMPEST": {
+        "buy_offer": 316799.7,
+        "sell_offer": 319999.7,
+        "insta_buy_volume": 18086,
+        "insta_sell_volume": 948
+    },
+    "SHARD_NIGHT_SQUID": {
+        "buy_offer": 57157.8,
+        "sell_offer": 57735.2,
+        "insta_buy_volume": 68780,
+        "insta_sell_volume": 14281
+    },
+    "SHARD_WARTYBUG": {
+        "buy_offer": 2066694.5,
+        "sell_offer": 2212899.4,
+        "insta_buy_volume": 2928,
+        "insta_sell_volume": 106
+    },
+    "SHARD_HUMMINGBIRD": {
+        "buy_offer": 276795.6,
+        "sell_offer": 279591.5,
+        "insta_buy_volume": 26815,
+        "insta_sell_volume": 19453
+    },
+    "SHARD_GECKO": {
+        "buy_offer": 889414.2,
+        "sell_offer": 898398.2,
+        "insta_buy_volume": 18503,
+        "insta_sell_volume": 12982
+    },
+    "SHARD_BASILISK": {
+        "buy_offer": 274224.7,
+        "sell_offer": 276994.6,
+        "insta_buy_volume": 11516,
+        "insta_sell_volume": 785
+    },
+    "SHARD_PYTHON": {
+        "buy_offer": 279044.2,
+        "sell_offer": 281862.8,
+        "insta_buy_volume": 58648,
+        "insta_sell_volume": 6579
+    },
+    "SHARD_SKELETOR": {
+        "buy_offer": 243902.5,
+        "sell_offer": 246366.2,
+        "insta_buy_volume": 52227,
+        "insta_sell_volume": 17254
+    },
+    "SHARD_THORN": {
+        "buy_offer": 222956.3,
+        "sell_offer": 225208.4,
+        "insta_buy_volume": 23176,
+        "insta_sell_volume": 18386
+    },
+    "SHARD_BEZAL": {
+        "buy_offer": 19831.4,
+        "sell_offer": 20031.7,
+        "insta_buy_volume": 261000,
+        "insta_sell_volume": 59012
+    },
+    "SHARD_HERON": {
+        "buy_offer": 197998.8,
+        "sell_offer": 199998.8,
+        "insta_buy_volume": 33456,
+        "insta_sell_volume": 1836
+    },
+    "SHARD_FLARE": {
+        "buy_offer": 37104.4,
+        "sell_offer": 37479.2,
+        "insta_buy_volume": 146128,
+        "insta_sell_volume": 144677
+    },
+    "SHARD_KING_COBRA": {
+        "buy_offer": 271740.5,
+        "sell_offer": 274485.4,
+        "insta_buy_volume": 40523,
+        "insta_sell_volume": 4736
+    },
+    "SHARD_VERDANT": {
+        "buy_offer": 3831.2,
+        "sell_offer": 3869.9,
+        "insta_buy_volume": 749229,
+        "insta_sell_volume": 869443
+    },
+    "SHARD_SHINYFISH": {
+        "buy_offer": 232645.8,
+        "sell_offer": 234995.8,
+        "insta_buy_volume": 116921,
+        "insta_sell_volume": 49531
+    },
+    "SHARD_ENT": {
+        "buy_offer": 7035.9,
+        "sell_offer": 7107.0,
+        "insta_buy_volume": 111612,
+        "insta_sell_volume": 63841
+    },
+    "SHARD_AERO": {
+        "buy_offer": 197997.2,
+        "sell_offer": 199997.2,
+        "insta_buy_volume": 30822,
+        "insta_sell_volume": 2278
+    },
+    "SHARD_HARPY": {
+        "buy_offer": 188096.6,
+        "sell_offer": 189996.6,
+        "insta_buy_volume": 72129,
+        "insta_sell_volume": 45150
+    },
+    "SHARD_ALLIGATOR": {
+        "buy_offer": 312813.6,
+        "sell_offer": 315973.3,
+        "insta_buy_volume": 53428,
+        "insta_sell_volume": 21892
+    },
+    "SHARD_SEA_SERPENT": {
+        "buy_offer": 479684.4,
+        "sell_offer": 484529.7,
+        "insta_buy_volume": 28021,
+        "insta_sell_volume": 1923
+    },
+    "SHARD_PRAYING_MANTIS": {
+        "buy_offer": 198845.7,
+        "sell_offer": 200854.2,
+        "insta_buy_volume": 60108,
+        "insta_sell_volume": 10125
+    },
+    "SHARD_DROWNED": {
+        "buy_offer": 22481.6,
+        "sell_offer": 22708.7,
+        "insta_buy_volume": 87647,
+        "insta_sell_volume": 31579
+    },
+    "SHARD_HIDEONDRA": {
+        "buy_offer": 404268.1,
+        "sell_offer": 408351.6,
+        "insta_buy_volume": 9670,
+        "insta_sell_volume": 3746
+    },
+    "SHARD_IGUANA": {
+        "buy_offer": 788552.8,
+        "sell_offer": 796518.0,
+        "insta_buy_volume": 12153,
+        "insta_sell_volume": 651
+    },
+    "SHARD_TIDE": {
+        "buy_offer": 47519.0,
+        "sell_offer": 47999.0,
+        "insta_buy_volume": 59367,
+        "insta_sell_volume": 4229
+    },
+    "SHARD_LOTUM": {
+        "buy_offer": 194827.0,
+        "sell_offer": 196795.0,
+        "insta_buy_volume": 38123,
+        "insta_sell_volume": 14908
+    },
+    "SHARD_HIDEONLEAF": {
+        "buy_offer": 79000.0,
+        "sell_offer": 79164.3,
+        "insta_buy_volume": 388308,
+        "insta_sell_volume": 533263
+    },
+    "SHARD_BLIZZARD": {
+        "buy_offer": 338583.2,
+        "sell_offer": 342003.2,
+        "insta_buy_volume": 12812,
+        "insta_sell_volume": 695
+    },
+    "SHARD_EEL": {
+        "buy_offer": 323680.0,
+        "sell_offer": 326949.5,
+        "insta_buy_volume": 17807,
+        "insta_sell_volume": 7785
+    },
+    "SHARD_FENLORD": {
+        "buy_offer": 321748.9,
+        "sell_offer": 324998.9,
+        "insta_buy_volume": 7436,
+        "insta_sell_volume": 1008
+    },
+    "SHARD_HIDEONBOX": {
+        "buy_offer": 2100973.2,
+        "sell_offer": 2122195.2,
+        "insta_buy_volume": 5561,
+        "insta_sell_volume": 561
+    },
+    "SHARD_HIDEONSACK": {
+        "buy_offer": 989979.7,
+        "sell_offer": 999979.5,
+        "insta_buy_volume": 5390,
+        "insta_sell_volume": 392
+    },
+    "SHARD_BARBARIAN_DUKE_X": {
+        "buy_offer": 263433.5,
+        "sell_offer": 266094.4,
+        "insta_buy_volume": 63360,
+        "insta_sell_volume": 25976
+    },
+    "SHARD_WYVERN": {
+        "buy_offer": 999355.1,
+        "sell_offer": 1009449.6,
+        "insta_buy_volume": 7539,
+        "insta_sell_volume": 523
+    },
+    "SHARD_RAIN_SLIME": {
+        "buy_offer": 19136.5,
+        "sell_offer": 19329.8,
+        "insta_buy_volume": 89041,
+        "insta_sell_volume": 33279
+    },
+    "SHARD_MATCHO": {
+        "buy_offer": 165167.2,
+        "sell_offer": 166835.6,
+        "insta_buy_volume": 20887,
+        "insta_sell_volume": 7590
+    },
+    "SHARD_GLACITE_WALKER": {
+        "buy_offer": 10583.8,
+        "sell_offer": 11445.7,
+        "insta_buy_volume": 923487,
+        "insta_sell_volume": 1197209
+    },
+    "SHARD_KADA_KNIGHT": {
+        "buy_offer": 19359.1,
+        "sell_offer": 19554.6,
+        "insta_buy_volume": 82526,
+        "insta_sell_volume": 29521
+    },
+    "SHARD_SEA_EMPEROR": {
+        "buy_offer": 117957.1,
+        "sell_offer": 126286.8,
+        "insta_buy_volume": 35855,
+        "insta_sell_volume": 19506
+    },
+    "SHARD_FLASH": {
+        "buy_offer": 37618.1,
+        "sell_offer": 37998.1,
+        "insta_buy_volume": 177392,
+        "insta_sell_volume": 14589
+    },
+    "SHARD_MORAY_EEL": {
+        "buy_offer": 340929.9,
+        "sell_offer": 355999.4,
+        "insta_buy_volume": 8238,
+        "insta_sell_volume": 382
+    },
+    "SHARD_CASCADE": {
+        "buy_offer": 184891.6,
+        "sell_offer": 186759.2,
+        "insta_buy_volume": 20567,
+        "insta_sell_volume": 2916
+    },
+    "SHARD_HELLWISP": {
+        "buy_offer": 48414.3,
+        "sell_offer": 51673.4,
+        "insta_buy_volume": 575025,
+        "insta_sell_volume": 656287
+    },
+    "SHARD_MUDWORM": {
+        "buy_offer": 78311.8,
+        "sell_offer": 79102.8,
+        "insta_buy_volume": 48611,
+        "insta_sell_volume": 42345
+    },
+    "SHARD_TOAD": {
+        "buy_offer": 185640.6,
+        "sell_offer": 187515.8,
+        "insta_buy_volume": 11752,
+        "insta_sell_volume": 1694
+    },
+    "SHARD_MOSSYBIT": {
+        "buy_offer": 46413.4,
+        "sell_offer": 46882.2,
+        "insta_buy_volume": 59990,
+        "insta_sell_volume": 47047
+    },
+    "SHARD_MOCHIBEAR": {
+        "buy_offer": 65001.5,
+        "sell_offer": 69662.1,
+        "insta_buy_volume": 143667,
+        "insta_sell_volume": 115438
+    },
+    "SHARD_SPIKE": {
+        "buy_offer": 90778.1,
+        "sell_offer": 91695.0,
+        "insta_buy_volume": 47228,
+        "insta_sell_volume": 24851
+    },
+    "SHARD_FIRE_EEL": {
+        "buy_offer": 83536.6,
+        "sell_offer": 84380.4,
+        "insta_buy_volume": 107557,
+        "insta_sell_volume": 51959
+    },
+    "SHARD_VORACIOUS_SPIDER": {
+        "buy_offer": 12828.1,
+        "sell_offer": 12957.7,
+        "insta_buy_volume": 132843,
+        "insta_sell_volume": 90359
+    },
+    "SHARD_MIMIC": {
+        "buy_offer": 922889.2,
+        "sell_offer": 938999.7,
+        "insta_buy_volume": 9441,
+        "insta_sell_volume": 2375
+    },
+    "SHARD_MIST": {
+        "buy_offer": 31909.1,
+        "sell_offer": 32231.4,
+        "insta_buy_volume": 122740,
+        "insta_sell_volume": 39476
+    },
+    "SHARD_TORTOISE": {
+        "buy_offer": 304227.5,
+        "sell_offer": 307300.5,
+        "insta_buy_volume": 16919,
+        "insta_sell_volume": 5149
+    },
+    "SHARD_SHELLWISE": {
+        "buy_offer": 118748.3,
+        "sell_offer": 119947.8,
+        "insta_buy_volume": 302596,
+        "insta_sell_volume": 410452
+    },
+    "SHARD_STAR_SENTRY": {
+        "buy_offer": 39501.0,
+        "sell_offer": 39900.0,
+        "insta_buy_volume": 95621,
+        "insta_sell_volume": 40694
+    },
+    "SHARD_LUMISQUID": {
+        "buy_offer": 85191.4,
+        "sell_offer": 86051.9,
+        "insta_buy_volume": 27619,
+        "insta_sell_volume": 9238
+    },
+    "SHARD_CHAMELEON": {
+        "buy_offer": 1600000.9,
+        "sell_offer": 1675703.6,
+        "insta_buy_volume": 14676,
+        "insta_sell_volume": 21246
+    },
+    "SHARD_LIZARD_KING": {
+        "buy_offer": 295019.7,
+        "sell_offer": 297999.7,
+        "insta_buy_volume": 27283,
+        "insta_sell_volume": 4239
+    },
+    "SHARD_SOUL_OF_THE_ALPHA": {
+        "buy_offer": 29397.8,
+        "sell_offer": 29694.7,
+        "insta_buy_volume": 68846,
+        "insta_sell_volume": 26741
+    },
+    "SHARD_PHANPYRE": {
+        "buy_offer": 65142.9,
+        "sell_offer": 65800.9,
+        "insta_buy_volume": 118373,
+        "insta_sell_volume": 84324
+    },
+    "SHARD_ANANKE": {
+        "buy_offer": 1784760.0,
+        "sell_offer": 1802787.9,
+        "insta_buy_volume": 2993,
+        "insta_sell_volume": 375
+    },
+    "SHARD_THYST": {
+        "buy_offer": 55784.5,
+        "sell_offer": 56348.0,
+        "insta_buy_volume": 76033,
+        "insta_sell_volume": 24355
+    },
+    "SHARD_CAIMAN": {
+        "buy_offer": 223930.2,
+        "sell_offer": 223930.2,
+        "insta_buy_volume": 28205,
+        "insta_sell_volume": 2576
+    },
+    "SHARD_CONDOR": {
+        "buy_offer": 573610.0,
+        "sell_offer": 579404.0,
+        "insta_buy_volume": 6774,
+        "insta_sell_volume": 196
+    },
+    "SHARD_VIPER": {
+        "buy_offer": 201223.4,
+        "sell_offer": 222048.5,
+        "insta_buy_volume": 68352,
+        "insta_sell_volume": 49170
+    },
+    "SHARD_AZURE": {
+        "buy_offer": 3833.5,
+        "sell_offer": 3872.2,
+        "insta_buy_volume": 448601,
+        "insta_sell_volume": 449044
+    },
+    "SHARD_ENDSTONE_PROTECTOR": {
+        "buy_offer": 455147.6,
+        "sell_offer": 459745.1,
+        "insta_buy_volume": 18981,
+        "insta_sell_volume": 16900
+    },
+    "SHARD_YOG": {
+        "buy_offer": 47519.1,
+        "sell_offer": 47999.1,
+        "insta_buy_volume": 48401,
+        "insta_sell_volume": 18207
+    },
+    "SHARD_CROW": {
+        "buy_offer": 197998.5,
+        "sell_offer": 199998.5,
+        "insta_buy_volume": 89208,
+        "insta_sell_volume": 10490
+    },
+    "SHARD_CHILL": {
+        "buy_offer": 6586.3,
+        "sell_offer": 6652.8,
+        "insta_buy_volume": 822874,
+        "insta_sell_volume": 948051
+    },
+    "SHARD_BOLT": {
+        "buy_offer": 72268.7,
+        "sell_offer": 72998.7,
+        "insta_buy_volume": 62798,
+        "insta_sell_volume": 7366
+    },
+    "SHARD_CORALOT": {
+        "buy_offer": 84219.1,
+        "sell_offer": 90899.7,
+        "insta_buy_volume": 141735,
+        "insta_sell_volume": 170108
+    },
+    "SHARD_QUARTZFANG": {
+        "buy_offer": 205308.3,
+        "sell_offer": 207382.1,
+        "insta_buy_volume": 24266,
+        "insta_sell_volume": 2518
+    },
+    "SHARD_HIDEONCAVE": {
+        "buy_offer": 296986.1,
+        "sell_offer": 299986.0,
+        "insta_buy_volume": 38133,
+        "insta_sell_volume": 7137
+    },
+    "SHARD_CINDER_BAT": {
+        "buy_offer": 96523.0,
+        "sell_offer": 97498.0,
+        "insta_buy_volume": 84956,
+        "insta_sell_volume": 49683
+    },
+    "SHARD_WATER_HYDRA": {
+        "buy_offer": 202935.2,
+        "sell_offer": 204985.1,
+        "insta_buy_volume": 38403,
+        "insta_sell_volume": 4214
+    },
+    "SHARD_DREADWING": {
+        "buy_offer": 73067.1,
+        "sell_offer": 73805.2,
+        "insta_buy_volume": 19946,
+        "insta_sell_volume": 15870
+    },
+    "SHARD_PIRANHA": {
+        "buy_offer": 296999.3,
+        "sell_offer": 299999.3,
+        "insta_buy_volume": 100391,
+        "insta_sell_volume": 55604
+    },
+    "SHARD_LUNAR_MOTH": {
+        "buy_offer": 921266.9,
+        "sell_offer": 930572.6,
+        "insta_buy_volume": 12727,
+        "insta_sell_volume": 912
+    },
+    "SHARD_LEATHERBACK": {
+        "buy_offer": 250825.1,
+        "sell_offer": 253358.7,
+        "insta_buy_volume": 21540,
+        "insta_sell_volume": 2058
+    },
+    "SHARD_NEWT": {
+        "buy_offer": 234910.3,
+        "sell_offer": 255311.5,
+        "insta_buy_volume": 68190,
+        "insta_sell_volume": 9517
+    },
+    "SHARD_HIDEONGEON": {
+        "buy_offer": 1730790.7,
+        "sell_offer": 1748273.4,
+        "insta_buy_volume": 11846,
+        "insta_sell_volume": 263
+    },
+    "SHARD_SUN_FISH": {
+        "buy_offer": 645997.4,
+        "sell_offer": 652522.6,
+        "insta_buy_volume": 4859,
+        "insta_sell_volume": 4195
+    },
+    "SHARD_DRAGONFLY": {
+        "buy_offer": 1732494.0,
+        "sell_offer": 1749993.9,
+        "insta_buy_volume": 6160,
+        "insta_sell_volume": 236
+    },
+    "SHARD_POWER_DRAGON": {
+        "buy_offer": 272310.8,
+        "sell_offer": 275061.4,
+        "insta_buy_volume": 63562,
+        "insta_sell_volume": 42560
+    },
+    "SHARD_CROCODILE": {
+        "buy_offer": 384170.7,
+        "sell_offer": 388051.2,
+        "insta_buy_volume": 12110,
+        "insta_sell_volume": 2757
+    },
+    "SHARD_CUBOA": {
+        "buy_offer": 292794.6,
+        "sell_offer": 295752.1,
+        "insta_buy_volume": 30294,
+        "insta_sell_volume": 1363
+    },
+    "SHARD_SALAMANDER": {
+        "buy_offer": 264325.9,
+        "sell_offer": 266995.9,
+        "insta_buy_volume": 42314,
+        "insta_sell_volume": 4576
+    },
+    "SHARD_SPARROW": {
+        "buy_offer": 282983.2,
+        "sell_offer": 285841.6,
+        "insta_buy_volume": 37598,
+        "insta_sell_volume": 2345
+    },
+    "SHARD_BRUISER": {
+        "buy_offer": 11048.3,
+        "sell_offer": 11159.9,
+        "insta_buy_volume": 208470,
+        "insta_sell_volume": 239345
+    },
+    "SHARD_PHANFLARE": {
+        "buy_offer": 68773.6,
+        "sell_offer": 69468.3,
+        "insta_buy_volume": 85586,
+        "insta_sell_volume": 52108
+    },
+    "SHARD_DRACONIC": {
+        "buy_offer": 108893.7,
+        "sell_offer": 109993.6,
+        "insta_buy_volume": 63580,
+        "insta_sell_volume": 64321
+    },
+    "SHARD_GALAXY_FISH": {
+        "buy_offer": 3163676.9,
+        "sell_offer": 3195633.2,
+        "insta_buy_volume": 5055,
+        "insta_sell_volume": 1099
+    },
+    "SHARD_BAMBLOOM": {
+        "buy_offer": 272247.5,
+        "sell_offer": 274997.5,
+        "insta_buy_volume": 31531,
+        "insta_sell_volume": 5768
+    },
+    "SHARD_TERMITE": {
+        "buy_offer": 143546.7,
+        "sell_offer": 144996.7,
+        "insta_buy_volume": 72603,
+        "insta_sell_volume": 12619
+    },
+    "SHARD_LOTUS_FISH": {
+        "buy_offer": 3960.0,
+        "sell_offer": 4000.0,
+        "insta_buy_volume": 246534,
+        "insta_sell_volume": 178593
+    },
+    "SHARD_REVENANT": {
+        "buy_offer": 99467.8,
+        "sell_offer": 100472.5,
+        "insta_buy_volume": 38721,
+        "insta_sell_volume": 55422
+    },
+    "SHARD_CRYO": {
+        "buy_offer": 144283.7,
+        "sell_offer": 158887.6,
+        "insta_buy_volume": 26331,
+        "insta_sell_volume": 891
+    },
+    "SHARD_INVISIBUG": {
+        "buy_offer": 29278.1,
+        "sell_offer": 29573.8,
+        "insta_buy_volume": 598759,
+        "insta_sell_volume": 763869
+    },
+    "SHARD_BULLFROG": {
+        "buy_offer": 181167.8,
+        "sell_offer": 182997.8,
+        "insta_buy_volume": 27373,
+        "insta_sell_volume": 1321
+    },
+    "SHARD_TENEBRIS": {
+        "buy_offer": 428669.9,
+        "sell_offer": 432999.9,
+        "insta_buy_volume": 8088,
+        "insta_sell_volume": 746
+    },
+    "SHARD_STRIDER_SURFER": {
+        "buy_offer": 7919.8,
+        "sell_offer": 7999.8,
+        "insta_buy_volume": 106579,
+        "insta_sell_volume": 68851
+    },
+    "SHARD_ABYSSAL_LANTERN": {
+        "buy_offer": 138925.5,
+        "sell_offer": 140328.8,
+        "insta_buy_volume": 36508,
+        "insta_sell_volume": 11116
+    },
+    "SHARD_BIRRIES": {
+        "buy_offer": 3960.6,
+        "sell_offer": 4000.6,
+        "insta_buy_volume": 169453,
+        "insta_sell_volume": 168768
+    },
+    "SHARD_DAEMON": {
+        "buy_offer": 1809265.9,
+        "sell_offer": 1827541.3,
+        "insta_buy_volume": 14043,
+        "insta_sell_volume": 3595
+    },
+    "SHARD_INFERNO_KOI": {
+        "buy_offer": 232585.8,
+        "sell_offer": 234935.2,
+        "insta_buy_volume": 8051,
+        "insta_sell_volume": 2936
+    },
+    "SHARD_CROPEETLE": {
+        "buy_offer": 677845.7,
+        "sell_offer": 684692.6,
+        "insta_buy_volume": 36631,
+        "insta_sell_volume": 2882
+    },
+    "SHARD_SEA_ARCHER": {
+        "buy_offer": 3953.9,
+        "sell_offer": 3993.8,
+        "insta_buy_volume": 419989,
+        "insta_sell_volume": 285031
+    },
+    "SHARD_COD": {
+        "buy_offer": 3958.3,
+        "sell_offer": 3998.3,
+        "insta_buy_volume": 965626,
+        "insta_sell_volume": 1438229
+    },
+    "SHARD_XYZ": {
+        "buy_offer": 67987.6,
+        "sell_offer": 68674.3,
+        "insta_buy_volume": 82115,
+        "insta_sell_volume": 47795
+    },
+    "SHARD_LORD_JAWBUS": {
+        "buy_offer": 285564.7,
+        "sell_offer": 288449.2,
+        "insta_buy_volume": 9226,
+        "insta_sell_volume": 4654
+    },
+    "SHARD_SYCOPHANT": {
+        "buy_offer": 33659.7,
+        "sell_offer": 33999.7,
+        "insta_buy_volume": 75290,
+        "insta_sell_volume": 38938
+    },
+    "SHARD_SEAGULL": {
+        "buy_offer": 395998.3,
+        "sell_offer": 399998.3,
+        "insta_buy_volume": 21490,
+        "insta_sell_volume": 670
+    },
+    "SHARD_FLAMING_SPIDER": {
+        "buy_offer": 25177.5,
+        "sell_offer": 25431.8,
+        "insta_buy_volume": 125878,
+        "insta_sell_volume": 86652
+    },
+    "SHARD_GROVE": {
+        "buy_offer": 213884.8,
+        "sell_offer": 216045.3,
+        "insta_buy_volume": 34343,
+        "insta_sell_volume": 3699
+    },
+    "SHARD_LAPIS_ZOMBIE": {
+        "buy_offer": 14847.4,
+        "sell_offer": 14997.4,
+        "insta_buy_volume": 368057,
+        "insta_sell_volume": 336109
+    },
+    "SHARD_BURNINGSOUL": {
+        "buy_offer": 146232.2,
+        "sell_offer": 147709.3,
+        "insta_buy_volume": 45631,
+        "insta_sell_volume": 24731
+    },
+    "SHARD_COCOALEECH": {
+        "buy_offer": 602868.9,
+        "sell_offer": 608958.5,
+        "insta_buy_volume": 6503,
+        "insta_sell_volume": 1953
+    },
+    "SHARD_ARACHNE": {
+        "buy_offer": 168298.7,
+        "sell_offer": 169998.7,
+        "insta_buy_volume": 13518,
+        "insta_sell_volume": 13384
+    },
+    "SHARD_BAMBULEAF": {
+        "buy_offer": 128699.7,
+        "sell_offer": 129999.7,
+        "insta_buy_volume": 73301,
+        "insta_sell_volume": 60931
+    },
+    "SHARD_ETHERDRAKE": {
+        "buy_offer": 2298125.5,
+        "sell_offer": 2465840.3,
+        "insta_buy_volume": 7183,
+        "insta_sell_volume": 664
+    },
+    "SHARD_JORMUNG": {
+        "buy_offer": 1740896.7,
+        "sell_offer": 1758481.5,
+        "insta_buy_volume": 11064,
+        "insta_sell_volume": 1907
+    },
+    "SHARD_NAGA": {
+        "buy_offer": 411472.1,
+        "sell_offer": 415628.4,
+        "insta_buy_volume": 9966,
+        "insta_sell_volume": 529
+    },
+    "SHARD_MOLTENFISH": {
+        "buy_offer": 1002133.4,
+        "sell_offer": 1012256.0,
+        "insta_buy_volume": 2921,
+        "insta_sell_volume": 651
+    },
+    "SHARD_FUNGLOOM": {
+        "buy_offer": 295983.8,
+        "sell_offer": 298973.5,
+        "insta_buy_volume": 8569,
+        "insta_sell_volume": 1025
+    },
+    "SHARD_CRETAN_BULL": {
+        "buy_offer": 49901.7,
+        "sell_offer": 50405.8,
+        "insta_buy_volume": 88227,
+        "insta_sell_volume": 45883
+    },
+    "SHARD_SEER": {
+        "buy_offer": 15122.2,
+        "sell_offer": 15274.9,
+        "insta_buy_volume": 69052,
+        "insta_sell_volume": 23861
+    },
+    "SHARD_SEA_SHINE": {
+        "buy_offer": 152310.0,
+        "sell_offer": 153848.5,
+        "insta_buy_volume": 31260,
+        "insta_sell_volume": 9819
+    },
+    "SHARD_FIREFLY": {
+        "buy_offer": 677346.2,
+        "sell_offer": 684188.1,
+        "insta_buy_volume": 24281,
+        "insta_sell_volume": 2842
+    },
+    "SHARD_LITTLEFOOT": {
+        "buy_offer": 495044.5,
+        "sell_offer": 500045.0,
+        "insta_buy_volume": 10906,
+        "insta_sell_volume": 4078
+    },
+    "SHARD_LADYBUG": {
+        "buy_offer": 409124.0,
+        "sell_offer": 413256.6,
+        "insta_buy_volume": 16052,
+        "insta_sell_volume": 1681
+    },
+    "SHARD_SILENTDEPTH": {
+        "buy_offer": 279673.3,
+        "sell_offer": 282498.3,
+        "insta_buy_volume": 33697,
+        "insta_sell_volume": 4860
+    },
+    "SHARD_SCARF": {
+        "buy_offer": 855023.8,
+        "sell_offer": 863660.4,
+        "insta_buy_volume": 10048,
+        "insta_sell_volume": 6243
+    },
+    "SHARD_TERRA": {
+        "buy_offer": 340385.7,
+        "sell_offer": 343823.9,
+        "insta_buy_volume": 8977,
+        "insta_sell_volume": 817
+    },
+    "SHARD_TANK_ZOMBIE": {
+        "buy_offer": 72833.9,
+        "sell_offer": 73569.6,
+        "insta_buy_volume": 56422,
+        "insta_sell_volume": 49276
+    },
+    "SHARD_LAPIS_SKELETON": {
+        "buy_offer": 67070.1,
+        "sell_offer": 67747.6,
+        "insta_buy_volume": 59498,
+        "insta_sell_volume": 21562
+    },
+    "SHARD_PANDARAI": {
+        "buy_offer": 267298.5,
+        "sell_offer": 269998.5,
+        "insta_buy_volume": 30533,
+        "insta_sell_volume": 4549
+    },
+    "SHARD_MOLTHORN": {
+        "buy_offer": 9310948.9,
+        "sell_offer": 9404998.9,
+        "insta_buy_volume": 2866,
+        "insta_sell_volume": 257
+    },
+    "SHARD_LAPIS_CREEPER": {
+        "buy_offer": 344283.3,
+        "sell_offer": 347760.9,
+        "insta_buy_volume": 11216,
+        "insta_sell_volume": 1722
+    },
+    "SHARD_STARBORN": {
+        "buy_offer": 8513008.0,
+        "sell_offer": 8598998.0,
+        "insta_buy_volume": 3233,
+        "insta_sell_volume": 309
+    },
+    "SHARD_JOYDIVE": {
+        "buy_offer": 57097.1,
+        "sell_offer": 57673.8,
+        "insta_buy_volume": 92889,
+        "insta_sell_volume": 79585
+    },
+    "SHARD_SYLVAN": {
+        "buy_offer": 150942.6,
+        "sell_offer": 152467.3,
+        "insta_buy_volume": 22355,
+        "insta_sell_volume": 2620
+    },
+    "SHARD_ZOMBIE_SOLDIER": {
+        "buy_offer": 15041.8,
+        "sell_offer": 15193.7,
+        "insta_buy_volume": 136554,
+        "insta_sell_volume": 164931
+    },
+    "SHARD_TADGANG": {
+        "buy_offer": 39599.9,
+        "sell_offer": 39999.9,
+        "insta_buy_volume": 205788,
+        "insta_sell_volume": 87958
+    },
+    "SHARD_GOLDFIN": {
+        "buy_offer": 67339.9,
+        "sell_offer": 68020.1,
+        "insta_buy_volume": 34212,
+        "insta_sell_volume": 5421
+    },
+    "SHARD_TITANOBOA": {
+        "buy_offer": 346498.2,
+        "sell_offer": 349998.2,
+        "insta_buy_volume": 15391,
+        "insta_sell_volume": 3518
+    },
+    "SHARD_MINER_ZOMBIE": {
+        "buy_offer": 13832.2,
+        "sell_offer": 13971.9,
+        "insta_buy_volume": 865133,
+        "insta_sell_volume": 1017619
+    },
+    "SHARD_BEACONMITE": {
+        "buy_offer": 317911.6,
+        "sell_offer": 321122.8,
+        "insta_buy_volume": 13648,
+        "insta_sell_volume": 4521
+    },
+    "SHARD_APEX_DRAGON": {
+        "buy_offer": 550000.3,
+        "sell_offer": 599985.6,
+        "insta_buy_volume": 40030,
+        "insta_sell_volume": 32322
+    },
+    "SHARD_TAURUS": {
+        "buy_offer": 57072.4,
+        "sell_offer": 57648.9,
+        "insta_buy_volume": 76811,
+        "insta_sell_volume": 33095
+    },
+    "SHARD_TEWTIL": {
+        "buy_offer": 178337.5,
+        "sell_offer": 180138.9,
+        "insta_buy_volume": 36980,
+        "insta_sell_volume": 24735
+    },
+    "SHARD_RANA": {
+        "buy_offer": 180489.9,
+        "sell_offer": 182313.0,
+        "insta_buy_volume": 25928,
+        "insta_sell_volume": 6093
+    },
+    "SHARD_CAVERNSHADE": {
+        "buy_offer": 69295.7,
+        "sell_offer": 69995.7,
+        "insta_buy_volume": 28899,
+        "insta_sell_volume": 16400
+    },
+    "SHARD_BRAMBLE": {
+        "buy_offer": 247331.8,
+        "sell_offer": 249830.1,
+        "insta_buy_volume": 18712,
+        "insta_sell_volume": 3081
+    },
+    "SHARD_KRAKEN": {
+        "buy_offer": 300745.5,
+        "sell_offer": 318063.9,
+        "insta_buy_volume": 127272,
+        "insta_sell_volume": 99911
+    },
+    "SHARD_ZEALOT": {
+        "buy_offer": 12589.4,
+        "sell_offer": 12716.6,
+        "insta_buy_volume": 208797,
+        "insta_sell_volume": 124038
+    },
+    "SHARD_WITHER": {
+        "buy_offer": 579635.2,
+        "sell_offer": 585490.1,
+        "insta_buy_volume": 8571,
+        "insta_sell_volume": 5309
+    },
+    "SHARD_MAGMA_SLUG": {
+        "buy_offer": 7716.5,
+        "sell_offer": 7794.4,
+        "insta_buy_volume": 93109,
+        "insta_sell_volume": 65517
+    },
+    "SHARD_QUAKE": {
+        "buy_offer": 108899.8,
+        "sell_offer": 109999.8,
+        "insta_buy_volume": 79336,
+        "insta_sell_volume": 4604
+    },
+    "SHARD_FLIP_FLOPPER": {
+        "buy_offer": 112562.9,
+        "sell_offer": 113699.9,
+        "insta_buy_volume": 47997,
+        "insta_sell_volume": 18020
+    },
+    "SHARD_HIDEONGIFT": {
+        "buy_offer": 238576.1,
+        "sell_offer": 240986.0,
+        "insta_buy_volume": 14719,
+        "insta_sell_volume": 3272
+    },
+    "SHARD_KIWI": {
+        "buy_offer": 462329.7,
+        "sell_offer": 466999.7,
+        "insta_buy_volume": 7073,
+        "insta_sell_volume": 722
+    },
+    "SHARD_SNOWFIN": {
+        "buy_offer": 643497.2,
+        "sell_offer": 649997.2,
+        "insta_buy_volume": 5016,
+        "insta_sell_volume": 524
+    },
+    "SHARD_MINOTAUR": {
+        "buy_offer": 69299.4,
+        "sell_offer": 69999.4,
+        "insta_buy_volume": 69541,
+        "insta_sell_volume": 39135
+    },
+    "SHARD_GHOST": {
+        "buy_offer": 16714.2,
+        "sell_offer": 16883.0,
+        "insta_buy_volume": 647086,
+        "insta_sell_volume": 693825
+    },
+    "SHARD_TOUCAN": {
+        "buy_offer": 512711.1,
+        "sell_offer": 517890.0,
+        "insta_buy_volume": 8886,
+        "insta_sell_volume": 1168
+    },
+    "SHARD_STALAGMIGHT": {
+        "buy_offer": 519707.3,
+        "sell_offer": 524956.9,
+        "insta_buy_volume": 14822,
+        "insta_sell_volume": 2617
+    },
+    "SHARD_KOMODO_DRAGON": {
+        "buy_offer": 1129975.4,
+        "sell_offer": 1141389.3,
+        "insta_buy_volume": 6333,
+        "insta_sell_volume": 357
+    },
+    "SHARD_FALCON": {
+        "buy_offer": 789753.5,
+        "sell_offer": 797730.8,
+        "insta_buy_volume": 11305,
+        "insta_sell_volume": 361
+    },
+    "SHARD_HIDEONRING": {
+        "buy_offer": 1001792.0,
+        "sell_offer": 1011911.1,
+        "insta_buy_volume": 71844,
+        "insta_sell_volume": 5595
+    },
+    "SHARD_LEVIATHAN": {
+        "buy_offer": 316774.7,
+        "sell_offer": 319974.4,
+        "insta_buy_volume": 20103,
+        "insta_sell_volume": 1416
+    }
+}

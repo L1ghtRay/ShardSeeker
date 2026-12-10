@@ -1,0 +1,5470 @@
+{
+    "C1": {
+        "name": "Grove",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_GROVE",
+        "special_fusion": {
+            "input1": [
+                "Forest",
+                "common"
+            ],
+            "input2": [
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 213884.8,
+        "sell_offer": 216045.3,
+        "insta_buy_volume": 34343,
+        "insta_sell_volume": 3699,
+        "min_cost": 178694.75,
+        "roi": 20.9,
+        "profit": 37350.55,
+        "best_fusion": {
+            "SHARD_PHANPYRE|5": {},
+            "SHARD_SALMON|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "C2": {
+        "name": "Mist",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_MIST",
+        "special_fusion": {
+            "input1": [
+                "Water",
+                "common"
+            ],
+            "input2": [
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 31909.1,
+        "sell_offer": 32231.4,
+        "insta_buy_volume": 122740,
+        "insta_sell_volume": 39476,
+        "min_cost": 25415.5,
+        "roi": 26.82,
+        "profit": 6815.9,
+        "best_fusion": {
+            "SHARD_VERDANT|5": {},
+            "SHARD_SALMON|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "C3": {
+        "name": "Flash",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_FLASH",
+        "special_fusion": {
+            "input1": [
+                "Combat",
+                "common"
+            ],
+            "input2": [
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 37618.1,
+        "sell_offer": 37998.1,
+        "insta_buy_volume": 177392,
+        "insta_sell_volume": 14589,
+        "min_cost": 32303.25,
+        "roi": 17.63,
+        "profit": 5694.85,
+        "best_fusion": {
+            "SHARD_CHILL|5": {},
+            "SHARD_SALMON|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "C4": {
+        "name": "Phanpyre",
+        "family": [
+            "Phantom"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PHANPYRE",
+        "special_fusion": {},
+        "id_fusion": [
+            "C1"
+        ],
+        "buy_offer": 65142.9,
+        "sell_offer": 65800.9,
+        "insta_buy_volume": 118373,
+        "insta_sell_volume": 84324,
+        "min_cost": 65142.9,
+        "roi": 1.01,
+        "profit": 658.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C5": {
+        "name": "Cod",
+        "family": [
+            "Tropical Fish"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_COD",
+        "special_fusion": {},
+        "id_fusion": [
+            "C2"
+        ],
+        "buy_offer": 3958.3,
+        "sell_offer": 3998.3,
+        "insta_buy_volume": 965626,
+        "insta_sell_volume": 1438229,
+        "min_cost": 3958.3,
+        "roi": 1.01,
+        "profit": 40.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C7": {
+        "name": "Phanflare",
+        "family": [
+            "Phantom"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PHANFLARE",
+        "special_fusion": {},
+        "id_fusion": [
+            "C4"
+        ],
+        "buy_offer": 68773.6,
+        "sell_offer": 69468.3,
+        "insta_buy_volume": 85586,
+        "insta_sell_volume": 52108,
+        "min_cost": 68773.6,
+        "roi": 1.01,
+        "profit": 694.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C9": {
+        "name": "Lapis Zombie",
+        "family": [
+            "Lapis"
+        ],
+        "category": "Combat",
+        "type": "Enchanting",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LAPIS_ZOMBIE",
+        "special_fusion": {},
+        "id_fusion": [
+            "C3"
+        ],
+        "buy_offer": 14847.4,
+        "sell_offer": 14997.4,
+        "insta_buy_volume": 368057,
+        "insta_sell_volume": 336109,
+        "min_cost": 14847.4,
+        "roi": 1.01,
+        "profit": 150.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C10": {
+        "name": "Hideonleaf",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Mining",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONLEAF",
+        "special_fusion": {},
+        "id_fusion": [
+            "C7"
+        ],
+        "buy_offer": 79000.0,
+        "sell_offer": 79164.3,
+        "insta_buy_volume": 388308,
+        "insta_sell_volume": 533263,
+        "min_cost": 79000.0,
+        "roi": 0.21,
+        "profit": 164.3,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C11": {
+        "name": "Verdant",
+        "family": [
+            "Tropical Fish"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_VERDANT",
+        "special_fusion": {},
+        "id_fusion": [
+            "C5"
+        ],
+        "buy_offer": 3831.2,
+        "sell_offer": 3869.9,
+        "insta_buy_volume": 749229,
+        "insta_sell_volume": 869443,
+        "min_cost": 3831.2,
+        "roi": 1.01,
+        "profit": 38.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C12": {
+        "name": "Chill",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CHILL",
+        "special_fusion": {},
+        "id_fusion": [
+            "C9"
+        ],
+        "buy_offer": 6586.3,
+        "sell_offer": 6652.8,
+        "insta_buy_volume": 822874,
+        "insta_sell_volume": 948051,
+        "min_cost": 6586.3,
+        "roi": 1.01,
+        "profit": 66.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C14": {
+        "name": "Bogged",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEA_ARCHER",
+        "special_fusion": {},
+        "id_fusion": [
+            "C11"
+        ],
+        "buy_offer": 3953.9,
+        "sell_offer": 3993.8,
+        "insta_buy_volume": 419989,
+        "insta_sell_volume": 285031,
+        "min_cost": 3953.9,
+        "roi": 1.01,
+        "profit": 39.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C15": {
+        "name": "Voracious Spider",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_VORACIOUS_SPIDER",
+        "special_fusion": {},
+        "id_fusion": [
+            "C12"
+        ],
+        "buy_offer": 12828.1,
+        "sell_offer": 12957.7,
+        "insta_buy_volume": 132843,
+        "insta_sell_volume": 90359,
+        "min_cost": 12828.1,
+        "roi": 1.01,
+        "profit": 129.6,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C16": {
+        "name": "Hideongift",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONGIFT",
+        "special_fusion": {
+            "input1": [
+                "Shulker"
+            ],
+            "input2": [
+                "common<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 238576.1,
+        "sell_offer": 240986.0,
+        "insta_buy_volume": 14719,
+        "insta_sell_volume": 3272,
+        "min_cost": 207078.0,
+        "roi": 16.37,
+        "profit": 33908.0,
+        "best_fusion": {
+            "SHARD_HIDEONLEAF|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "C17": {
+        "name": "Birries",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Foraging",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BIRRIES",
+        "special_fusion": {},
+        "id_fusion": [
+            "C14"
+        ],
+        "buy_offer": 3960.6,
+        "sell_offer": 4000.6,
+        "insta_buy_volume": 169453,
+        "insta_sell_volume": 168768,
+        "min_cost": 3960.6,
+        "roi": 1.01,
+        "profit": 40.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C18": {
+        "name": "Tank Zombie",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TANK_ZOMBIE",
+        "special_fusion": {},
+        "id_fusion": [
+            "C15"
+        ],
+        "buy_offer": 72833.9,
+        "sell_offer": 73569.6,
+        "insta_buy_volume": 56422,
+        "insta_sell_volume": 49276,
+        "min_cost": 72833.9,
+        "roi": 1.01,
+        "profit": 735.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C19": {
+        "name": "Crow",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CROW",
+        "special_fusion": {},
+        "id_fusion": [],
+        "buy_offer": 197998.5,
+        "sell_offer": 199998.5,
+        "insta_buy_volume": 89208,
+        "insta_sell_volume": 10490,
+        "min_cost": 197998.5,
+        "roi": 1.01,
+        "profit": 2000.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C20": {
+        "name": "Tadgang",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TADGANG",
+        "special_fusion": {},
+        "id_fusion": [
+            "C17"
+        ],
+        "buy_offer": 39599.9,
+        "sell_offer": 39999.9,
+        "insta_buy_volume": 205788,
+        "insta_sell_volume": 87958,
+        "min_cost": 38959.0,
+        "roi": 2.67,
+        "profit": 1040.9,
+        "best_fusion": {
+            "SHARD_BIRRIES|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "C21": {
+        "name": "Zealot",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ZEALOT",
+        "special_fusion": {},
+        "id_fusion": [
+            "C18"
+        ],
+        "buy_offer": 12589.4,
+        "sell_offer": 12716.6,
+        "insta_buy_volume": 208797,
+        "insta_sell_volume": 124038,
+        "min_cost": 12589.4,
+        "roi": 1.01,
+        "profit": 127.2,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C23": {
+        "name": "Coralot",
+        "family": [
+            "Axolotl"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CORALOT",
+        "special_fusion": {},
+        "id_fusion": [
+            "C20"
+        ],
+        "buy_offer": 84219.1,
+        "sell_offer": 90899.7,
+        "insta_buy_volume": 141735,
+        "insta_sell_volume": 170108,
+        "min_cost": 84219.1,
+        "roi": 7.93,
+        "profit": 6680.6,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C24": {
+        "name": "Harpy",
+        "family": [
+            "Bird"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HARPY",
+        "special_fusion": {
+            "input1": [
+                "Bird"
+            ],
+            "input2": [
+                "Combat"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 188096.6,
+        "sell_offer": 189996.6,
+        "insta_buy_volume": 72129,
+        "insta_sell_volume": 45150,
+        "min_cost": 188096.6,
+        "roi": 1.01,
+        "profit": 1900.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C25": {
+        "name": "Mudworm",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MUDWORM",
+        "special_fusion": {},
+        "id_fusion": [
+            "C10",
+            "C16",
+            "C19"
+        ],
+        "buy_offer": 78311.8,
+        "sell_offer": 79102.8,
+        "insta_buy_volume": 48611,
+        "insta_sell_volume": 42345,
+        "min_cost": 78311.8,
+        "roi": 1.01,
+        "profit": 791.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C26": {
+        "name": "Lotusfish",
+        "family": [
+            "Tropical Fish"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LOTUS_FISH",
+        "special_fusion": {},
+        "id_fusion": [
+            "C23"
+        ],
+        "buy_offer": 3960.0,
+        "sell_offer": 4000.0,
+        "insta_buy_volume": 246534,
+        "insta_sell_volume": 178593,
+        "min_cost": 3960.0,
+        "roi": 1.01,
+        "profit": 40.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C27": {
+        "name": "Golden Ghoul",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GOLDEN_GHOUL",
+        "special_fusion": {},
+        "id_fusion": [
+            "C21",
+            "C24"
+        ],
+        "buy_offer": 15492.4,
+        "sell_offer": 15648.9,
+        "insta_buy_volume": 138610,
+        "insta_sell_volume": 82693,
+        "min_cost": 15492.4,
+        "roi": 1.01,
+        "profit": 156.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C29": {
+        "name": "Azure",
+        "family": [
+            "Tropical Fish"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_AZURE",
+        "special_fusion": {},
+        "id_fusion": [
+            "C23"
+        ],
+        "buy_offer": 3833.5,
+        "sell_offer": 3872.2,
+        "insta_buy_volume": 448601,
+        "insta_sell_volume": 449044,
+        "min_cost": 3833.5,
+        "roi": 1.01,
+        "profit": 38.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C30": {
+        "name": "Bezal",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BEZAL",
+        "special_fusion": {},
+        "id_fusion": [
+            "C27"
+        ],
+        "buy_offer": 19831.4,
+        "sell_offer": 20031.7,
+        "insta_buy_volume": 261000,
+        "insta_sell_volume": 59012,
+        "min_cost": 19831.4,
+        "roi": 1.01,
+        "profit": 200.3,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C32": {
+        "name": "Inkling",
+        "family": [
+            "Squid"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_NIGHT_SQUID",
+        "special_fusion": {},
+        "id_fusion": [
+            "C29"
+        ],
+        "buy_offer": 57157.8,
+        "sell_offer": 57735.2,
+        "insta_buy_volume": 68780,
+        "insta_sell_volume": 14281,
+        "min_cost": 38323.5,
+        "roi": 50.65,
+        "profit": 19411.7,
+        "best_fusion": {
+            "SHARD_AZURE|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "C33": {
+        "name": "Yog",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_YOG",
+        "special_fusion": {},
+        "id_fusion": [
+            "C30"
+        ],
+        "buy_offer": 47519.1,
+        "sell_offer": 47999.1,
+        "insta_buy_volume": 48401,
+        "insta_sell_volume": 18207,
+        "min_cost": 47519.1,
+        "roi": 1.01,
+        "profit": 480.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C34": {
+        "name": "Boreal Owl",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BOREAL_OWL",
+        "special_fusion": {
+            "input1": [
+                "Bird"
+            ],
+            "input2": [
+                "common<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 652627.0,
+        "sell_offer": 659219.2,
+        "insta_buy_volume": 11705,
+        "insta_sell_volume": 3351,
+        "min_cost": 479819.5,
+        "roi": 37.39,
+        "profit": 179399.7,
+        "best_fusion": {
+            "SHARD_HARPY|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "C35": {
+        "name": "Newt",
+        "family": [
+            "Reptile",
+            "Lizard"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "common",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_NEWT",
+        "special_fusion": {
+            "input1": [
+                "Axolotl"
+            ],
+            "input2": [
+                "Water"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 234910.3,
+        "sell_offer": 255311.5,
+        "insta_buy_volume": 68190,
+        "insta_sell_volume": 9517,
+        "min_cost": 220125.75,
+        "roi": 15.98,
+        "profit": 35185.75,
+        "best_fusion": {
+            "SHARD_CORALOT|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "C36": {
+        "name": "Miner Zombie",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MINER_ZOMBIE",
+        "special_fusion": {},
+        "id_fusion": [
+            "C33"
+        ],
+        "buy_offer": 13832.2,
+        "sell_offer": 13971.9,
+        "insta_buy_volume": 865133,
+        "insta_sell_volume": 1017619,
+        "min_cost": 13832.2,
+        "roi": 1.01,
+        "profit": 139.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "C39": {
+        "name": "Cretan Bull",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "common",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CRETAN_BULL",
+        "special_fusion": {},
+        "id_fusion": [
+            "C36"
+        ],
+        "buy_offer": 49901.7,
+        "sell_offer": 50405.8,
+        "insta_buy_volume": 88227,
+        "insta_sell_volume": 45883,
+        "min_cost": 49901.7,
+        "roi": 1.01,
+        "profit": 504.1,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U1": {
+        "name": "Bramble",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BRAMBLE",
+        "special_fusion": {
+            "input1": [
+                "Forest",
+                "uncommon"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 247331.8,
+        "sell_offer": 249830.1,
+        "insta_buy_volume": 18712,
+        "insta_sell_volume": 3081,
+        "min_cost": 171324.0,
+        "roi": 45.82,
+        "profit": 78506.1,
+        "best_fusion": {
+            "SHARD_PEST|5": {},
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U2": {
+        "name": "Tide",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TIDE",
+        "special_fusion": {
+            "input1": [
+                "Water",
+                "uncommon"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 47519.0,
+        "sell_offer": 47999.0,
+        "insta_buy_volume": 59367,
+        "insta_sell_volume": 4229,
+        "min_cost": 42297.0,
+        "roi": 13.48,
+        "profit": 5702.0,
+        "best_fusion": {
+            "SHARD_SALMON|5": {},
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U3": {
+        "name": "Quake",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_QUAKE",
+        "special_fusion": {
+            "input1": [
+                "Combat",
+                "uncommon"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 108899.8,
+        "sell_offer": 109999.8,
+        "insta_buy_volume": 79336,
+        "insta_sell_volume": 4604,
+        "min_cost": 54080.25,
+        "roi": 103.4,
+        "profit": 55919.55,
+        "best_fusion": {
+            "SHARD_BRUISER|5": {},
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U4": {
+        "name": "Sparrow",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SPARROW",
+        "special_fusion": {},
+        "id_fusion": [],
+        "buy_offer": 282983.2,
+        "sell_offer": 285841.6,
+        "insta_buy_volume": 37598,
+        "insta_sell_volume": 2345,
+        "min_cost": 282983.2,
+        "roi": 1.01,
+        "profit": 2858.4,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U5": {
+        "name": "Goldfin",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GOLDFIN",
+        "special_fusion": {
+            "input1": [
+                "C27"
+            ],
+            "input2": [
+                "Water"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 67339.9,
+        "sell_offer": 68020.1,
+        "insta_buy_volume": 34212,
+        "insta_sell_volume": 5421,
+        "min_cost": 48309.0,
+        "roi": 40.8,
+        "profit": 19711.1,
+        "best_fusion": {
+            "SHARD_GOLDEN_GHOUL|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U6": {
+        "name": "Troglobyte",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TROGLOBYTE",
+        "special_fusion": {
+            "input1": [
+                "Cave Dweller"
+            ],
+            "input2": [
+                "Combat"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 60845.7,
+        "sell_offer": 61460.3,
+        "insta_buy_volume": 143530,
+        "insta_sell_volume": 19867,
+        "min_cost": 51046.25,
+        "roi": 20.4,
+        "profit": 10414.05,
+        "best_fusion": {
+            "SHARD_MINER_ZOMBIE|5": {},
+            "SHARD_CHILL|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U7": {
+        "name": "Hideoncave",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Mining",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONCAVE",
+        "special_fusion": {
+            "input1": [
+                "Shulker"
+            ],
+            "input2": [
+                "Cave Dweller"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 296986.1,
+        "sell_offer": 299986.0,
+        "insta_buy_volume": 38133,
+        "insta_sell_volume": 7137,
+        "min_cost": 232080.5,
+        "roi": 29.26,
+        "profit": 67905.5,
+        "best_fusion": {
+            "SHARD_HIDEONLEAF|5": {},
+            "SHARD_MINER_ZOMBIE|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U8": {
+        "name": "Salamander",
+        "family": [
+            "Reptile",
+            "Lizard"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_SALAMANDER",
+        "special_fusion": {
+            "input1": [
+                "C35"
+            ],
+            "input2": [
+                "Water"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 264325.9,
+        "sell_offer": 266995.9,
+        "insta_buy_volume": 42314,
+        "insta_sell_volume": 4576,
+        "min_cost": 229703.75,
+        "roi": 16.23,
+        "profit": 37292.15,
+        "best_fusion": {
+            "SHARD_NEWT|2": {
+                "SHARD_CORALOT|5": {},
+                "SHARD_VERDANT|5": {}
+            },
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U9": {
+        "name": "Cuboa",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CUBOA",
+        "special_fusion": {
+            "input1": [
+                "Shulker"
+            ],
+            "input2": [
+                "Reptile"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 292794.6,
+        "sell_offer": 295752.1,
+        "insta_buy_volume": 30294,
+        "insta_sell_volume": 1363,
+        "min_cost": 292794.6,
+        "roi": 1.01,
+        "profit": 2957.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U10": {
+        "name": "Pest",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PEST",
+        "special_fusion": {},
+        "id_fusion": [
+            "U1",
+            "U4",
+            "U7"
+        ],
+        "buy_offer": 57945.8,
+        "sell_offer": 63724.6,
+        "insta_buy_volume": 350778,
+        "insta_sell_volume": 408181,
+        "min_cost": 57945.8,
+        "roi": 9.97,
+        "profit": 5778.8,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U11": {
+        "name": "Mossybit",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_MOSSYBIT",
+        "special_fusion": {
+            "input1": [
+                "C20"
+            ],
+            "input2": [
+                "Forest"
+            ]
+        },
+        "id_fusion": [
+            "U2",
+            "U5",
+            "U8"
+        ],
+        "buy_offer": 46413.4,
+        "sell_offer": 46882.2,
+        "insta_buy_volume": 59990,
+        "insta_sell_volume": 47047,
+        "min_cost": 46413.4,
+        "roi": 1.01,
+        "profit": 468.8,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U12": {
+        "name": "Rain Slime",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_RAIN_SLIME",
+        "special_fusion": {},
+        "id_fusion": [
+            "U3",
+            "U6",
+            "U9"
+        ],
+        "buy_offer": 19136.5,
+        "sell_offer": 19329.8,
+        "insta_buy_volume": 89041,
+        "insta_sell_volume": 33279,
+        "min_cost": 19136.5,
+        "roi": 1.01,
+        "profit": 193.3,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U15": {
+        "name": "Seer",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEER",
+        "special_fusion": {},
+        "id_fusion": [
+            "U12"
+        ],
+        "buy_offer": 15122.2,
+        "sell_offer": 15274.9,
+        "insta_buy_volume": 69052,
+        "insta_sell_volume": 23861,
+        "min_cost": 15122.2,
+        "roi": 1.01,
+        "profit": 152.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U16": {
+        "name": "Heron",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HERON",
+        "special_fusion": {},
+        "id_fusion": [],
+        "buy_offer": 197998.8,
+        "sell_offer": 199998.8,
+        "insta_buy_volume": 33456,
+        "insta_sell_volume": 1836,
+        "min_cost": 197998.8,
+        "roi": 1.01,
+        "profit": 2000.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U18": {
+        "name": "Obsidian Defender",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_OBSIDIAN_DEFENDER",
+        "special_fusion": {},
+        "id_fusion": [
+            "U15"
+        ],
+        "buy_offer": 14815.3,
+        "sell_offer": 14964.9,
+        "insta_buy_volume": 97254,
+        "insta_sell_volume": 39607,
+        "min_cost": 14815.3,
+        "roi": 1.01,
+        "profit": 149.6,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U20": {
+        "name": "Salmon",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SALMON",
+        "special_fusion": {},
+        "id_fusion": [
+            "U11"
+        ],
+        "buy_offer": 6335.0,
+        "sell_offer": 6399.0,
+        "insta_buy_volume": 619598,
+        "insta_sell_volume": 959709,
+        "min_cost": 6335.0,
+        "roi": 1.01,
+        "profit": 64.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U21": {
+        "name": "Viper",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_VIPER",
+        "special_fusion": {
+            "input1": [
+                "U9"
+            ],
+            "input2": [
+                "Combat"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 201223.4,
+        "sell_offer": 222048.5,
+        "insta_buy_volume": 68352,
+        "insta_sell_volume": 49170,
+        "min_cost": 201223.4,
+        "roi": 10.35,
+        "profit": 20825.1,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U22": {
+        "name": "Praying Mantis",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PRAYING_MANTIS",
+        "special_fusion": {
+            "input1": [
+                "U10"
+            ],
+            "input2": [
+                "Combat"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 198845.7,
+        "sell_offer": 200854.2,
+        "insta_buy_volume": 60108,
+        "insta_sell_volume": 10125,
+        "min_cost": 161330.25,
+        "roi": 24.5,
+        "profit": 39523.95,
+        "best_fusion": {
+            "SHARD_PEST|5": {},
+            "SHARD_CHILL|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U23": {
+        "name": "Lotum",
+        "family": [
+            "Amphibian",
+            "Frog"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_LOTUM",
+        "special_fusion": {},
+        "id_fusion": [
+            "U20"
+        ],
+        "buy_offer": 194827.0,
+        "sell_offer": 196795.0,
+        "insta_buy_volume": 38123,
+        "insta_sell_volume": 14908,
+        "min_cost": 50831.0,
+        "roi": 287.16,
+        "profit": 145964.0,
+        "best_fusion": {
+            "SHARD_SALMON|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "U24": {
+        "name": "Zombie Soldier",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ZOMBIE_SOLDIER",
+        "special_fusion": {},
+        "id_fusion": [
+            "U18",
+            "U21"
+        ],
+        "buy_offer": 15041.8,
+        "sell_offer": 15193.7,
+        "insta_buy_volume": 136554,
+        "insta_sell_volume": 164931,
+        "min_cost": 15041.8,
+        "roi": 1.01,
+        "profit": 151.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U25": {
+        "name": "Bambuleaf",
+        "family": [
+            "Panda"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BAMBULEAF",
+        "special_fusion": {},
+        "id_fusion": [
+            "U10",
+            "U16",
+            "U22"
+        ],
+        "buy_offer": 128699.7,
+        "sell_offer": 129999.7,
+        "insta_buy_volume": 73301,
+        "insta_sell_volume": 60931,
+        "min_cost": 128699.7,
+        "roi": 1.01,
+        "profit": 1300.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U27": {
+        "name": "Sycophant",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SYCOPHANT",
+        "special_fusion": {},
+        "id_fusion": [
+            "U24"
+        ],
+        "buy_offer": 33659.7,
+        "sell_offer": 33999.7,
+        "insta_buy_volume": 75290,
+        "insta_sell_volume": 38938,
+        "min_cost": 33659.7,
+        "roi": 1.01,
+        "profit": 340.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U28": {
+        "name": "Seagull",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEAGULL",
+        "special_fusion": {},
+        "id_fusion": [],
+        "buy_offer": 395998.3,
+        "sell_offer": 399998.3,
+        "insta_buy_volume": 21490,
+        "insta_sell_volume": 670,
+        "min_cost": 395998.3,
+        "roi": 1.01,
+        "profit": 4000.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U29": {
+        "name": "Ent",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ENT",
+        "special_fusion": {},
+        "id_fusion": [
+            "U20"
+        ],
+        "buy_offer": 7035.9,
+        "sell_offer": 7107.0,
+        "insta_buy_volume": 111612,
+        "insta_sell_volume": 63841,
+        "min_cost": 7035.9,
+        "roi": 1.01,
+        "profit": 71.1,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U30": {
+        "name": "Soul of the Alpha",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SOUL_OF_THE_ALPHA",
+        "special_fusion": {},
+        "id_fusion": [
+            "U27"
+        ],
+        "buy_offer": 29397.8,
+        "sell_offer": 29694.7,
+        "insta_buy_volume": 68846,
+        "insta_sell_volume": 26741,
+        "min_cost": 29397.8,
+        "roi": 1.01,
+        "profit": 296.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U31": {
+        "name": "Mochibear",
+        "family": [
+            "Panda"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MOCHIBEAR",
+        "special_fusion": {},
+        "id_fusion": [
+            "U25",
+            "U28"
+        ],
+        "buy_offer": 65001.5,
+        "sell_offer": 69662.1,
+        "insta_buy_volume": 143667,
+        "insta_sell_volume": 115438,
+        "min_cost": 65001.5,
+        "roi": 7.17,
+        "profit": 4660.6,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U32": {
+        "name": "Magma Slug",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MAGMA_SLUG",
+        "special_fusion": {},
+        "id_fusion": [
+            "U29"
+        ],
+        "buy_offer": 7716.5,
+        "sell_offer": 7794.4,
+        "insta_buy_volume": 93109,
+        "insta_sell_volume": 65517,
+        "min_cost": 7716.5,
+        "roi": 1.01,
+        "profit": 77.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U33": {
+        "name": "Flaming Spider",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FLAMING_SPIDER",
+        "special_fusion": {},
+        "id_fusion": [
+            "U30"
+        ],
+        "buy_offer": 25177.5,
+        "sell_offer": 25431.8,
+        "insta_buy_volume": 125878,
+        "insta_sell_volume": 86652,
+        "min_cost": 25177.5,
+        "roi": 1.01,
+        "profit": 254.3,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U34": {
+        "name": "Kiwi",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_KIWI",
+        "special_fusion": {
+            "input1": [
+                "Bird"
+            ],
+            "input2": [
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 462329.7,
+        "sell_offer": 466999.7,
+        "insta_buy_volume": 7073,
+        "insta_sell_volume": 722,
+        "min_cost": 462329.7,
+        "roi": 1.01,
+        "profit": 4670.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U36": {
+        "name": "Bruiser",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BRUISER",
+        "special_fusion": {},
+        "id_fusion": [
+            "U33"
+        ],
+        "buy_offer": 11048.3,
+        "sell_offer": 11159.9,
+        "insta_buy_volume": 208470,
+        "insta_sell_volume": 239345,
+        "min_cost": 11048.3,
+        "roi": 1.01,
+        "profit": 111.6,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U38": {
+        "name": "Stridersurfer",
+        "family": [
+            "Drowned"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_STRIDER_SURFER",
+        "special_fusion": {},
+        "id_fusion": [
+            "U32"
+        ],
+        "buy_offer": 7919.8,
+        "sell_offer": 7999.8,
+        "insta_buy_volume": 106579,
+        "insta_sell_volume": 68851,
+        "min_cost": 7919.8,
+        "roi": 1.01,
+        "profit": 80.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "U39": {
+        "name": "Rana",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Combat",
+        "type": "Taming",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_RANA",
+        "special_fusion": {
+            "input1": [
+                "Frog"
+            ],
+            "input2": [
+                "Combat"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 180489.9,
+        "sell_offer": 182313.0,
+        "insta_buy_volume": 25928,
+        "insta_sell_volume": 6093,
+        "min_cost": 55424.75,
+        "roi": 228.94,
+        "profit": 126888.25,
+        "best_fusion": {
+            "SHARD_TADGANG|2": {
+                "SHARD_BIRRIES|5": {},
+                "SHARD_VERDANT|5": {}
+            },
+            "SHARD_CHILL|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U40": {
+        "name": "Termite",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TERMITE",
+        "special_fusion": {
+            "input1": [
+                "Bug"
+            ],
+            "input2": [
+                "Mining"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 143546.7,
+        "sell_offer": 144996.7,
+        "insta_buy_volume": 72603,
+        "insta_sell_volume": 12619,
+        "min_cost": 107775.75,
+        "roi": 34.54,
+        "profit": 37220.95,
+        "best_fusion": {
+            "SHARD_INVISIBUG|5": {},
+            "SHARD_MINER_ZOMBIE|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "U41": {
+        "name": "Flipflopper",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FLIP_FLOPPER",
+        "special_fusion": {},
+        "id_fusion": [
+            "U38"
+        ],
+        "buy_offer": 112562.9,
+        "sell_offer": 113699.9,
+        "insta_buy_volume": 47997,
+        "insta_sell_volume": 18020,
+        "min_cost": 58755.0,
+        "roi": 93.52,
+        "profit": 54944.9,
+        "best_fusion": {
+            "SHARD_STRIDER_SURFER|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "U59": {
+        "name": "Tewtil",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "uncommon",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TEWTIL",
+        "special_fusion": {},
+        "id_fusion": [
+            "U41"
+        ],
+        "buy_offer": 178337.5,
+        "sell_offer": 180138.9,
+        "insta_buy_volume": 36980,
+        "insta_sell_volume": 24735,
+        "min_cost": 178337.5,
+        "roi": 1.01,
+        "profit": 1801.4,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R1": {
+        "name": "Sylvan",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_SYLVAN",
+        "special_fusion": {
+            "input1": [
+                "Forest",
+                "rare"
+            ],
+            "input2": [
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 150942.6,
+        "sell_offer": 152467.3,
+        "insta_buy_volume": 22355,
+        "insta_sell_volume": 2620,
+        "min_cost": 114980.75,
+        "roi": 32.6,
+        "profit": 37486.55,
+        "best_fusion": {
+            "SHARD_INVISIBUG|5": {},
+            "SHARD_GHOST|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R2": {
+        "name": "Cascade",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CASCADE",
+        "special_fusion": {
+            "input1": [
+                "Water",
+                "rare"
+            ],
+            "input2": [
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 184891.6,
+        "sell_offer": 186759.2,
+        "insta_buy_volume": 20567,
+        "insta_sell_volume": 2916,
+        "min_cost": 138114.5,
+        "roi": 35.22,
+        "profit": 48644.7,
+        "best_fusion": {
+            "SHARD_LAVA_FLAME|5": {},
+            "SHARD_GHOST|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R3": {
+        "name": "Bolt",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BOLT",
+        "special_fusion": {
+            "input1": [
+                "Combat",
+                "rare"
+            ],
+            "input2": [
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 72268.7,
+        "sell_offer": 72998.7,
+        "insta_buy_volume": 62798,
+        "insta_sell_volume": 7366,
+        "min_cost": 68245.0,
+        "roi": 6.97,
+        "profit": 4753.7,
+        "best_fusion": {
+            "SHARD_GLACITE_WALKER|5": {},
+            "SHARD_GHOST|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R4": {
+        "name": "Bambloom",
+        "family": [
+            "Panda"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BAMBLOOM",
+        "special_fusion": {
+            "input1": [
+                "Panda"
+            ],
+            "input2": [
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 272247.5,
+        "sell_offer": 274997.5,
+        "insta_buy_volume": 31531,
+        "insta_sell_volume": 5768,
+        "min_cost": 178341.25,
+        "roi": 54.2,
+        "profit": 96656.25,
+        "best_fusion": {
+            "SHARD_MOCHIBEAR|5": {},
+            "SHARD_SALMON|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R5": {
+        "name": "Toad",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TOAD",
+        "special_fusion": {
+            "input1": [
+                "Frog"
+            ],
+            "input2": [
+                "Forest",
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 185640.6,
+        "sell_offer": 187515.8,
+        "insta_buy_volume": 11752,
+        "insta_sell_volume": 1694,
+        "min_cost": 112154.25,
+        "roi": 67.19,
+        "profit": 75361.55,
+        "best_fusion": {
+            "SHARD_TADGANG|2": {
+                "SHARD_BIRRIES|5": {},
+                "SHARD_VERDANT|5": {}
+            },
+            "SHARD_INVISIBUG|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R6": {
+        "name": "Glacite Walker",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GLACITE_WALKER",
+        "special_fusion": {},
+        "id_fusion": [
+            "R3"
+        ],
+        "buy_offer": 10583.8,
+        "sell_offer": 11445.7,
+        "insta_buy_volume": 923487,
+        "insta_sell_volume": 1197209,
+        "min_cost": 10583.8,
+        "roi": 8.14,
+        "profit": 861.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R7": {
+        "name": "Beaconmite",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BEACONMITE",
+        "special_fusion": {},
+        "id_fusion": [
+            "R1",
+            "R4"
+        ],
+        "buy_offer": 317911.6,
+        "sell_offer": 321122.8,
+        "insta_buy_volume": 13648,
+        "insta_sell_volume": 4521,
+        "min_cost": 249117.5,
+        "roi": 28.9,
+        "profit": 72005.3,
+        "best_fusion": {
+            "SHARD_SYLVAN|2": {
+                "SHARD_INVISIBUG|5": {},
+                "SHARD_GHOST|5": {}
+            },
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "R8": {
+        "name": "Lizard King",
+        "family": [
+            "Reptile",
+            "Lizard"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_LIZARD_KING",
+        "special_fusion": {
+            "input1": [
+                "Lizard"
+            ],
+            "input2": [
+                "Water",
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 295019.7,
+        "sell_offer": 297999.7,
+        "insta_buy_volume": 27283,
+        "insta_sell_volume": 4239,
+        "min_cost": 235963.25,
+        "roi": 26.29,
+        "profit": 62036.45,
+        "best_fusion": {
+            "SHARD_NEWT|2": {
+                "SHARD_CORALOT|5": {},
+                "SHARD_VERDANT|5": {}
+            },
+            "SHARD_SALMON|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R9": {
+        "name": "Python",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_PYTHON",
+        "special_fusion": {
+            "input1": [
+                "U21"
+            ],
+            "input2": [
+                "Combat",
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 279044.2,
+        "sell_offer": 281862.8,
+        "insta_buy_volume": 58648,
+        "insta_sell_volume": 6579,
+        "min_cost": 227682.9,
+        "roi": 23.8,
+        "profit": 54179.9,
+        "best_fusion": {
+            "SHARD_VIPER|2": {},
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R10": {
+        "name": "Invisibug",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_INVISIBUG",
+        "special_fusion": {},
+        "id_fusion": [
+            "R7"
+        ],
+        "buy_offer": 29278.1,
+        "sell_offer": 29573.8,
+        "insta_buy_volume": 598759,
+        "insta_sell_volume": 763869,
+        "min_cost": 29278.1,
+        "roi": 1.01,
+        "profit": 295.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R11": {
+        "name": "Piranha",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PIRANHA",
+        "special_fusion": {},
+        "id_fusion": [
+            "R2",
+            "R5",
+            "R8"
+        ],
+        "buy_offer": 296999.3,
+        "sell_offer": 299999.3,
+        "insta_buy_volume": 100391,
+        "insta_sell_volume": 55604,
+        "min_cost": 243464.5,
+        "roi": 23.22,
+        "profit": 56534.8,
+        "best_fusion": {
+            "SHARD_TOAD|2": {
+                "SHARD_TADGANG|2": {
+                    "SHARD_BIRRIES|5": {},
+                    "SHARD_VERDANT|5": {}
+                },
+                "SHARD_INVISIBUG|5": {}
+            },
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "R13": {
+        "name": "Hideongeon",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONGEON",
+        "special_fusion": {
+            "input1": [
+                "Shulker"
+            ],
+            "input2": [
+                "R60"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1730790.7,
+        "sell_offer": 1748273.4,
+        "insta_buy_volume": 11846,
+        "insta_sell_volume": 263,
+        "min_cost": 1606561.25,
+        "roi": 8.82,
+        "profit": 141712.15,
+        "best_fusion": {
+            "SHARD_HIDEONLEAF|5": {},
+            "SHARD_WITHER|5": {
+                "SHARD_DRACONIC|5": {},
+                "SHARD_VERDANT|5": {}
+            }
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R15": {
+        "name": "Lapis Skeleton",
+        "family": [
+            "Lapis"
+        ],
+        "category": "Combat",
+        "type": "Enchanting",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LAPIS_SKELETON",
+        "special_fusion": {
+            "input1": [
+                "C9"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 67070.1,
+        "sell_offer": 67747.6,
+        "insta_buy_volume": 59498,
+        "insta_sell_volume": 21562,
+        "min_cost": 63578.0,
+        "roi": 6.56,
+        "profit": 4169.6,
+        "best_fusion": {
+            "SHARD_LAPIS_ZOMBIE|5": {},
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R16": {
+        "name": "Cropeetle",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CROPEETLE",
+        "special_fusion": {
+            "input1": [
+                "U40"
+            ],
+            "input2": [
+                "U22"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 677845.7,
+        "sell_offer": 684692.6,
+        "insta_buy_volume": 36631,
+        "insta_sell_volume": 2882,
+        "min_cost": 672765.0,
+        "roi": 1.77,
+        "profit": 11927.6,
+        "best_fusion": {
+            "SHARD_TERMITE|5": {
+                "SHARD_INVISIBUG|5": {},
+                "SHARD_MINER_ZOMBIE|5": {}
+            },
+            "SHARD_PRAYING_MANTIS|5": {
+                "SHARD_PEST|5": {},
+                "SHARD_CHILL|5": {}
+            }
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R18": {
+        "name": "Drowned",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DROWNED",
+        "special_fusion": {},
+        "id_fusion": [
+            "R6",
+            "R9",
+            "R15"
+        ],
+        "buy_offer": 22481.6,
+        "sell_offer": 22708.7,
+        "insta_buy_volume": 87647,
+        "insta_sell_volume": 31579,
+        "min_cost": 22481.6,
+        "roi": 1.01,
+        "profit": 227.1,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R21": {
+        "name": "Star Sentry",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_STAR_SENTRY",
+        "special_fusion": {},
+        "id_fusion": [
+            "R18"
+        ],
+        "buy_offer": 39501.0,
+        "sell_offer": 39900.0,
+        "insta_buy_volume": 95621,
+        "insta_sell_volume": 40694,
+        "min_cost": 39501.0,
+        "roi": 1.01,
+        "profit": 399.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R22": {
+        "name": "Hideondra",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONDRA",
+        "special_fusion": {
+            "input1": [
+                "Shulker"
+            ],
+            "input2": [
+                "Demon"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 404268.1,
+        "sell_offer": 408351.6,
+        "insta_buy_volume": 9670,
+        "insta_sell_volume": 3746,
+        "min_cost": 318535.75,
+        "roi": 28.2,
+        "profit": 89815.85,
+        "best_fusion": {
+            "SHARD_HIDEONLEAF|5": {},
+            "SHARD_HELLWISP|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R23": {
+        "name": "Abyssal Lanternfish",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ABYSSAL_LANTERN",
+        "special_fusion": {},
+        "id_fusion": [
+            "R11"
+        ],
+        "buy_offer": 138925.5,
+        "sell_offer": 140328.8,
+        "insta_buy_volume": 36508,
+        "insta_sell_volume": 11116,
+        "min_cost": 138925.5,
+        "roi": 1.01,
+        "profit": 1403.3,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R24": {
+        "name": "Arachne",
+        "family": [
+            "Spider"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ARACHNE",
+        "special_fusion": {},
+        "id_fusion": [
+            "R21"
+        ],
+        "buy_offer": 168298.7,
+        "sell_offer": 169998.7,
+        "insta_buy_volume": 13518,
+        "insta_sell_volume": 13384,
+        "min_cost": 168298.7,
+        "roi": 1.01,
+        "profit": 1700.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R25": {
+        "name": "Bitbug",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BITBUG",
+        "special_fusion": {},
+        "id_fusion": [],
+        "buy_offer": 2207574.6,
+        "sell_offer": 2229873.3,
+        "insta_buy_volume": 7775,
+        "insta_sell_volume": 1254,
+        "min_cost": 2207574.6,
+        "roi": 1.01,
+        "profit": 22298.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R27": {
+        "name": "Revenant",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_REVENANT",
+        "special_fusion": {},
+        "id_fusion": [
+            "R24"
+        ],
+        "buy_offer": 99467.8,
+        "sell_offer": 100472.5,
+        "insta_buy_volume": 38721,
+        "insta_sell_volume": 55422,
+        "min_cost": 99467.8,
+        "roi": 1.01,
+        "profit": 1004.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R29": {
+        "name": "Silentdepth",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SILENTDEPTH",
+        "special_fusion": {},
+        "id_fusion": [
+            "R23"
+        ],
+        "buy_offer": 279673.3,
+        "sell_offer": 282498.3,
+        "insta_buy_volume": 33697,
+        "insta_sell_volume": 4860,
+        "min_cost": 279673.3,
+        "roi": 1.01,
+        "profit": 2825.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R30": {
+        "name": "Skeletor",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SKELETOR",
+        "special_fusion": {
+            "input1": [
+                "R15"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [
+            "R27"
+        ],
+        "buy_offer": 243902.5,
+        "sell_offer": 246366.2,
+        "insta_buy_volume": 52227,
+        "insta_sell_volume": 17254,
+        "min_cost": 185404.5,
+        "roi": 32.88,
+        "profit": 60961.7,
+        "best_fusion": {
+            "SHARD_LAPIS_SKELETON|5": {
+                "SHARD_LAPIS_ZOMBIE|5": {},
+                "SHARD_GLACITE_WALKER|5": {}
+            },
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R31": {
+        "name": "Thyst",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_THYST",
+        "special_fusion": {},
+        "id_fusion": [
+            "R30"
+        ],
+        "buy_offer": 55784.5,
+        "sell_offer": 56348.0,
+        "insta_buy_volume": 76033,
+        "insta_sell_volume": 24355,
+        "min_cost": 55784.5,
+        "roi": 1.01,
+        "profit": 563.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R32": {
+        "name": "Seashine",
+        "family": [
+            "Squid"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEA_SHINE",
+        "special_fusion": {},
+        "id_fusion": [
+            "R29"
+        ],
+        "buy_offer": 152310.0,
+        "sell_offer": 153848.5,
+        "insta_buy_volume": 31260,
+        "insta_sell_volume": 9819,
+        "min_cost": 152310.0,
+        "roi": 1.01,
+        "profit": 1538.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R33": {
+        "name": "Quartzfang",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_QUARTZFANG",
+        "special_fusion": {
+            "input1": [
+                "U6"
+            ],
+            "input2": [
+                "Cave Dweller",
+                "R23"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 205308.3,
+        "sell_offer": 207382.1,
+        "insta_buy_volume": 24266,
+        "insta_sell_volume": 2518,
+        "min_cost": 162196.12,
+        "roi": 27.86,
+        "profit": 45185.98,
+        "best_fusion": {
+            "SHARD_TROGLOBYTE|5": {
+                "SHARD_MINER_ZOMBIE|5": {},
+                "SHARD_CHILL|5": {}
+            },
+            "SHARD_MINER_ZOMBIE|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R34": {
+        "name": "Hideonring",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONRING",
+        "special_fusion": {
+            "input1": [
+                "Shulker",
+                "rare<"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1001792.0,
+        "sell_offer": 1011911.1,
+        "insta_buy_volume": 71844,
+        "insta_sell_volume": 5595,
+        "min_cost": 822798.88,
+        "roi": 22.98,
+        "profit": 189112.22,
+        "best_fusion": {
+            "SHARD_HIDEONDRA|5": {
+                "SHARD_HIDEONLEAF|5": {},
+                "SHARD_HELLWISP|5": {}
+            },
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R35": {
+        "name": "Snowfin",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SNOWFIN",
+        "special_fusion": {},
+        "id_fusion": [
+            "R29"
+        ],
+        "buy_offer": 643497.2,
+        "sell_offer": 649997.2,
+        "insta_buy_volume": 5016,
+        "insta_sell_volume": 524,
+        "min_cost": 643497.2,
+        "roi": 1.01,
+        "profit": 6500.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R36": {
+        "name": "Kada Knight",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_KADA_KNIGHT",
+        "special_fusion": {},
+        "id_fusion": [
+            "R31",
+            "R33"
+        ],
+        "buy_offer": 19359.1,
+        "sell_offer": 19554.6,
+        "insta_buy_volume": 82526,
+        "insta_sell_volume": 29521,
+        "min_cost": 19359.1,
+        "roi": 1.01,
+        "profit": 195.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R38": {
+        "name": "Carrot King",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CARROT_KING",
+        "special_fusion": {},
+        "id_fusion": [
+            "R35"
+        ],
+        "buy_offer": 118797.7,
+        "sell_offer": 119997.7,
+        "insta_buy_volume": 14614,
+        "insta_sell_volume": 6640,
+        "min_cost": 118797.7,
+        "roi": 1.01,
+        "profit": 1200.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R39": {
+        "name": "Wither Specter",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_WITHER_SPECTER",
+        "special_fusion": {},
+        "id_fusion": [
+            "R36"
+        ],
+        "buy_offer": 26726.2,
+        "sell_offer": 26996.2,
+        "insta_buy_volume": 75832,
+        "insta_sell_volume": 36305,
+        "min_cost": 26726.2,
+        "roi": 1.01,
+        "profit": 270.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R42": {
+        "name": "Matcho",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MATCHO",
+        "special_fusion": {},
+        "id_fusion": [
+            "R39"
+        ],
+        "buy_offer": 165167.2,
+        "sell_offer": 166835.6,
+        "insta_buy_volume": 20887,
+        "insta_sell_volume": 7590,
+        "min_cost": 152787.0,
+        "roi": 9.19,
+        "profit": 14048.6,
+        "best_fusion": {
+            "SHARD_WITHER_SPECTER|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "R43": {
+        "name": "Ladybug",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LADYBUG",
+        "special_fusion": {
+            "input1": [
+                "U40"
+            ],
+            "input2": [
+                "R10"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 409124.0,
+        "sell_offer": 413256.6,
+        "insta_buy_volume": 16052,
+        "insta_sell_volume": 1681,
+        "min_cost": 342634.62,
+        "roi": 20.61,
+        "profit": 70621.98,
+        "best_fusion": {
+            "SHARD_TERMITE|5": {
+                "SHARD_INVISIBUG|5": {},
+                "SHARD_MINER_ZOMBIE|5": {}
+            },
+            "SHARD_INVISIBUG|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R44": {
+        "name": "Lumisquid",
+        "family": [
+            "Squid"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LUMISQUID",
+        "special_fusion": {},
+        "id_fusion": [
+            "R38"
+        ],
+        "buy_offer": 85191.4,
+        "sell_offer": 86051.9,
+        "insta_buy_volume": 27619,
+        "insta_sell_volume": 9238,
+        "min_cost": 85191.4,
+        "roi": 1.01,
+        "profit": 860.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R45": {
+        "name": "Crocodile",
+        "family": [
+            "Reptile",
+            "Croco"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CROCODILE",
+        "special_fusion": {},
+        "id_fusion": [
+            "R42"
+        ],
+        "buy_offer": 384170.7,
+        "sell_offer": 388051.2,
+        "insta_buy_volume": 12110,
+        "insta_sell_volume": 2757,
+        "min_cost": 384170.7,
+        "roi": 1.01,
+        "profit": 3880.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R46": {
+        "name": "Bullfrog",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Foraging",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BULLFROG",
+        "special_fusion": {
+            "input1": [
+                "Frog"
+            ],
+            "input2": [
+                "Forest",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 181167.8,
+        "sell_offer": 182997.8,
+        "insta_buy_volume": 27373,
+        "insta_sell_volume": 1321,
+        "min_cost": 124026.25,
+        "roi": 47.55,
+        "profit": 58971.55,
+        "best_fusion": {
+            "SHARD_LOTUM|2": {
+                "SHARD_SALMON|5": {},
+                "SHARD_VERDANT|5": {}
+            },
+            "SHARD_INVISIBUG|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R49": {
+        "name": "Dreadwing",
+        "family": [
+            "Phantom"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DREADWING",
+        "special_fusion": {
+            "input1": [
+                "C4",
+                "C7"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [
+            "R10",
+            "R13",
+            "R16",
+            "R22",
+            "R25",
+            "R34",
+            "R43"
+        ],
+        "buy_offer": 73067.1,
+        "sell_offer": 73805.2,
+        "insta_buy_volume": 19946,
+        "insta_sell_volume": 15870,
+        "min_cost": 73067.1,
+        "roi": 1.01,
+        "profit": 738.1,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R50": {
+        "name": "Joydive",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_JOYDIVE",
+        "special_fusion": {},
+        "id_fusion": [
+            "R44",
+            "R46"
+        ],
+        "buy_offer": 57097.1,
+        "sell_offer": 57673.8,
+        "insta_buy_volume": 92889,
+        "insta_sell_volume": 79585,
+        "min_cost": 57097.1,
+        "roi": 1.01,
+        "profit": 576.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R51": {
+        "name": "Stalagmight",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_STALAGMIGHT",
+        "special_fusion": {
+            "input1": [
+                "R33"
+            ],
+            "input2": [
+                "Cave Dweller",
+                "R29"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 519707.3,
+        "sell_offer": 524956.9,
+        "insta_buy_volume": 14822,
+        "insta_sell_volume": 2617,
+        "min_cost": 440070.8,
+        "roi": 19.29,
+        "profit": 84886.1,
+        "best_fusion": {
+            "SHARD_QUARTZFANG|5": {
+                "SHARD_TROGLOBYTE|5": {
+                    "SHARD_MINER_ZOMBIE|5": {},
+                    "SHARD_CHILL|5": {}
+                },
+                "SHARD_MINER_ZOMBIE|5": {}
+            },
+            "SHARD_MINER_ZOMBIE|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R52": {
+        "name": "Fungloom",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Forest",
+        "type": "Mining",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FUNGLOOM",
+        "special_fusion": {
+            "input1": [
+                "Cave Dweller"
+            ],
+            "input2": [
+                "Forest",
+                "epic<"
+            ]
+        },
+        "id_fusion": [
+            "R49"
+        ],
+        "buy_offer": 295983.8,
+        "sell_offer": 298973.5,
+        "insta_buy_volume": 8569,
+        "insta_sell_volume": 1025,
+        "min_cost": 204549.5,
+        "roi": 46.16,
+        "profit": 94424.0,
+        "best_fusion": {
+            "SHARD_MINER_ZOMBIE|5": {},
+            "SHARD_XYZ|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R53": {
+        "name": "Eel",
+        "family": [
+            "Eel",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_EEL",
+        "special_fusion": {},
+        "id_fusion": [
+            "R50"
+        ],
+        "buy_offer": 323680.0,
+        "sell_offer": 326949.5,
+        "insta_buy_volume": 17807,
+        "insta_sell_volume": 7785,
+        "min_cost": 304641.5,
+        "roi": 7.32,
+        "profit": 22308.0,
+        "best_fusion": {
+            "SHARD_JOYDIVE|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "R54": {
+        "name": "King Cobra",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_KING_COBRA",
+        "special_fusion": {
+            "input1": [
+                "R9"
+            ],
+            "input2": [
+                "Combat",
+                "uncommon<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 271740.5,
+        "sell_offer": 274485.4,
+        "insta_buy_volume": 40523,
+        "insta_sell_volume": 4736,
+        "min_cost": 254142.4,
+        "roi": 8.0,
+        "profit": 20343.0,
+        "best_fusion": {
+            "SHARD_PYTHON|2": {
+                "SHARD_VIPER|2": {},
+                "SHARD_GLACITE_WALKER|5": {}
+            },
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R56": {
+        "name": "Lava Flame",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LAVA_FLAME",
+        "special_fusion": {},
+        "id_fusion": [
+            "R53"
+        ],
+        "buy_offer": 38531.6,
+        "sell_offer": 38920.8,
+        "insta_buy_volume": 79325,
+        "insta_sell_volume": 36558,
+        "min_cost": 38531.6,
+        "roi": 1.01,
+        "profit": 389.2,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R57": {
+        "name": "Draconic",
+        "family": [
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DRACONIC",
+        "special_fusion": {},
+        "id_fusion": [
+            "R45",
+            "R51",
+            "R54"
+        ],
+        "buy_offer": 108893.7,
+        "sell_offer": 109993.6,
+        "insta_buy_volume": 63580,
+        "insta_sell_volume": 64321,
+        "min_cost": 108893.7,
+        "roi": 1.01,
+        "profit": 1099.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R58": {
+        "name": "Falcon",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FALCON",
+        "special_fusion": {
+            "input1": [
+                "Bird"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 789753.5,
+        "sell_offer": 797730.8,
+        "insta_buy_volume": 11305,
+        "insta_sell_volume": 361,
+        "min_cost": 496701.0,
+        "roi": 60.61,
+        "profit": 301029.8,
+        "best_fusion": {
+            "SHARD_HARPY|5": {},
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "R59": {
+        "name": "Inferno Koi",
+        "family": [
+            "Treasure Fish"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_INFERNO_KOI",
+        "special_fusion": {},
+        "id_fusion": [
+            "R56"
+        ],
+        "buy_offer": 232585.8,
+        "sell_offer": 234935.2,
+        "insta_buy_volume": 8051,
+        "insta_sell_volume": 2936,
+        "min_cost": 211814.0,
+        "roi": 10.92,
+        "profit": 23121.2,
+        "best_fusion": {
+            "SHARD_LAVA_FLAME|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "R60": {
+        "name": "Wither",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_WITHER",
+        "special_fusion": {},
+        "id_fusion": [
+            "R57"
+        ],
+        "buy_offer": 579635.2,
+        "sell_offer": 585490.1,
+        "insta_buy_volume": 8571,
+        "insta_sell_volume": 5309,
+        "min_cost": 563624.5,
+        "roi": 3.88,
+        "profit": 21865.6,
+        "best_fusion": {
+            "SHARD_DRACONIC|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "R61": {
+        "name": "Gecko",
+        "family": [
+            "Reptile",
+            "Scaled"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "rare",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_GECKO",
+        "special_fusion": {},
+        "id_fusion": [],
+        "buy_offer": 889414.2,
+        "sell_offer": 898398.2,
+        "insta_buy_volume": 18503,
+        "insta_sell_volume": 12982,
+        "min_cost": 889414.2,
+        "roi": 1.01,
+        "profit": 8984.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R63": {
+        "name": "Minotaur",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MINOTAUR",
+        "special_fusion": {},
+        "id_fusion": [
+            "R60"
+        ],
+        "buy_offer": 69299.4,
+        "sell_offer": 69999.4,
+        "insta_buy_volume": 69541,
+        "insta_sell_volume": 39135,
+        "min_cost": 69299.4,
+        "roi": 1.01,
+        "profit": 700.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "R64": {
+        "name": "Hummingbird",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "rare",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HUMMINGBIRD",
+        "special_fusion": {},
+        "id_fusion": [],
+        "buy_offer": 276795.6,
+        "sell_offer": 279591.5,
+        "insta_buy_volume": 26815,
+        "insta_sell_volume": 19453,
+        "min_cost": 276795.6,
+        "roi": 1.01,
+        "profit": 2795.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E1": {
+        "name": "Terra",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TERRA",
+        "special_fusion": {
+            "input1": [
+                "Forest",
+                "epic"
+            ],
+            "input2": [
+                "legendary<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 340385.7,
+        "sell_offer": 343823.9,
+        "insta_buy_volume": 8977,
+        "insta_sell_volume": 817,
+        "min_cost": 291004.75,
+        "roi": 18.15,
+        "profit": 52819.15,
+        "best_fusion": {
+            "SHARD_XYZ|5": {},
+            "SHARD_HELLWISP|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E2": {
+        "name": "Cryo",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CRYO",
+        "special_fusion": {
+            "input1": [
+                "Water",
+                "epic"
+            ],
+            "input2": [
+                "legendary<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 144283.7,
+        "sell_offer": 158887.6,
+        "insta_buy_volume": 26331,
+        "insta_sell_volume": 891,
+        "min_cost": 144283.7,
+        "roi": 10.12,
+        "profit": 14603.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E3": {
+        "name": "Aero",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_AERO",
+        "special_fusion": {
+            "input1": [
+                "Combat",
+                "epic"
+            ],
+            "input2": [
+                "legendary<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 197997.2,
+        "sell_offer": 199997.2,
+        "insta_buy_volume": 30822,
+        "insta_sell_volume": 2278,
+        "min_cost": 162821.25,
+        "roi": 22.83,
+        "profit": 37175.95,
+        "best_fusion": {
+            "SHARD_GHOST|5": {},
+            "SHARD_HELLWISP|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E4": {
+        "name": "Pandarai",
+        "family": [
+            "Panda"
+        ],
+        "category": "Forest",
+        "type": "Foraging",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PANDARAI",
+        "special_fusion": {
+            "input1": [
+                "Panda"
+            ],
+            "input2": [
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 267298.5,
+        "sell_offer": 269998.5,
+        "insta_buy_volume": 30533,
+        "insta_sell_volume": 4549,
+        "min_cost": 188963.25,
+        "roi": 42.88,
+        "profit": 81035.25,
+        "best_fusion": {
+            "SHARD_MOCHIBEAR|5": {},
+            "SHARD_GLACITE_WALKER|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E5": {
+        "name": "Leviathan",
+        "family": [
+            "Reptile",
+            "Lizard"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_LEVIATHAN",
+        "special_fusion": {
+            "input1": [
+                "Lizard"
+            ],
+            "input2": [
+                "Water",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 316774.7,
+        "sell_offer": 319974.4,
+        "insta_buy_volume": 20103,
+        "insta_sell_volume": 1416,
+        "min_cost": 303662.35,
+        "roi": 5.37,
+        "profit": 16312.05,
+        "best_fusion": {
+            "SHARD_NEWT|2": {
+                "SHARD_CORALOT|5": {},
+                "SHARD_VERDANT|5": {}
+            },
+            "SHARD_FIRE_EEL|2": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E6": {
+        "name": "Alligator",
+        "family": [
+            "Reptile",
+            "Croco"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_ALLIGATOR",
+        "special_fusion": {
+            "input1": [
+                "R45"
+            ],
+            "input2": [
+                "Combat",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 312813.6,
+        "sell_offer": 315973.3,
+        "insta_buy_volume": 53428,
+        "insta_sell_volume": 21892,
+        "min_cost": 312813.6,
+        "roi": 1.01,
+        "profit": 3159.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E7": {
+        "name": "Fenlord",
+        "family": [
+            "Frog",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_FENLORD",
+        "special_fusion": {
+            "input1": [
+                "R46"
+            ],
+            "input2": [
+                "Forest",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 321748.9,
+        "sell_offer": 324998.9,
+        "insta_buy_volume": 7436,
+        "insta_sell_volume": 1008,
+        "min_cost": 197221.5,
+        "roi": 64.79,
+        "profit": 127777.4,
+        "best_fusion": {
+            "SHARD_BULLFROG|2": {
+                "SHARD_LOTUM|2": {
+                    "SHARD_SALMON|5": {},
+                    "SHARD_VERDANT|5": {}
+                },
+                "SHARD_INVISIBUG|5": {}
+            },
+            "SHARD_INVISIBUG|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E9": {
+        "name": "Basilisk",
+        "family": [
+            "Reptile",
+            "Serpent"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BASILISK",
+        "special_fusion": {
+            "input1": [
+                "R54"
+            ],
+            "input2": [
+                "Combat",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 274224.7,
+        "sell_offer": 276994.6,
+        "insta_buy_volume": 11516,
+        "insta_sell_volume": 785,
+        "min_cost": 274224.7,
+        "roi": 1.01,
+        "profit": 2769.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E10": {
+        "name": "Iguana",
+        "family": [
+            "Reptile",
+            "Scaled"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_IGUANA",
+        "special_fusion": {
+            "input1": [
+                "R61"
+            ],
+            "input2": [
+                "Forest",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 788552.8,
+        "sell_offer": 796518.0,
+        "insta_buy_volume": 12153,
+        "insta_sell_volume": 651,
+        "min_cost": 788552.8,
+        "roi": 1.01,
+        "profit": 7965.2,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E11": {
+        "name": "Moray Eel",
+        "family": [
+            "Eel",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_MORAY_EEL",
+        "special_fusion": {
+            "input1": [
+                "R53"
+            ],
+            "input2": [
+                "Water",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 340929.9,
+        "sell_offer": 355999.4,
+        "insta_buy_volume": 8238,
+        "insta_sell_volume": 382,
+        "min_cost": 340929.9,
+        "roi": 4.42,
+        "profit": 15069.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E13": {
+        "name": "Lunar Moth",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LUNAR_MOTH",
+        "special_fusion": {
+            "input1": [
+                "R43"
+            ],
+            "input2": [
+                "Bug",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 921266.9,
+        "sell_offer": 930572.6,
+        "insta_buy_volume": 12727,
+        "insta_sell_volume": 912,
+        "min_cost": 921266.9,
+        "roi": 1.01,
+        "profit": 9305.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E14": {
+        "name": "Fire Eel",
+        "family": [
+            "Eel",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_FIRE_EEL",
+        "special_fusion": {
+            "input1": [
+                "R53",
+                "E11"
+            ],
+            "input2": [
+                "E11",
+                "E31"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 83536.6,
+        "sell_offer": 84380.4,
+        "insta_buy_volume": 107557,
+        "insta_sell_volume": 51959,
+        "min_cost": 83536.6,
+        "roi": 1.01,
+        "profit": 843.8,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E15": {
+        "name": "Bal",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BAL",
+        "special_fusion": {},
+        "id_fusion": [
+            "E3",
+            "E6",
+            "E9"
+        ],
+        "buy_offer": 398990.6,
+        "sell_offer": 403020.8,
+        "insta_buy_volume": 12425,
+        "insta_sell_volume": 6187,
+        "min_cost": 344798.5,
+        "roi": 16.89,
+        "profit": 58222.3,
+        "best_fusion": {
+            "SHARD_AERO|2": {
+                "SHARD_GHOST|5": {},
+                "SHARD_HELLWISP|5": {}
+            },
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "E16": {
+        "name": "Hideonsack",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONSACK",
+        "special_fusion": {
+            "input1": [
+                "Shulker",
+                "rare<"
+            ],
+            "input2": [
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 989979.7,
+        "sell_offer": 999979.5,
+        "insta_buy_volume": 5390,
+        "insta_sell_volume": 392,
+        "min_cost": 838124.88,
+        "roi": 19.31,
+        "profit": 161854.62,
+        "best_fusion": {
+            "SHARD_HIDEONDRA|5": {
+                "SHARD_HIDEONLEAF|5": {},
+                "SHARD_HELLWISP|5": {}
+            },
+            "SHARD_GHOST|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E17": {
+        "name": "Water Hydra",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_WATER_HYDRA",
+        "special_fusion": {},
+        "id_fusion": [
+            "E2",
+            "E5",
+            "E7",
+            "E11",
+            "E14"
+        ],
+        "buy_offer": 202935.2,
+        "sell_offer": 204985.1,
+        "insta_buy_volume": 38403,
+        "insta_sell_volume": 4214,
+        "min_cost": 186229.2,
+        "roi": 10.07,
+        "profit": 18755.9,
+        "best_fusion": {
+            "SHARD_FIRE_EEL|2": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "E18": {
+        "name": "Flare",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FLARE",
+        "special_fusion": {},
+        "id_fusion": [
+            "E15"
+        ],
+        "buy_offer": 37104.4,
+        "sell_offer": 37479.2,
+        "insta_buy_volume": 146128,
+        "insta_sell_volume": 144677,
+        "min_cost": 37104.4,
+        "roi": 1.01,
+        "profit": 374.8,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E20": {
+        "name": "Loch Emperor",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SEA_EMPEROR",
+        "special_fusion": {},
+        "id_fusion": [
+            "E17"
+        ],
+        "buy_offer": 117957.1,
+        "sell_offer": 126286.8,
+        "insta_buy_volume": 35855,
+        "insta_sell_volume": 19506,
+        "min_cost": 117957.1,
+        "roi": 7.06,
+        "profit": 8329.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E21": {
+        "name": "Prince",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_PRINCE",
+        "special_fusion": {},
+        "id_fusion": [
+            "E18"
+        ],
+        "buy_offer": 330156.7,
+        "sell_offer": 333491.6,
+        "insta_buy_volume": 14601,
+        "insta_sell_volume": 4257,
+        "min_cost": 204678.0,
+        "roi": 62.93,
+        "profit": 128813.6,
+        "best_fusion": {
+            "SHARD_FLARE|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "E22": {
+        "name": "Komodo Dragon",
+        "family": [
+            "Reptile",
+            "Scaled"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_KOMODO_DRAGON",
+        "special_fusion": {
+            "input1": [
+                "E10"
+            ],
+            "input2": [
+                "Forest",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1129975.4,
+        "sell_offer": 1141389.3,
+        "insta_buy_volume": 6333,
+        "insta_sell_volume": 357,
+        "min_cost": 861748.05,
+        "roi": 32.45,
+        "profit": 279641.25,
+        "best_fusion": {
+            "SHARD_IGUANA|2": {},
+            "SHARD_INVISIBUG|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E24": {
+        "name": "Mimic",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MIMIC",
+        "special_fusion": {},
+        "id_fusion": [
+            "E21"
+        ],
+        "buy_offer": 922889.2,
+        "sell_offer": 938999.7,
+        "insta_buy_volume": 9441,
+        "insta_sell_volume": 2375,
+        "min_cost": 922889.2,
+        "roi": 1.75,
+        "profit": 16110.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E26": {
+        "name": "Shellwise",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_SHELLWISE",
+        "special_fusion": {},
+        "id_fusion": [
+            "E20"
+        ],
+        "buy_offer": 118748.3,
+        "sell_offer": 119947.8,
+        "insta_buy_volume": 302596,
+        "insta_sell_volume": 410452,
+        "min_cost": 118748.3,
+        "roi": 1.01,
+        "profit": 1199.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E27": {
+        "name": "Barbarian Duke X",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BARBARIAN_DUKE_X",
+        "special_fusion": {},
+        "id_fusion": [
+            "E24"
+        ],
+        "buy_offer": 263433.5,
+        "sell_offer": 266094.4,
+        "insta_buy_volume": 63360,
+        "insta_sell_volume": 25976,
+        "min_cost": 263433.5,
+        "roi": 1.01,
+        "profit": 2660.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E28": {
+        "name": "Toucan",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TOUCAN",
+        "special_fusion": {
+            "input1": [
+                "Bird"
+            ],
+            "input2": [
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 512711.1,
+        "sell_offer": 517890.0,
+        "insta_buy_volume": 8886,
+        "insta_sell_volume": 1168,
+        "min_cost": 512027.0,
+        "roi": 1.15,
+        "profit": 5863.0,
+        "best_fusion": {
+            "SHARD_HARPY|5": {},
+            "SHARD_GHOST|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E29": {
+        "name": "Inferno Demonlord",
+        "family": [
+            "Demon"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_BURNINGSOUL",
+        "special_fusion": {},
+        "id_fusion": [
+            "E27"
+        ],
+        "buy_offer": 146232.2,
+        "sell_offer": 147709.3,
+        "insta_buy_volume": 45631,
+        "insta_sell_volume": 24731,
+        "min_cost": 146232.2,
+        "roi": 1.01,
+        "profit": 1477.1,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E30": {
+        "name": "Caiman",
+        "family": [
+            "Reptile",
+            "Croco"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_CAIMAN",
+        "special_fusion": {
+            "input1": [
+                "E6"
+            ],
+            "input2": [
+                "Combat",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 223930.2,
+        "sell_offer": 223930.2,
+        "insta_buy_volume": 28205,
+        "insta_sell_volume": 2576,
+        "min_cost": 223930.2,
+        "roi": 0.0,
+        "profit": 0.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E31": {
+        "name": "Firefly",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_FIREFLY",
+        "special_fusion": {
+            "input1": [
+                "U22"
+            ],
+            "input2": [
+                "C30",
+                "U33",
+                "R56",
+                "E18",
+                "E14",
+                "E15",
+                "L28"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 677346.2,
+        "sell_offer": 684188.1,
+        "insta_buy_volume": 24281,
+        "insta_sell_volume": 2842,
+        "min_cost": 452904.12,
+        "roi": 51.07,
+        "profit": 231283.98,
+        "best_fusion": {
+            "SHARD_PRAYING_MANTIS|5": {
+                "SHARD_PEST|5": {},
+                "SHARD_CHILL|5": {}
+            },
+            "SHARD_BEZAL|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E32": {
+        "name": "Sea Serpent",
+        "family": [
+            "Eel",
+            "Serpent",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_SEA_SERPENT",
+        "special_fusion": {
+            "input1": [
+                "E11"
+            ],
+            "input2": [
+                "Water",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 479684.4,
+        "sell_offer": 484529.7,
+        "insta_buy_volume": 28021,
+        "insta_sell_volume": 1923,
+        "min_cost": 424466.5,
+        "roi": 14.15,
+        "profit": 60063.2,
+        "best_fusion": {
+            "SHARD_MORAY_EEL|2": {},
+            "SHARD_FIRE_EEL|2": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E33": {
+        "name": "Ghost",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GHOST",
+        "special_fusion": {},
+        "id_fusion": [
+            "E29",
+            "E30"
+        ],
+        "buy_offer": 16714.2,
+        "sell_offer": 16883.0,
+        "insta_buy_volume": 647086,
+        "insta_sell_volume": 693825,
+        "min_cost": 16714.2,
+        "roi": 1.01,
+        "profit": 168.8,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E34": {
+        "name": "XYZ",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_XYZ",
+        "special_fusion": {},
+        "id_fusion": [
+            "E1",
+            "E4",
+            "E10",
+            "E13",
+            "E16",
+            "E22",
+            "E28",
+            "E31"
+        ],
+        "buy_offer": 67987.6,
+        "sell_offer": 68674.3,
+        "insta_buy_volume": 82115,
+        "insta_sell_volume": 47795,
+        "min_cost": 67987.6,
+        "roi": 1.01,
+        "profit": 686.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E35": {
+        "name": "Leatherback",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "epic",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_LEATHERBACK",
+        "special_fusion": {
+            "input1": [
+                "E26"
+            ],
+            "input2": [
+                "Water",
+                "rare<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 250825.1,
+        "sell_offer": 253358.7,
+        "insta_buy_volume": 21540,
+        "insta_sell_volume": 2058,
+        "min_cost": 202284.9,
+        "roi": 25.25,
+        "profit": 51073.8,
+        "best_fusion": {
+            "SHARD_SHELLWISE|2": {},
+            "SHARD_FIRE_EEL|2": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E36": {
+        "name": "Cavernshade",
+        "family": [
+            "Cave Dweller"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CAVERNSHADE",
+        "special_fusion": {
+            "input1": [
+                "Cave Dweller",
+                "rare<"
+            ],
+            "input2": [
+                "Cave Dweller",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 69295.7,
+        "sell_offer": 69995.7,
+        "insta_buy_volume": 28899,
+        "insta_sell_volume": 16400,
+        "min_cost": 69295.7,
+        "roi": 1.01,
+        "profit": 700.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E37": {
+        "name": "Dragonfly",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DRAGONFLY",
+        "special_fusion": {
+            "input1": [
+                "E31"
+            ],
+            "input2": [
+                "Dragon"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1732494.0,
+        "sell_offer": 1749993.9,
+        "insta_buy_volume": 6160,
+        "insta_sell_volume": 236,
+        "min_cost": 1404494.55,
+        "roi": 24.6,
+        "profit": 345499.35,
+        "best_fusion": {
+            "SHARD_FIREFLY|5": {
+                "SHARD_PRAYING_MANTIS|5": {
+                    "SHARD_PEST|5": {},
+                    "SHARD_CHILL|5": {}
+                },
+                "SHARD_BEZAL|5": {}
+            },
+            "SHARD_DRACONIC|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "E39": {
+        "name": "Sphinx",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SPHINX",
+        "special_fusion": {},
+        "id_fusion": [
+            "E33"
+        ],
+        "buy_offer": 71535.3,
+        "sell_offer": 72257.9,
+        "insta_buy_volume": 44477,
+        "insta_sell_volume": 35032,
+        "min_cost": 71535.3,
+        "roi": 1.01,
+        "profit": 722.6,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "E42": {
+        "name": "King Minos",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_KING_MINOS",
+        "special_fusion": {},
+        "id_fusion": [
+            "E39"
+        ],
+        "buy_offer": 532598.0,
+        "sell_offer": 537977.8,
+        "insta_buy_volume": 10786,
+        "insta_sell_volume": 5058,
+        "min_cost": 376832.5,
+        "roi": 42.76,
+        "profit": 161145.3,
+        "best_fusion": {
+            "SHARD_SPHINX|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "E45": {
+        "name": "Littlefoot",
+        "family": [
+            "Arctic"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "epic",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LITTLEFOOT",
+        "special_fusion": {},
+        "id_fusion": [
+            "E42"
+        ],
+        "buy_offer": 495044.5,
+        "sell_offer": 500045.0,
+        "insta_buy_volume": 10906,
+        "insta_sell_volume": 4078,
+        "min_cost": 495044.5,
+        "roi": 1.01,
+        "profit": 5000.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L1": {
+        "name": "Tenebris",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TENEBRIS",
+        "special_fusion": {
+            "input1": [
+                "Forest",
+                "legendary"
+            ],
+            "input2": [
+                "Elemental",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 428669.9,
+        "sell_offer": 432999.9,
+        "insta_buy_volume": 8088,
+        "insta_sell_volume": 746,
+        "min_cost": 385591.2,
+        "roi": 12.3,
+        "profit": 47408.7,
+        "best_fusion": {
+            "SHARD_CINDER_BAT|5": {},
+            "SHARD_CRYO|2": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L2": {
+        "name": "Blizzard",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_BLIZZARD",
+        "special_fusion": {
+            "input1": [
+                "Water",
+                "legendary"
+            ],
+            "input2": [
+                "Elemental",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 338583.2,
+        "sell_offer": 342003.2,
+        "insta_buy_volume": 12812,
+        "insta_sell_volume": 695,
+        "min_cost": 286964.7,
+        "roi": 19.18,
+        "profit": 55038.5,
+        "best_fusion": {
+            "SHARD_TAURUS|5": {},
+            "SHARD_CRYO|2": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L3": {
+        "name": "Tempest",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TEMPEST",
+        "special_fusion": {
+            "input1": [
+                "Combat",
+                "legendary"
+            ],
+            "input2": [
+                "Elemental",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 316799.7,
+        "sell_offer": 319999.7,
+        "insta_buy_volume": 18086,
+        "insta_sell_volume": 948,
+        "min_cost": 265319.45,
+        "roi": 20.61,
+        "profit": 54680.25,
+        "best_fusion": {
+            "SHARD_HELLWISP|5": {},
+            "SHARD_CRYO|2": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L4": {
+        "name": "Chameleon",
+        "family": [
+            "Reptile"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 1,
+        "internal_id": "SHARD_CHAMELEON",
+        "special_fusion": {},
+        "id_fusion": [],
+        "buy_offer": 1600000.9,
+        "sell_offer": 1675703.6,
+        "insta_buy_volume": 14676,
+        "insta_sell_volume": 21246,
+        "min_cost": 1600000.9,
+        "roi": 4.73,
+        "profit": 75702.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L5": {
+        "name": "Nessie",
+        "family": [
+            "Reptile"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_NESSIE",
+        "special_fusion": {},
+        "id_fusion": [
+            "L2"
+        ],
+        "buy_offer": 311718.2,
+        "sell_offer": 314866.9,
+        "insta_buy_volume": 15941,
+        "insta_sell_volume": 6382,
+        "min_cost": 311718.2,
+        "roi": 1.01,
+        "profit": 3148.7,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L6": {
+        "name": "Tiamat",
+        "family": [
+            "Reptile",
+            "Croco"
+        ],
+        "category": "Combat",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TIAMAT",
+        "special_fusion": {
+            "input1": [
+                "E30"
+            ],
+            "input2": [
+                "Combat",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 358404.2,
+        "sell_offer": 362024.4,
+        "insta_buy_volume": 33830,
+        "insta_sell_volume": 3985,
+        "min_cost": 265715.7,
+        "roi": 36.25,
+        "profit": 96308.7,
+        "best_fusion": {
+            "SHARD_CAIMAN|2": {},
+            "SHARD_GHOST|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L7": {
+        "name": "Wyvern",
+        "family": [
+            "Reptile",
+            "Scaled"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_WYVERN",
+        "special_fusion": {
+            "input1": [
+                "E22"
+            ],
+            "input2": [
+                "Forest",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 999355.1,
+        "sell_offer": 1009449.6,
+        "insta_buy_volume": 7539,
+        "insta_sell_volume": 523,
+        "min_cost": 999355.1,
+        "roi": 1.01,
+        "profit": 10094.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L8": {
+        "name": "Tortoise",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TORTOISE",
+        "special_fusion": {
+            "input1": [
+                "E35"
+            ],
+            "input2": [
+                "Water",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 304227.5,
+        "sell_offer": 307300.5,
+        "insta_buy_volume": 16919,
+        "insta_sell_volume": 5149,
+        "min_cost": 285821.5,
+        "roi": 7.51,
+        "profit": 21479.0,
+        "best_fusion": {
+            "SHARD_LEATHERBACK|2": {
+                "SHARD_SHELLWISE|2": {},
+                "SHARD_FIRE_EEL|2": {}
+            },
+            "SHARD_FIRE_EEL|2": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L9": {
+        "name": "Endstone Protector",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ENDSTONE_PROTECTOR",
+        "special_fusion": {},
+        "id_fusion": [
+            "L3",
+            "L6"
+        ],
+        "buy_offer": 455147.6,
+        "sell_offer": 459745.1,
+        "insta_buy_volume": 18981,
+        "insta_sell_volume": 16900,
+        "min_cost": 455147.6,
+        "roi": 1.01,
+        "profit": 4597.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L11": {
+        "name": "Naga",
+        "family": [
+            "Eel",
+            "Amphibian"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_NAGA",
+        "special_fusion": {
+            "input1": [
+                "E32"
+            ],
+            "input2": [
+                "Water",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 411472.1,
+        "sell_offer": 415628.4,
+        "insta_buy_volume": 9966,
+        "insta_sell_volume": 529,
+        "min_cost": 411472.1,
+        "roi": 1.01,
+        "profit": 4156.3,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L12": {
+        "name": "Lapis Creeper",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Mining",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LAPIS_CREEPER",
+        "special_fusion": {
+            "input1": [
+                "R15"
+            ],
+            "input2": [
+                "E33",
+                "legendary<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 344283.3,
+        "sell_offer": 347760.9,
+        "insta_buy_volume": 11216,
+        "insta_sell_volume": 1722,
+        "min_cost": 200730.5,
+        "roi": 73.25,
+        "profit": 147030.4,
+        "best_fusion": {
+            "SHARD_LAPIS_SKELETON|5": {
+                "SHARD_LAPIS_ZOMBIE|5": {},
+                "SHARD_GLACITE_WALKER|5": {}
+            },
+            "SHARD_GHOST|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L13": {
+        "name": "Wartybug",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Farming",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_WARTYBUG",
+        "special_fusion": {
+            "input1": [
+                "E37"
+            ],
+            "input2": [
+                "E13"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 2066694.5,
+        "sell_offer": 2212899.4,
+        "insta_buy_volume": 2928,
+        "insta_sell_volume": 106,
+        "min_cost": 2066694.5,
+        "roi": 7.07,
+        "profit": 146204.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L14": {
+        "name": "Spike",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SPIKE",
+        "special_fusion": {},
+        "id_fusion": [
+            "L5",
+            "L8",
+            "L11"
+        ],
+        "buy_offer": 90778.1,
+        "sell_offer": 91695.0,
+        "insta_buy_volume": 47228,
+        "insta_sell_volume": 24851,
+        "min_cost": 90778.1,
+        "roi": 1.01,
+        "profit": 916.9,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L15": {
+        "name": "Kraken",
+        "family": [
+            "Demon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_KRAKEN",
+        "special_fusion": {},
+        "id_fusion": [
+            "L9",
+            "L12"
+        ],
+        "buy_offer": 300745.5,
+        "sell_offer": 318063.9,
+        "insta_buy_volume": 127272,
+        "insta_sell_volume": 99911,
+        "min_cost": 300745.5,
+        "roi": 5.76,
+        "profit": 17318.4,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L17": {
+        "name": "Taurus",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_TAURUS",
+        "special_fusion": {},
+        "id_fusion": [
+            "L14"
+        ],
+        "buy_offer": 57072.4,
+        "sell_offer": 57648.9,
+        "insta_buy_volume": 76811,
+        "insta_sell_volume": 33095,
+        "min_cost": 57072.4,
+        "roi": 1.01,
+        "profit": 576.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L18": {
+        "name": "Daemon",
+        "family": [
+            "Demon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DAEMON",
+        "special_fusion": {
+            "input1": [
+                "L15"
+            ],
+            "input2": [
+                "L15"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1809265.9,
+        "sell_offer": 1827541.3,
+        "insta_buy_volume": 14043,
+        "insta_sell_volume": 3595,
+        "min_cost": 1503727.5,
+        "roi": 21.53,
+        "profit": 323813.8,
+        "best_fusion": {
+            "SHARD_KRAKEN|10": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L20": {
+        "name": "Moltenfish",
+        "family": [
+            "Demon"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MOLTENFISH",
+        "special_fusion": {
+            "input1": [
+                "L15"
+            ],
+            "input2": [
+                "Water"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1002133.4,
+        "sell_offer": 1012256.0,
+        "insta_buy_volume": 2921,
+        "insta_sell_volume": 651,
+        "min_cost": 761441.75,
+        "roi": 32.94,
+        "profit": 250814.25,
+        "best_fusion": {
+            "SHARD_KRAKEN|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L23": {
+        "name": "Shinyfish",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SHINYFISH",
+        "special_fusion": {},
+        "id_fusion": [
+            "L17",
+            "L20"
+        ],
+        "buy_offer": 232645.8,
+        "sell_offer": 234995.8,
+        "insta_buy_volume": 116921,
+        "insta_sell_volume": 49531,
+        "min_cost": 232645.8,
+        "roi": 1.01,
+        "profit": 2350.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L24": {
+        "name": "Ananke",
+        "family": [
+            "Demon",
+            "Bird"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ANANKE",
+        "special_fusion": {
+            "input1": [
+                "L15"
+            ],
+            "input2": [
+                "Bird"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1784760.0,
+        "sell_offer": 1802787.9,
+        "insta_buy_volume": 2993,
+        "insta_sell_volume": 375,
+        "min_cost": 1222105.25,
+        "roi": 47.51,
+        "profit": 580682.65,
+        "best_fusion": {
+            "SHARD_KRAKEN|5": {},
+            "SHARD_HARPY|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L25": {
+        "name": "Hideonbox",
+        "family": [
+            "Shulker"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HIDEONBOX",
+        "special_fusion": {
+            "input1": [
+                "Shulker",
+                "epic<"
+            ],
+            "input2": [
+                "legendary<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 2100973.2,
+        "sell_offer": 2122195.2,
+        "insta_buy_volume": 5561,
+        "insta_sell_volume": 561,
+        "min_cost": 2100973.2,
+        "roi": 1.01,
+        "profit": 21222.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L26": {
+        "name": "Lord Jawbus",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_LORD_JAWBUS",
+        "special_fusion": {},
+        "id_fusion": [
+            "L23"
+        ],
+        "buy_offer": 285564.7,
+        "sell_offer": 288449.2,
+        "insta_buy_volume": 9226,
+        "insta_sell_volume": 4654,
+        "min_cost": 285564.7,
+        "roi": 1.01,
+        "profit": 2884.5,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L27": {
+        "name": "Hellwisp",
+        "family": [
+            "Demon"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_HELLWISP",
+        "special_fusion": {},
+        "id_fusion": [
+            "L15",
+            "L18",
+            "L24"
+        ],
+        "buy_offer": 48414.3,
+        "sell_offer": 51673.4,
+        "insta_buy_volume": 575025,
+        "insta_sell_volume": 656287,
+        "min_cost": 48414.3,
+        "roi": 6.73,
+        "profit": 3259.1,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L28": {
+        "name": "Cinderbat",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Forest",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CINDER_BAT",
+        "special_fusion": {},
+        "id_fusion": [
+            "L1",
+            "L7",
+            "L13",
+            "L25"
+        ],
+        "buy_offer": 96523.0,
+        "sell_offer": 97498.0,
+        "insta_buy_volume": 84956,
+        "insta_sell_volume": 49683,
+        "min_cost": 96523.0,
+        "roi": 1.01,
+        "profit": 975.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L29": {
+        "name": "Megalith",
+        "family": [
+            "Reptile",
+            "Turtle"
+        ],
+        "category": "Water",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_MEGALITH",
+        "special_fusion": {
+            "input1": [
+                "L8"
+            ],
+            "input2": [
+                "Water",
+                "epic<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 247498.1,
+        "sell_offer": 249998.1,
+        "insta_buy_volume": 39685,
+        "insta_sell_volume": 6509,
+        "min_cost": 247498.1,
+        "roi": 1.01,
+        "profit": 2500.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L30": {
+        "name": "Power Dragon",
+        "family": [
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_POWER_DRAGON",
+        "special_fusion": {},
+        "id_fusion": [
+            "L27"
+        ],
+        "buy_offer": 272310.8,
+        "sell_offer": 275061.4,
+        "insta_buy_volume": 63562,
+        "insta_sell_volume": 42560,
+        "min_cost": 261227.5,
+        "roi": 5.3,
+        "profit": 13833.9,
+        "best_fusion": {
+            "SHARD_HELLWISP|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "L31": {
+        "name": "Condor",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_CONDOR",
+        "special_fusion": {
+            "input1": [
+                "Bird"
+            ],
+            "input2": [
+                "legendary<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 573610.0,
+        "sell_offer": 579404.0,
+        "insta_buy_volume": 6774,
+        "insta_sell_volume": 196,
+        "min_cost": 573610.0,
+        "roi": 1.01,
+        "profit": 5794.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L32": {
+        "name": "Sun Fish",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SUN_FISH",
+        "special_fusion": {
+            "input1": [
+                "L23"
+            ],
+            "input2": [
+                "C30",
+                "U33",
+                "R56",
+                "E18",
+                "E14",
+                "E15",
+                "L28"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 645997.4,
+        "sell_offer": 652522.6,
+        "insta_buy_volume": 4859,
+        "insta_sell_volume": 4195,
+        "min_cost": 631193.0,
+        "roi": 3.38,
+        "profit": 21329.6,
+        "best_fusion": {
+            "SHARD_SHINYFISH|5": {},
+            "SHARD_BEZAL|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L33": {
+        "name": "Apex Dragon",
+        "family": [
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_APEX_DRAGON",
+        "special_fusion": {
+            "input1": [
+                "L30"
+            ],
+            "input2": [
+                "Any"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 550000.3,
+        "sell_offer": 599985.6,
+        "insta_buy_volume": 40030,
+        "insta_sell_volume": 32322,
+        "min_cost": 550000.3,
+        "roi": 9.09,
+        "profit": 49985.3,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L34": {
+        "name": "Dodo",
+        "family": [
+            "Bird"
+        ],
+        "category": "Forest",
+        "type": "Taming",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_DODO",
+        "special_fusion": {
+            "input1": [
+                "L31"
+            ],
+            "input2": [
+                "legendary<"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1653300.0,
+        "sell_offer": 1670000.0,
+        "insta_buy_volume": 6197,
+        "insta_sell_volume": 165,
+        "min_cost": 1555060.75,
+        "roi": 7.39,
+        "profit": 114939.25,
+        "best_fusion": {
+            "SHARD_CONDOR|5": {},
+            "SHARD_HELLWISP|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L36": {
+        "name": "Jormung",
+        "family": [
+            "Demon",
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_JORMUNG",
+        "special_fusion": {
+            "input1": [
+                "L30"
+            ],
+            "input2": [
+                "L15"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 1740896.7,
+        "sell_offer": 1758481.5,
+        "insta_buy_volume": 11064,
+        "insta_sell_volume": 1907,
+        "min_cost": 1404932.5,
+        "roi": 25.16,
+        "profit": 353549.0,
+        "best_fusion": {
+            "SHARD_POWER_DRAGON|5": {
+                "SHARD_HELLWISP|5": {},
+                "SHARD_VERDANT|5": {}
+            },
+            "SHARD_KRAKEN|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L39": {
+        "name": "Etherdrake",
+        "family": [
+            "Demon",
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_ETHERDRAKE",
+        "special_fusion": {
+            "input1": [
+                "L33"
+            ],
+            "input2": [
+                "L15"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 2298125.5,
+        "sell_offer": 2465840.3,
+        "insta_buy_volume": 7183,
+        "insta_sell_volume": 664,
+        "min_cost": 2126864.5,
+        "roi": 15.94,
+        "profit": 338975.8,
+        "best_fusion": {
+            "SHARD_APEX_DRAGON|5": {},
+            "SHARD_KRAKEN|5": {}
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L41": {
+        "name": "Galaxy Fish",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_GALAXY_FISH",
+        "special_fusion": {
+            "input1": [
+                "L32"
+            ],
+            "input2": [
+                "L32"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 3163676.9,
+        "sell_offer": 3195633.2,
+        "insta_buy_volume": 5055,
+        "insta_sell_volume": 1099,
+        "min_cost": 3155965.0,
+        "roi": 1.26,
+        "profit": 39668.2,
+        "best_fusion": {
+            "SHARD_SUN_FISH|10": {
+                "SHARD_SHINYFISH|5": {},
+                "SHARD_BEZAL|5": {}
+            }
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L42": {
+        "name": "Molthorn",
+        "family": [
+            "Demon",
+            "Dragon"
+        ],
+        "category": "Combat",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_MOLTHORN",
+        "special_fusion": {
+            "input1": [
+                "L39"
+            ],
+            "input2": [
+                "L36"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 9310948.9,
+        "sell_offer": 9404998.9,
+        "insta_buy_volume": 2866,
+        "insta_sell_volume": 257,
+        "min_cost": 8829492.5,
+        "roi": 6.52,
+        "profit": 575506.4,
+        "best_fusion": {
+            "SHARD_ETHERDRAKE|5": {
+                "SHARD_APEX_DRAGON|5": {},
+                "SHARD_KRAKEN|5": {}
+            },
+            "SHARD_JORMUNG|5": {
+                "SHARD_POWER_DRAGON|5": {
+                    "SHARD_HELLWISP|5": {},
+                    "SHARD_VERDANT|5": {}
+                },
+                "SHARD_KRAKEN|5": {}
+            }
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L44": {
+        "name": "Starborn",
+        "family": [
+            "Elemental"
+        ],
+        "category": "Water",
+        "type": "Global",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_STARBORN",
+        "special_fusion": {
+            "input1": [
+                "Elemental",
+                "legendary"
+            ],
+            "input2": [
+                "L41"
+            ]
+        },
+        "id_fusion": [],
+        "buy_offer": 8513008.0,
+        "sell_offer": 8598998.0,
+        "insta_buy_volume": 3233,
+        "insta_sell_volume": 309,
+        "min_cost": 8155231.95,
+        "roi": 5.44,
+        "profit": 443766.05,
+        "best_fusion": {
+            "SHARD_TEMPEST|2": {
+                "SHARD_HELLWISP|5": {},
+                "SHARD_CRYO|2": {}
+            },
+            "SHARD_GALAXY_FISH|5": {
+                "SHARD_SUN_FISH|10": {
+                    "SHARD_SHINYFISH|5": {},
+                    "SHARD_BEZAL|5": {}
+                }
+            }
+        },
+        "best_fusion_type": "special_fusion"
+    },
+    "L46": {
+        "name": "Cocoaleech",
+        "family": [
+            "Bug"
+        ],
+        "category": "Forest",
+        "type": "Hunting",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_COCOALEECH",
+        "special_fusion": {},
+        "id_fusion": [
+            "L28",
+            "L31",
+            "L34"
+        ],
+        "buy_offer": 602868.9,
+        "sell_offer": 608958.5,
+        "insta_buy_volume": 6503,
+        "insta_sell_volume": 1953,
+        "min_cost": 501771.0,
+        "roi": 21.36,
+        "profit": 107187.5,
+        "best_fusion": {
+            "SHARD_CINDER_BAT|5": {},
+            "SHARD_VERDANT|5": {}
+        },
+        "best_fusion_type": "id_fusion"
+    },
+    "L47": {
+        "name": "Titanoboa",
+        "family": [
+            "Reptile"
+        ],
+        "category": "Water",
+        "type": "Fishing",
+        "rarity": "legendary",
+        "fuse_amount": 2,
+        "internal_id": "SHARD_TITANOBOA",
+        "special_fusion": {},
+        "id_fusion": [
+            "L26",
+            "L29",
+            "L32",
+            "L41",
+            "L44"
+        ],
+        "buy_offer": 346498.2,
+        "sell_offer": 349998.2,
+        "insta_buy_volume": 15391,
+        "insta_sell_volume": 3518,
+        "min_cost": 346498.2,
+        "roi": 1.01,
+        "profit": 3500.0,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L48": {
+        "name": "Thorn",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_THORN",
+        "special_fusion": {},
+        "id_fusion": [
+            "L30",
+            "L33",
+            "L36",
+            "L39",
+            "L42"
+        ],
+        "buy_offer": 222956.3,
+        "sell_offer": 225208.4,
+        "insta_buy_volume": 23176,
+        "insta_sell_volume": 18386,
+        "min_cost": 222956.3,
+        "roi": 1.01,
+        "profit": 2252.1,
+        "best_fusion": {},
+        "best_fusion_type": null
+    },
+    "L51": {
+        "name": "Scarf",
+        "family": [
+            "Unknown"
+        ],
+        "category": "Combat",
+        "type": "Combat",
+        "rarity": "legendary",
+        "fuse_amount": 5,
+        "internal_id": "SHARD_SCARF",
+        "special_fusion": {},
+        "id_fusion": [
+            "L48"
+        ],
+        "buy_offer": 855023.8,
+        "sell_offer": 863660.4,
+        "insta_buy_volume": 10048,
+        "insta_sell_volume": 6243,
+        "min_cost": 855023.8,
+        "roi": 1.01,
+        "profit": 8636.6,
+        "best_fusion": {},
+        "best_fusion_type": null
+    }
+}
